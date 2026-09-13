@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>4</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02557nam a2200481 a 4500</leader>
+          <controlfield tag="001">990013187240205171</controlfield>
+          <controlfield tag="005">20260904194407.0</controlfield>
+          <controlfield tag="008">071112s1994    gau           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">1555409253</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001318724NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1038427837</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">BM517.S75</subfield>
+            <subfield code="b">P74 1994</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">95 B 2684=2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">ז 12.65</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">י 70.6</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">Commentary to Sifre Deuteronomy /</subfield>
+            <subfield code="c">Pseudo-Rabad ; edited and annotated according to manuscripts and citations by Herbert W. Basser.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Atlanta, Ga :</subfield>
+            <subfield code="b">Scholars Press,</subfield>
+            <subfield code="c">c1994.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">xliv, 342 pages :</subfield>
+            <subfield code="b">facsim ;</subfield>
+            <subfield code="c">28 cm.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">South Florida studies in the history of Judaism ;</subfield>
+            <subfield code="v">no. 92</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Includes the Hebrew text of Sifre to Deuteronomy and the Hebrew text of Pseudo-Rabad's commentary; introduction in English.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שער חלקי: פירוש לסיפרי דברים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Traditionally attributed to Avraham ben David, of Posquieres.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and index.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from MRC01-005233504</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from MRC01-005233504</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="600">
+            <subfield code="a">Abraham ben David,</subfield>
+            <subfield code="c">of Posquières,</subfield>
+            <subfield code="d">approximately 1125-1198</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Deuteronomy</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Sifrei.</subfield>
+            <subfield code="p">Deuteronomy</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="775">
+            <subfield code="w">990013609500205171</subfield>
+            <subfield code="t">פירוש לסיפרי דברים /</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Basser, Herbert W.</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">South Florida studies in the history of Judaism</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="v">no. 92.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">Shg</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="930">
+            <subfield code="a">KS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">OL</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="945">
+            <subfield code="a">אברהם בן דוד, מפוסקיר, ראב"ד ה:3 פרוש לספרי דברים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990013187240205171</subfield>
+            <subfield code="8">22473393590005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2= 95 B 2684</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">3</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990013187240205171</subfield>
+            <subfield code="8">22200733150005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">י 70.6</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990013187240205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02532nam a2200469 a 4500</leader>
+          <controlfield tag="001">990018212630205171</controlfield>
+          <controlfield tag="005">20260904205502.0</controlfield>
+          <controlfield tag="008">080717s1998    gau           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0788505076</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001821263NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1573643444</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">BM517.S74</subfield>
+            <subfield code="b">P74 1998</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">99 B 1852=2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">ז 12.6</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">י 69.4</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">Commentary to Sifre Numbers /</subfield>
+            <subfield code="c">Pseudo-Rabad ; edited and annotated according to manuscripts and citations by Herbert W. Basser.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Atlanta, Ga :</subfield>
+            <subfield code="b">Scholars Press,</subfield>
+            <subfield code="c">c1998.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">xxxix, 187 pages ;</subfield>
+            <subfield code="c">29 cm.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">South Florida studies in the history of Judaism ;</subfield>
+            <subfield code="v">no. 189</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שער חלקי: פירוש לסיפרי במדבר.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Consists of Hebrew texts of Sifre to Numbers and of Pseudo-Rabad's commentary; introduction in English.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Traditionally attributed to Avraham ben David, of Posquieres.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and index.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from MRC01-005913495</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from MRC01-005913495</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="600">
+            <subfield code="a">Abraham ben David,</subfield>
+            <subfield code="c">of Posquières,</subfield>
+            <subfield code="d">approximately 1125-1198</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Numbers</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="v">Early works to 1800</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Sifrei.</subfield>
+            <subfield code="p">Numbers</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="v">Early works to 1800</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="775">
+            <subfield code="w">990018231820205171</subfield>
+            <subfield code="t">פירוש לסיפרי במדבר /</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Basser, Herbert W.</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">South Florida studies in the history of Judaism</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="v">no. 189.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">RG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="930">
+            <subfield code="a">KS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">OL</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="945">
+            <subfield code="a">אברהם בן דוד, מפוסקיר, ראב"ד ה:3 פרוש לספרי במדבר</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990018212630205171</subfield>
+            <subfield code="8">22423860090005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2= 99 B 1852</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990018212630205171</subfield>
+            <subfield code="8">22186479770005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">י 69.4</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990018212630205171</recordIdentifier>
+      <recordPosition>2</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01140nam a2200265 a 4500</leader>
+          <controlfield tag="001">990019407010205171</controlfield>
+          <controlfield tag="005">20260803075814.0</controlfield>
+          <controlfield tag="008">050527s1886    li            000 0 ger d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001940701NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">CUY</subfield>
+            <subfield code="c">CUY</subfield>
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">ger</subfield>
+            <subfield code="h">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">24 B 1337</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">24 V 1337</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Buber, Salomon,</subfield>
+            <subfield code="d">1827-1906</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Sammlung agadischer Commentare zum Buche Ester :</subfield>
+            <subfield code="b">Enthält: Midrasch Abba Gorion; Midrasch Ponim Acherim; Midrasch Lekach Tob. Nach Handschriften hrsg. mit kritischen Noten, erklärungen und einer einleitung versehen /</subfield>
+            <subfield code="c">von Salomon Buber ...</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Wilna :</subfield>
+            <subfield code="b">Wittwe et Gebrüder Romm,</subfield>
+            <subfield code="c">1886.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 pages l., xiv, 112 pages ;</subfield>
+            <subfield code="c">24 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Added t.-p. and text in Hebrew.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Book suggested to Google; rejected</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Esther</subfield>
+            <subfield code="v">Introductions</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 70 years from author death date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">csd 200803</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990019407010205171</recordIdentifier>
+      <recordPosition>3</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02691npdaa2200265Ii 4500</leader>
+          <controlfield tag="001">997009277284805171</controlfield>
+          <controlfield tag="005">20260820084005.0</controlfield>
+          <controlfield tag="008">120919k18001996vp      r           heb d</controlfield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="a">eng</subfield>
+            <subfield code="a">ger</subfield>
+            <subfield code="a">arc</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">ARC. 4* 2049 03</subfield>
+            <subfield code="d">ארכיון שרגא אברמסון</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">אברמסון, שרגא,</subfield>
+            <subfield code="d">1915-1996</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">(יוצר הארכיון)</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">סדרה 03: ספרים עם הערות מחקריות.</subfield>
+            <subfield code="n">0003.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">ca. 1800 - 1996.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">Series Record</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">בסדרה: מאות ספרים מספרייתו של פרופ' שרגא אברמסון ובהם רשימות על גבי פתקים ועל דפי הספרים, בכתב ידו, שנעשו לצורך עבודתו המחקרית.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="g">ארכיון שרגא אברמסון, הספרייה הלאומית</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">990050720050205171</subfield>
+            <subfield code="t">ארכיון שרגא אברמסון</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">הספרייה הלאומית</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000007</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">ARC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">VAN 202012</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">VAN 202310</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">upper level archive</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990050720050205171</subfield>
+            <subfield code="8">22504934100005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives Stacks</subfield>
+            <subfield code="d">ARC. 4* 2049 ארכיון שרגא אברמסון</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">80</subfield>
+            <subfield code="g">1</subfield>
+            <subfield code="j">ARC</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009277284805171</recordIdentifier>
+      <recordPosition>4</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T12:09:40+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>
