@@ -1,4 +1,16 @@
-# Midrash Atlas PoC
+# Midrash Atlas
+
+The repository has two explicit tracks: a production data-build pipeline and
+the existing geographic proof of concept. See
+[`docs/repository-tracks.md`](docs/repository-tracks.md) for the boundary.
+
+The first production pipeline is
+[`pipelines/midrash_occurrences`](pipelines/midrash_occurrences/README.md). It
+anchors print and manuscript occurrence source rows in Noam Kashi's RDF and
+emits uncertain relationships for human review instead of silently choosing a
+work.
+
+## Geographic proof of concept
 
 This repository retrieves NLI MARC records and converts them into an
 evidence-preserving atlas dataset. The PoC does not select one authoritative

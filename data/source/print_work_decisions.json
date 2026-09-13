@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "description": "Human-reviewed print-to-RDF work decisions applied after automatic matching.",
+  "decisions": [
+    {
+      "decision_id": "print-work-label:sifrei-zuta-deuteronomy",
+      "target": {
+        "source_work_label": "ספרי זוטא דברים"
+      },
+      "work_uri": "mdr:Hibbur_DeuteronomyZuta",
+      "match_method": "human_confirmed_label_mapping",
+      "decided_by": "Mia",
+      "decided_at": "2026-09-13",
+      "note": "Map the source label ספרי זוטא דברים to the RDF work דברים זוטא."
+    },
+    {
+      "decision_id": "print-work-row:145",
+      "target": {
+        "source_row": 145,
+        "expected_citation": "מדרש דברים רבה, מהד' ש' ליברמן, ירושלים ת\"ש."
+      },
+      "work_uri": "mdr:Hibbur_DeuteronomyRabbah",
+      "match_method": "human_confirmed_inferred_mapping",
+      "decided_by": "Mia",
+      "decided_at": "2026-09-13",
+      "note": "Confirmed the work inferred from the print citation."
+    },
+    {
+      "decision_id": "print-work-row:222",
+      "target": {
+        "source_row": 222,
+        "expected_citation": "ש\"א ורטהימר, בתי מדרשות, ירושלים תרנ\"ג-תרנ\"ז."
+      },
+      "work_uri": "mdr:Hibbur_BateiMidrashot",
+      "match_method": "human_confirmed_inferred_mapping",
+      "decided_by": "Mia",
+      "decided_at": "2026-09-13",
+      "note": "Confirmed the work inferred from the print citation."
+    }
+  ]
+}
