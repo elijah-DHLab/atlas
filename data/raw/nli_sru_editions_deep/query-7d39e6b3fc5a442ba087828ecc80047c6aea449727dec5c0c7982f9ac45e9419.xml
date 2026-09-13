@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>04723nam a2200469 u 4500</leader>
+          <controlfield tag="001">990020016380205171</controlfield>
+          <controlfield tag="005">20260727121848.0</controlfield>
+          <controlfield tag="008">191105s1865    au            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002001638NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)233303939</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM 495.1 A1 W2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">24 A 723</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">24 V 723</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">י 59</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">13606</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">מכילתא.</subfield>
+            <subfield code="f">תרכ"ה.</subfield>
+            <subfield code="g">וינה</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">מכילתא :</subfield>
+            <subfield code="b">... מדרשי רבותינו התנאים לספר שמות ומכונה לרבי ישמעאל עם פירוש מדות סופרים באורים על דרך הפשט והערות בתקון נסחאות ... ועם מבוא ... על מדרשי התורה בכלל ועל דרכי הספר הזה בפשט /</subfield>
+            <subfield code="c">אשר הכינותי אייזק הירש בן מאיר ווייס...</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">מכילתא. תרכ"ה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">ווין :</subfield>
+            <subfield code="b">יעקב שלאסבערג,</subfield>
+            <subfield code="c">תרכ"ה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">8 עמודים לא ממוספרים, 4, XXXV עמודים, 112 דפים ;</subfield>
+            <subfield code="c">26 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="562">
+            <subfield code="a">עותק 8 מצורף אליו מכתב בגרמנית מהמחבר לרפאל קירכהיים. עם הגהות מעטות של רפאל קירכהיים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Book is planned to be digitized by Google.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">ווייס, איזיק הירש,</subfield>
+            <subfield code="d">1815-1905</subfield>
+            <subfield code="v">אוטוגרפים</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">קירכהים, רפאל בן שמעון,</subfield>
+            <subfield code="d">1804-1889</subfield>
+            <subfield code="v">אוטוגרפים</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Mekhilta of R. Ishmael</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">ווייס, איזיק הירש,</subfield>
+            <subfield code="d">1815-1905</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Vienna (Austria)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 150 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">SCH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">HFREE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990020016380205171</subfield>
+            <subfield code="c">IE95476081</subfield>
+            <subfield code="d">FL247275301</subfield>
+            <subfield code="e">מכילתא</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20241108</subfield>
+            <subfield code="i">288</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-jpg|Goobi_Books_jpg-jpg|MODIFIED_MASTER_ALTO-xml|PRESERVATION_MASTER-jp2</subfield>
+            <subfield code="n">master_00000269.jp2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Google books 02082018</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">XNS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">HYL 202002</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="953">
+            <subfield code="a">GSL-0039078</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020016380205171</subfield>
+            <subfield code="8">22482752690005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">24 A 723</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">5</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020016380205171</subfield>
+            <subfield code="8">22261555790005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">י 59</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020016380205171</subfield>
+            <subfield code="8">22261555720005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">24 V 723</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020016380205171</subfield>
+            <subfield code="8">22261555700005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">13606</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">4</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020016380205171</subfield>
+            <subfield code="8">22334308570005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLR</subfield>
+            <subfield code="c">Rare Collection</subfield>
+            <subfield code="d">4= 24 V 723</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">5</subfield>
+            <subfield code="q">Rare Collection</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12303798890005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">תמונה קדמית</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12303798900005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">תמונה עם פרטי בעלות</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32331739730005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">מכילתא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53301958190005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לספר באתר היברו בוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020016380205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990020016380205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T12:41:23+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

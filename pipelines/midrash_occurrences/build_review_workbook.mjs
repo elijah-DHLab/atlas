@@ -181,7 +181,7 @@ async function main() {
     ["Candidate associations", review.print_candidates.filter((row) => row.candidate_mms_id).length],
     ["Manuscript source rows", dataset.manuscripts.length],
     ["All review-queue items", dataset.review_queue.length],
-    ["Open Daniel correction questions", correctionDoc.open_questions.length],
+    ["Open Daniel correction questions", correctionDoc.open_questions.filter((row) => row.status !== "resolved").length],
   ];
   summary.getRange("A18:B18").values = [["Review completion", "Live value"]];
   headerStyle(summary.getRange("A18:B18"));
@@ -249,18 +249,19 @@ async function main() {
   };
 
   const printFields = [
-    "print_id", "source_row", "citation", "source_work_label", "work_label_he", "work_code",
+    "print_id", "source_row", "source_citation", "citation", "source_work_label",
+    "work_label_for_matching", "work_label_he", "work_code",
     "work_uri", "work_match_method", "automatic_work_match_method", "work_decision_id", "place",
     "year", "year_end", "duplicate_of", "canonical_active", "source_correction_id",
-    "source_correction_label", "source_correction_text", "digital_editions", "nli_mms_id", "nli_match_status", "nli_candidate_count",
+    "source_correction_label", "source_correction_text", "digital_editions", "source_nli_mms_id", "nli_mms_id", "nli_match_status", "nli_candidate_count",
     "nli_candidate_mms_ids", "nli_top_candidate_title", "nli_top_candidate_score",
   ];
   addDataSheet(workbook, "Prints", printFields, dataset.prints, {
     freezeColumns: 2,
     widths: { citation: 56, source_work_label: 24, work_label_he: 24, work_uri: 34, work_match_method: 28, automatic_work_match_method: 28, work_decision_id: 34, digital_editions: 34, nli_candidate_mms_ids: 42, nli_top_candidate_title: 48 },
     wrapFields: ["citation", "source_correction_text", "digital_editions", "nli_candidate_mms_ids", "nli_top_candidate_title"],
-    textFields: ["nli_mms_id", "nli_candidate_mms_ids"],
-    identifierFormulaFields: ["nli_mms_id", "nli_candidate_mms_ids"],
+    textFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
+    identifierFormulaFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
   });
 
   addDataSheet(workbook, "Print Corrections", ["correction_id", "source_row", "status", "duplicate_of", "updates", "source_label", "source_text"], correctionDoc.row_corrections.map((row) => ({ ...row, updates: JSON.stringify(row.updates || {}) })), {
@@ -268,17 +269,21 @@ async function main() {
     widths: { correction_id: 30, source_row: 10, status: 12, duplicate_of: 12, updates: 40, source_label: 24, source_text: 80 },
     wrapFields: ["updates", "source_text"],
   });
-  addDataSheet(workbook, "Open Questions", ["question_id", "source_rows", "topic", "owner", "source_label", "source_text", "note"], correctionDoc.open_questions, {
+  addDataSheet(workbook, "Open Questions", ["question_id", "source_rows", "topic", "owner", "question", "answer_options", "note", "source_text"], correctionDoc.open_questions.map((row) => ({
+    ...row,
+    answer_options: JSON.stringify(row.answer_options || {}),
+  })), {
     freezeColumns: 2,
-    widths: { question_id: 30, source_rows: 18, topic: 28, owner: 20, source_label: 24, source_text: 90, note: 50 },
-    wrapFields: ["source_text", "note"],
+    widths: { question_id: 30, source_rows: 18, topic: 28, owner: 20, question: 64, answer_options: 64, note: 50, source_text: 80 },
+    wrapFields: ["question", "answer_options", "source_text", "note"],
   });
 
   const manuscriptFields = [
     "source_id", "source_sheet", "source_row", "project_manuscript_id", "priority_group",
     "priority", "mms_id", "source_mms_value", "shelfmark_label", "source_work_labels",
     "source_work_notes", "notes", "source_record_url", "nli_record_found", "nli_title",
-    "parent_mms_ids", "work_assertion_count",
+    "parent_mms_ids", "work_assertion_count", "source_correction_id",
+    "source_correction_label", "source_correction_evidence",
   ];
   addDataSheet(workbook, "Manuscripts", manuscriptFields, dataset.manuscripts, {
     freezeColumns: 2,
@@ -286,6 +291,18 @@ async function main() {
     wrapFields: ["shelfmark_label", "source_work_labels", "source_work_notes", "notes", "nli_title"],
     textFields: ["mms_id", "source_mms_value", "parent_mms_ids"],
     identifierFormulaFields: ["mms_id", "source_mms_value", "parent_mms_ids"],
+  });
+
+  const marcRelationshipFields = [
+    "scope", "mms_id", "roles", "is_requested", "is_parent", "is_sibling",
+    "parent_mms_ids", "record_kind", "title", "source_print_ids",
+  ];
+  addDataSheet(workbook, "MARC Relationships", marcRelationshipFields, dataset.nli_marc_relationships || [], {
+    freezeColumns: 2,
+    widths: { scope: 14, mms_id: 22, roles: 22, parent_mms_ids: 30, record_kind: 20, title: 56, source_print_ids: 40 },
+    wrapFields: ["title", "source_print_ids"],
+    textFields: ["mms_id", "parent_mms_ids"],
+    identifierFormulaFields: ["mms_id", "parent_mms_ids"],
   });
 
   const assertionFields = [
@@ -335,8 +352,9 @@ async function main() {
     ["Print Candidates", "A1:S18", "print-candidates.png"],
     ["Prints", "A1:S18", "prints.png"],
     ["Print Corrections", "A1:G18", "print-corrections.png"],
-    ["Open Questions", "A1:G10", "open-questions.png"],
-    ["Manuscripts", "A1:Q18", "manuscripts.png"],
+    ["Open Questions", "A1:H10", "open-questions.png"],
+    ["Manuscripts", "A1:T18", "manuscripts.png"],
+    ["MARC Relationships", "A1:J18", "marc-relationships.png"],
     ["Work Assertions", "A1:J18", "work-assertions.png"],
     ["Review Queue", "A1:I18", "review-queue.png"],
     ["RDF Works", "A1:F18", "rdf-works.png"],

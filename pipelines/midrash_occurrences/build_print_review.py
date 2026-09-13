@@ -4,22 +4,12 @@
 from __future__ import annotations
 
 import argparse
-import csv
 import json
 from pathlib import Path
 
 
 def joined(value: object) -> object:
     return " | ".join(str(item) for item in value) if isinstance(value, list) else value
-
-
-def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
-        writer.writeheader()
-        for row in rows:
-            writer.writerow({key: joined(row.get(key)) for key in fields})
 
 
 def parse_args() -> argparse.Namespace:
@@ -142,10 +132,7 @@ def main() -> int:
         "automatic_record_level", "has_digital_service", "score", "score_reasons",
         "candidate_decision", "candidate_note", "reviewer", "reviewer_type", "reviewed_at",
     ]
-    write_csv(args.output_dir / "print_nli_review.csv", review_rows, review_fields)
-    write_csv(
-        args.output_dir / "print_nli_candidates.csv", candidate_rows, candidate_fields
-    )
+    args.output_dir.mkdir(parents=True, exist_ok=True)
     review_document = {
         "schema_version": "0.1.0",
         "record_level_values": {

@@ -32,7 +32,9 @@ def cql_quote(value: str) -> str:
 def query_for(row: dict[str, object], *, include_year: bool = True) -> str | None:
     if row.get("canonical_active") is False:
         return None
-    label = row.get("work_label_he") or row.get("source_work_label")
+    if row.get("nli_mms_id"):
+        return f'alma.mms_id={row["nli_mms_id"]}'
+    label = row.get("work_label_he") or row.get("work_label_for_matching") or row.get("source_work_label")
     if not label:
         citation = str(row.get("citation") or "").strip()
         label = citation.split(",", 1)[0] if citation else None
@@ -81,7 +83,7 @@ def tokens(value: str) -> set[str]:
 
 def candidate_score(row: dict[str, object], candidate: dict[str, object]) -> tuple[float, list[str]]:
     reasons: list[str] = []
-    label = str(row.get("work_label_he") or row.get("source_work_label") or "")
+    label = str(row.get("work_label_he") or row.get("work_label_for_matching") or row.get("source_work_label") or "")
     title_text = " ".join(candidate["titles"])
     label_norm = normalize_label(label)
     title_norm = normalize_label(title_text)
@@ -219,6 +221,19 @@ def main() -> int:
         errors = [candidate for candidate in raw_candidates if "error" in candidate]
         candidates = [candidate for candidate in raw_candidates if "mms_id" in candidate]
         match = classify(row, candidates)
+        supplied_mms_id = str(row.get("nli_mms_id") or "")
+        supplied_candidate = next(
+            (candidate for candidate in match["candidates"] if str(candidate["mms_id"]) == supplied_mms_id),
+            None,
+        )
+        if supplied_candidate:
+            match["candidates"] = [
+                supplied_candidate,
+                *(candidate for candidate in match["candidates"] if candidate is not supplied_candidate),
+            ]
+            match["status"] = "accepted"
+            match["accepted_mms_id"] = supplied_mms_id
+            match["acceptance_basis"] = "source_provided_mms_id"
         if candidates and fallback_query and fallback_query != query and not results.get(query or ""):
             match["fallback_query"] = fallback_query
         if errors:

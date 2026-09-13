@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02192npdaa2200301Ii 4500</leader>
+          <controlfield tag="001">990036089680205171</controlfield>
+          <controlfield tag="005">20260827085337.0</controlfield>
+          <controlfield tag="008">131205k18601890xx                  heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003608968NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="a">yid</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">ARC. 4* 761 01 69</subfield>
+            <subfield code="d">אוסף יהודה ליב גורדון</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">הורוויץ, ישכר בעריש.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">[ca. 1860-1890].</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">13 מכתבים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Archives Cataloging Project 2011-2015</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="g">אוסף יהודה ליב גורדון, הספרייה הלאומית</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">990026490880205171</subfield>
+            <subfield code="t">סדרה 1: התכתבות</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">גורדון, יהודה ליב בן אשר,</subfield>
+            <subfield code="d">1830-1892</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">נמען</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">הספרייה הלאומית</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">ARC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990036089680205171</subfield>
+            <subfield code="c">IE29477882</subfield>
+            <subfield code="d">FL29522870</subfield>
+            <subfield code="e">הורוויץ ישכר בעריש.</subfield>
+            <subfield code="g">archives</subfield>
+            <subfield code="h">20210513</subfield>
+            <subfield code="i">34</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">PRESERVATION_MASTER-tif|DERIVATIVE_COPY-jpg</subfield>
+            <subfield code="n">3608968-10_0002_0001.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">VLE 201312</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990036089680205171</subfield>
+            <subfield code="8">22335046610005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives Stacks</subfield>
+            <subfield code="d">ARC. 4* 761 01 69 אוסף יהודה ליב גורדון</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">ARC</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32361007780005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">הורוויץ  ישכר בעריש.</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990036089680205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:10:19+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

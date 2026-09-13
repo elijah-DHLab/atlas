@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>06226ntm a2200517 a 4500</leader>
+          <controlfield tag="001">990001929610205171</controlfield>
+          <controlfield tag="005">20260912132627.0</controlfield>
+          <controlfield tag="008">070917s1300    xx      r     000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)000192961NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">F 150</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרש תנחומא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">מאה י"ג-י"ד (1300 לערך).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">233 דף.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="340">
+            <subfield code="a">הכותרת בכתיבה מאוחרת. עד דף 18 השלמות בשנתי כתיבות שונות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בכה"י: "ר' תנחומא על התורה הנקרא מדרש ילמדנו"</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">מקביל לנוסח שבמהדורת בובר, כה"י מתואר ע"י בובר בעמ' 147-145 שם, והוא שימש לו לשנויי נוסח ולהשלמת הטכסט.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">חסר מאמצע פרשת נצבים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">עם הוספות אחדות בפנים, בין השאר ליקוטים ממדרש ילמדינו, נדפסו ע"י בובר במהדורתו. לעומת זאת חסר טכסט במקומות אחדים, ונראה שהמעתיק (או מעתיק קודם) דילג על סעיפים אחדים (ראה בקטלוג קאסוטו).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">עם הערות בשוליים במקומות אחדים ובכתיבות שונות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">U. Cassuto, Codices Vaticani Hebraici (codices 1-115), Citta del Vaticano, 1956.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">אלוני. נ. ולוינגר ד. ש., רשימת תצלומי כתבי-היד העבריים במכון. חלק ג : כתבי-היד שבספריית הוואטיקן (ירושלים תשכ"ח)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Bibliothecae Apostolicae Vaticanae codicum manuscriptorum catalogus ... S.E. Assemanus ... et J. S. Assemanus, I: Codices ebraicos et samaritanos (Romae 1756) 453</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: מדרש. אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Hebrew Manuscripts in the Vatican Library; Catalogue, ..., edited by Benjamin Richler, palaeographical and codicological descriptions by Malachi Beit-Arié in collaboration with Nurit Pasternak. Città del Vaticano, Biblioteca Apostolica Vaticana, 2008 (Studi e Testi 438)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Copyright Biblioteca Apostolica Vaticana, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Midrash</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="740">
+            <subfield code="a">מדרש ילמדנו (קטעים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Vatican Library</subfield>
+            <subfield code="x">Vatican City</subfield>
+            <subfield code="c">Vatican City State</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="4" ind2="3" tag="856">
+            <subfield code="u">http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997012813175005171&amp;tab=default_tab&amp;search_scope=RAMBI&amp;vid=NLI_Rambi&amp;lang=iw_IL&amp;offset=0</subfield>
+            <subfield code="z">For related article in RAMBI, click here</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000021</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Vatican Library vatican IIIF 10062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">KAD 200701</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">KBR 200701</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">KYD 201608</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">KRB 200701</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Vatican Library</subfield>
+            <subfield code="x">Vatican City</subfield>
+            <subfield code="c">Vatican City State</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ebr. 34</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="942">
+            <subfield code="a">Catalogue Allony-Loewinger Vatican</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">34</subfield>
+            <subfield code="0">987007606007205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MIC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990001929610205171</subfield>
+            <subfield code="8">22328870170005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">R mss microfilms</subfield>
+            <subfield code="d">F 150</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">RMSS</subfield>
+            <subfield code="k">#</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53299700330005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">קישור לתמונה באמצעות IIIF</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990001929610205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53299700370005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">For online version, click here</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990001929610205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990001929610205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:10:13+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

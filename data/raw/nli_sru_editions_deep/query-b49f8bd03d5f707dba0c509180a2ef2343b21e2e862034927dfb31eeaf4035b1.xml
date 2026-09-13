@@ -1,0 +1,2241 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>10</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01873nam a2200457 a 4500</leader>
+          <controlfield tag="001">990010004020205171</controlfield>
+          <controlfield tag="005">20260904173516.0</controlfield>
+          <controlfield tag="008">191104m19131916gw            000 0 ger d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001000402NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)10686016</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">ger</subfield>
+            <subfield code="h">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">PJ 5054 A36 A67 1913</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">85 B 2352</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">13730</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="100">
+            <subfield code="a">Ahad Ha'am,</subfield>
+            <subfield code="d">1856-1927</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Am Scheidewege /</subfield>
+            <subfield code="c">Achad-Haam ; aus dem Hebräischen von Israel Friedlaender.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">2. verb. und verm. Aufl.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Berlin :</subfield>
+            <subfield code="b">Jüdischer Verlag,</subfield>
+            <subfield code="c">1913-1916.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 v ;</subfield>
+            <subfield code="c">24 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Vol. 2: aus dem Hebräischen von Harry Torczyner.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Vol. 2, copies 1-3,6: 2. Aufl.; copies 2,4-5,7-8: without edition statement.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Planned in 3 v.; no more published.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Vol.1,c.2 was: 72 B 1975; v.1-2,c.3 was: 31 V 3011; v.2, c.1,2 were: 72 B 1975; copy 4, v. 1-2 in 1 was: 72 B 1975</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HUJ-000092348</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HUJ-000092348</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 105</subfield>
+            <subfield code="b">-7</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 310</subfield>
+            <subfield code="b">-1(S) of v. 1-2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Hebrew literature</subfield>
+            <subfield code="v">Translations into German</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Jews</subfield>
+            <subfield code="x">Politics and government</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Friedlaender, Israel,</subfield>
+            <subfield code="d">1876-1920</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Tur-Sinai, Naphtali H.</subfield>
+            <subfield code="q">(Naphtali Herz),</subfield>
+            <subfield code="d">1886-1973</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">SCH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">VG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="953">
+            <subfield code="a">GSL-0073874</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010004020205171</subfield>
+            <subfield code="8">22481976800005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">85 B 2352</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">11</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010004020205171</subfield>
+            <subfield code="8">22247122480005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">13730</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010004020205171</subfield>
+            <subfield code="8">22586379820005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">85 B 2352</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">2</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990010004020205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>86352npdaa2202221 a 4500</leader>
+          <controlfield tag="001">990047990670205171</controlfield>
+          <controlfield tag="005">20260812141208.0</controlfield>
+          <controlfield tag="008">181105k19161922xx                  rus d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)004799067NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">rus</subfield>
+            <subfield code="a">heb</subfield>
+            <subfield code="a">eng</subfield>
+            <subfield code="a">yid</subfield>
+            <subfield code="a">ger</subfield>
+            <subfield code="a">fre</subfield>
+            <subfield code="a">lit</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">P1-10</subfield>
+            <subfield code="d">Dubnow, Simon - Private Collection</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Dubnow, Simon,</subfield>
+            <subfield code="d">1860-1941</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Correspondence.</subfield>
+            <subfield code="n">010.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1916-1922.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">5</subfield>
+            <subfield code="f">Files</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Manuscript,Typewriter</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">Includes letters from Y. Rozov, H. Friedlander, N. Friedman, S. Lozinsky, D (B.) Goldberg, M. Ehrenpreis, S. Vengerov, M. Soloveitchik and others. Some letters reflect Simon Dubnow's contacts with the Soviet authorities (including his emigration), others are related to family matters.</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">מכתבים אל דובנוב וממנו, התכתבות בקשר ליציאה מרוסיה 1922-1917 (, כיתוב על מעטפה שבתיק: "Разные письма 1917-1922 в России (с делом о выезде 1920-22) (пачка 5-я)")</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מהרי פרידנוולד, נשיא הפדרציה של ציונים אמריקאיים, לישראל רוזוב ([אביב 1917?], אנגלית, רשום בידו של דובנוב: Получено 10(23).4.1917)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מישראל רוזוב לדובנוב (10.4.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מישראל רוזוב לדובנוב (5.8.1918, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מדובנוב לישראל פרידלנדר (6.4.1917, אנגלית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מוועד החברה היהודית לחינוך מחוץ לכותלי בית הספר לדובנוב (1917?, רוסית, רשום בידי דובנוב: Сожалею (о) невозможности приехать для лекции)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מישראל פרידלנדר לדובנוב (12.6.1917, אנגלית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) רשימת דובנוב על משלוח כתב היד המלא ב-20.4.1917 (?) (28.3./10.4.1917, אנגלית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מהחברה היהודית לפרסומים (פילדלפיה) לדובנוב (29.3.1917?, אנגלית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מלאו מוצקין, לאון חזנוביץ, ולדימיר גרוסמן לדובנוב (9.12.1917, רוסית באותיות לטיניות)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מאודסה (המפלגה העממית) לדובנוב ומאיר קריינין (20.10.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מוועד הנגידים של המכון הפוליטכני ביקתרינוסלב לדובנוב (16.1.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מוועד הנגידים של המכון הפוליטכני ביקתרינוסלב (חתום: ארקדי פרס [Аркадий Пресс]) לדובנוב (19.9.1917, רוסית, רשום בידו של דובנוב: Письмом 23.10 (1917) обещал приехать ок. 15 янв. до 15 марта (1918) и прочитать Курс - Введение в евр. Историю (на рус. яз.), если полит. разруха этому не помешает.)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) יומן ועד הנגידים של המכון הפוליטכני ביקתרינוסלב (11.4.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) תזכיר הוועדה, אשר נבחרה בישיבת מועצת הנגידים ב-11.4.1917 [על מצב המכון הפולי טכני היהודי ביקתרינוסלב] (אחרי 11.4.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב ממערכת כתב העת Вестник еврейского просвещения לדובנוב (10.1.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מחברת מניות Муравей לדובנוב (26.8.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מהוועד המרכזי של ההסתדרות הציונית ברוסיה [על הצהרת בלפור, חתום: אברהם אידלסון] (ט' כסלו תרע"ח (24.11.1917), עברית, בתחתית הדף ברכתו של דובנוב ומעליה רשום: על פי מקרה לא נשלחה תשובתי)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מהוועד המרכזי של ההסתדרות הציונית ברוסיה לדובנוב (כ"ג טבת תרע"ח (7.1.1918), עברית, רשום בידו של דובנטב: 29.12.1917, אי אפשר עד גמר עבודתי בחצי מארט)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מנפתלי פרידמן לוועד הקבוצה הלאומית ח(חתום: המזכיר ל' זאלקינד) (11.5.1917, רוסית, בדף האחורי: מכתבו של בנימין מנדל? לדובנוב, 13.5.1917)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מהלשכה הקופנהגנית של ההסתדרות הציונית (חתום: שמעון ברנשטיין) לדובנוב (12.10.1917, רוסית, בדף האחורי רשום בידו של דובנוב: Перевод Евр. Ист. в Палестине)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב משלמה שפירא (אודסה) לדובנוב (ספטמבר 1917, רוסית, על הטופס: Еврейская Национальная Демократическая Партия в России)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מהוועד המרכזי של 'מכבי' (אודסה) (5.9.1917, רוסית, על הטופס: Центральный Комитет Всероссийского Союза Еврейских Спортивных Клубов «Маккаби»)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב ממערכת כתב העת 'מכבי' (אודסה) (5.12.1917, רוסית, על הטופס: Редакция и Контора ежемесячного иллюстрированного журнала «Маккаби»)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מהוועדה להקמת הקרן על שם שמעון פרוג (ג. הימלפרב, מנחם אוסישקין, חיים נחמן ביאליק) לדובנוב (27.9.1916, רוסית, על הטופס: Еврейское Литературно-Научное Общество - Комиссия по учреждению фонда имени С. Г. Фруга)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב ממקסים לזרסון (Максим Яковлевич Лазерсон) לדובנוב (30.12.1916, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מאמילי בורמן (, Эмилий Николаевич Борманבן דודו של וסילי ברמןВасилий Лазаревич Берман, ) לדובנוב (21.12.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מסטודנט ג' קאבונובסקי (יליזאווטגראד, Г. Кавуновский) לדובנוב (9.6.1917, רוסית, 12 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מסטודנט ג' קאבונובסקי (יליזאווטגראד) לדובנוב (27.7.1917, רוסית, 8 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מיהודית לובושיצקי (Юдифь Соломоновна Любошицкая, אודסה) לדובנוב (10.1.1917 (צ"ל, כנראה, 10.1.1918), רוסית, 4 עמודים, עמ' 4 - חישוביו של דובנוב; בראשית מכתב הערתו של דובנוב: 1 июня (1918?): Просил счет прислать сюда, а деньги Троцкому (в) Одессе)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב ממרקוס גייליקמן (Маркус Гейликман, מוסקווה) לדובנוב (30.12.1916, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מברוך טופורובסקי (Б. Топоровский, יקתרינוסלב) לדובנוב (דצמבר 1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מברוך טופורובסקי (Б. Топоровский, יקתרינוסלב) לדובנוב (אין תאריך]סוף 1916 - ראשית 1917[, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב משמואל לוזינסקי (Самуил Горациевич Лозинский) לדובנוב (15.10.1917, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מיעקב דובנוב (בנו) לדובנוב (9.9.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מסשה רוכלין ([שאבסין?], קרובתו [אשתו של אחיו?] של דובנוב) לדובנוב (2.6.1917, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מר' קרסין (Р. Кресин, חרבין) לדובנוב (6.1.1917, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מכתב מאבא לב (Абель Лев, Дивизионный обоз 26 дивизии לדובנוב (1917, יידיש, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) מברק מיוסיף טרוצקי (טרונסקי, בן גיסו של דובנוב) לדובנוב (26.11.1917, 28.11.1917, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(1) &lt;&gt;</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מר"מ גולדברג ( P. М. Гольдберг, אשתו של יצחק גולדברג, מוסקווה) לדובנוב (26.7.1918, רוסית, בדף האחורי רשום בידו של דובנוב: 29 июля получено 15 ½ ф. пшеничной муки)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מכריסטופור קוצ'וק-יואנסוב (אובנסיאן, Христиан Иванович Кучук-Иоаннесов, 1852-?) לדובנוב (11.11.1918, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מוורה ק. קורובקובה ומחיים (ויטלי) קורובקוב (מוסקווה) לדובנוב (24.12.1918, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מחיים קורובקוב לדובנוב (20.11.1918, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מי' יוסלבה (, И. Иоселеваעוזרת של נפתלי פרידמן) לדובנוב (11(24).5.1918, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מדב (בוריס) גולדברג לדובנוב (4.7.1918, עברית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) תכנית הספר 'היהודים במהפכה הרוסית' (דוד זסלבסקי, ולדימיר קנטורוביץ', יוסף ישונסקי; Д. И. Заславский, В. А. Канторович, И. В. Яшунский) (1918, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב ממשה גליקסון (מוסקווה) לדובנוב (14.4.1918, עברית, 4 עמודים (2 ריקים), על הטופס: המערכת והקונטורה של 'העם', מוסקבה, ארגז הפוסטה 1242.)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מגריגורי גולדברג לדובנוב (Григорий Абрамович Гольдберг, על משא ומתן עם זרח גרינברג) (5.12.1918, רוסית, רשום בידו של דובנוב: Отклонил)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב משמואל לוזינסקי (С. Г. Лозинский) לדובנוב (על גרינברג, אוניברסיטה ועוד) (18.12.1918, רוסית, רשום בידו של דובנוב: Отклонил)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) תכנית הקורסים לידיעת ארץ ישראל (Программа курсов палестиноведения) (1918, רוסית, סמליל: Палестинская Комиссия при Центральном Комитете Сионистской Организации - Курсы Палестиноведения)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מבוריס גולדברג (יושב ראש של המחלקה הפלשתינאייט) לדובנוב (כ"ח ניסן תרע"ח (10.4.1918), עברית, על הטופס: הועד המרכזי של ההסתדרות הציונית ברוסיה)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מפלטיאל דיקשטיין (דייקן) ושמואל אייזנשטדט לדובנוב (ט"ו תמוז תרע"ח (25.6.1918), עברית, על הטופס: החברה המדעית העברית "המשפט העברי")</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) Курсы Палестиноведения при Палестинском отделе Ц. К. Сионистской Организации в России - Программа Курсов (29.4.1918 (פתיחת הקורסים), רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) שאלון לספר 'יהודים במהפכה הרוסית' (1918, רוסית, על הטופס: Редакция издания «Евреи в русской революции»)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מהוצאת ספרים 'קדימה' לדובנוב (18.10.1918, רוסית, על הטופס: Акционерное Общество Издательского и Печатного дела «Кадима»)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מלאון חזנוביץ' לדובנוב (21.6.1918, רוסית, על הטופס: Judiska Pressbyran)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מראובן רובינשטיין לדובנוב (11(16?).12.1918?, עברית, על הטופס: הועד המרכזי של ההסתדרות הציונית ברוסיה)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב מלאון חזנוביץ לדובנוב (25.10.1918, צרפתית, במכתב הערותיו של דובנוב)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) תכנית הספר 'בעיות היהדות המודרנית' (Probleme des Modernen Judentums, הוצאת ספרים Judäa, Stockholm) (1918, גרמנית, 4 עמודים (2 ריקים), באחד העמודים הריקים רשום בידו של דובנוב: Письма Пресбюро (Хазанович) из Стокгольма 1918)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב ממרדכי אהרנפרייז (הרב הראשי של שוודיה) לדובנוב (31.8.1918, גרמנית, על הטופס: Nationernas Bibliotek (Bibliothek der Nationen))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב ממרדכי אהרנפרייז ואלפרד ינסן (Jensen, מעין נספח למכתב הקודם) (27.9.1918, גרמנית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) פרוספקט של Bibliothek der Nationen (ינואר 1918, גרמנית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(2) מכתב ממרדכי אהרנפרייז לדובנוב (10.1.1918, גרמנית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מג' קאנל (Канель) לדובנוב (7.8.1919, רוסית, על הזכרת שמות נשים, שנאנסו על ידי קוזקים, ב-Еврейская Старина)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב משלום ביילין (אירקוטסק) לדובנוב (ה' אדר תרע"ח (4[17].2.1918), יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מחיים קורובקוב לדובנוב (אין תאריך]1919?[, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מסטודנטית פאינה סלפיאן מפרילוקי ( פלךפולטבה) לדובנוב (28.5.1919, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מסמיון ונגרוב (ללא שם נמען) (1919, רוסית, 4 עמודים (1 ריק), בו הערתו של דובנוב: Словарь С. А. Венгерова. הערתו של דובנוב בשולי המכתב: Послать краткие сведения. Отв. 25 мая. На эти вопросы ответил вкратце 25.5.1919)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב משלמה גפשטיין (С. К. Гепштейн) לדובנוב (3.6.1919, רוסית, על הטופס: Центральный Комитет Сионистской Организации в России: Литературно-Издательский Отдел)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מהוצאת ספרים 'קדימה' (А. И. Рапопорт) לדובנוב (3.6.1919, רוסית, על הטופס: Акционерное Общество Издательского и Печатного дела «Кадима». Типография)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מהוצאת ספרים Еврейский Мир (М. А. Эберлин, מוסקווה) לדובנוב (29.10.1918, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מצבי קאנל לדובנוב (א' אלול תרע"ט (27.8.1919) תאריך המכתב השגוי: 25.8.1919, עברית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב משלמה גפשטיין (הוצאת ספרים 'קדימה') לדובנוב (3.6.1919, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מהוצאת ספרים 'קדימה' לדובנוב (24.7.1918, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מיעקב ויהודית קלבנוב (רומני, פלך פולטבה) לדובנוב (10.8.(1919?), רוסית, 8 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מאהרון גורביץ' (א. א. בן-גור) לדובנוב (14.6.1919, רוסית, 8 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מאליהו גאלאנט (קייב) לדובנוב (18.4.(9.?)1919, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מיעקב קלבנוב (רומני, פלך פולטבה) לדובנוב (30.11.(13.12.)1919, רוסית, 6 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מיעקב קלבנוב (רומני, פלך פולטבה) לדובנוב (25.5.1919, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מיהודית קלבנוב (רומני, פלך פולטבה) לדובנוב (16.7.1920, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב (גלויה) מיעקב ולודמילה (?) קלבנוב לדובנוב (12.5.1919, רוסית, חותמת הדואר: 19.5.1919)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מר' גולדברג לדובנוב (10.8.1919, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מבוריס גולדברג Б. А. Гольдберг)) לדובנוב (2.2.1919, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מר' גולדברג (מוסקווה) לדובנוב (8.5.1919?, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מחיים קורובקוב (מוסקווה) לדובנוב (28.4.1919, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(3) מכתב מחיים קורובקוב (מוסקווה) לדובנוב (אין תאריך, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מדובנוב ל-Господину Председателю Литовской Комиссии по исполнению мирного договора с Россией в Москве (27.6.1921, רוסית, 4 עמודים (2 ריקים), צילום עמ' 1)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מדובנוב לוועד החברה ההיסטורית-אתנוגרפית היהודית (26.8.1921, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מפינחס דובינסקי לדובנוב (20-25.11.1920?, יידיש, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מוורה (יהודית?) קורובקובה (Вера Константиновна Коробкова) לדובנוב (29.3.1920, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מחיים קורובקוב (מוסקווה) לדובנוב (15.9.1920, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מפאינה סלפיאן (חרקוב, Фаина Моисеевна Слепян) לדובנוב (28.8.1920, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מג"ס לנדאו (Г. С. Ландау, קאאפעראטיווע געזעלשאפט "אידישע פאלקס-פארלאג", קיעוו - פעטראגראד) לדונוב (1.3.1920, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מנחום שטיף, אליהו צ'ריקובר, ה' לאנדוי ויעקב לשצ'ינסקי (קאאפעראטיווע געזעלשאפט "אידישער פאלקס-פארלאג") לדובנוב (31.10.1920, יידיש, תיארוך על פי תאריך הקבלה)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מפינחס דובינסקי (מוסקווה, קאאפעראטיווע געזעלשאפט "אידישער פאלקס-פארלאג") לדובנוב (5.5.1920, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב ממיכאל מיש (Михаил Игнатьевич Мыш) לדובנוב (21.10.1920, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) 'מכתב למערכת' מאת דובנוב (ינואר 1921, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מפינחס דובינסקי (מוסקווה) לדובנוב (11.1.1921, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מוורה קורובקובה לדובנוב (1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מבוריס קאופמן לדובנוב (23.11.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מגנריך ארליך וסופיה דובנוב-ארליך (ורשה) לדובנוב (1.12.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מהמחלקה היהודית של משרד החינוך של לטוויה לדובנוב (11.1.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב מאת דובנוב לשלמה ורמל (Соломон Самуилович Вермель, מוסקווה) (14.1.1922, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב משלמה ורמל (מוסקווה) לדובנוב (25.1.1922, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב משלמה ורמל (מוסקווה) לדובנוב (6.3.1922, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב משלמה ורמל (מוסקווה) לדובנוב (29.3.1922, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(4) מכתב ממירקין לדובנוב (9.10.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מאת דובנוב לקומיסריון לענייני חוץ (5.4.1921, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מאת דובנוב לשר לענייני היהודים בליטא מנחם סולובייצ'יק (5.7.1921, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) אל הקומיסריון לענייני חוץ מאת דובנוב, אל הקונסוליה הליטאית מאת דובנוב (10.7.1921, 26.8.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) רשימת הספרים לנסיעה של דובנוב (1922, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) הצהרה של דובנוב על כתבי יד וספרים שהוא רוצא להוציא לחו"ל (22.9.1921, רוסית, כתב יד)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) הצהרה של דובנוב על כתבי יד וספרים שהוא רוצה להוציא לחו"ל (22.9.1921, רוסית, 4 עמודים (2 ריקים), הדפסה וכתב יד)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) אל הקומיסריון העממי לענייני חוץ, הצהרתו של דובנוב (20.1.1922, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) אל הקומיסריון העממי לענייני חוץ, מכתבו של דובנוב (עם תיקוניו) (20.1.1922, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מדובנוב למנחם סולוביצ'יק, השר לענייני היהודים בליטא (25.2.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (20.10.1921, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (22.12.1920, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (27.12.1920, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (12.2.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (12.4.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (19.4.1921, רוסית, 4 עמודים (2 ריקים), הדף הראשון מתפורר)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (15.6.1921, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (2.7.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (8.7.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (9.(8.)7.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (22.7.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (21.1.1922, רוסית, 4 עמודים)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (7.3.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מאת דובנוב ליושב הראש של מועצת הקומיסרים העממיים ו"י לנין (13.1.1922, רוסית, 4 עמודים (2 ריקים), רשום בידו של דובנוב: Не подано)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב אל הקומיסריון העממי לענייני חוץ מאת הנציגות הליטאית ברוסיה (לגבי יציאתו של דובנוב) (17.1.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (20.3.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (5.4.1922, רוסית, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (21.4.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (13.5.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מראובן רובינשטיין לדובנוב (25.2.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מהנציגות הליטאית לקומיסריון העממי לענייני חוץ (לגבי דובנוב) (מרס 1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) דער באשלוס ועגן דער פרעמיע אפ'ן נאמען פון דער היסטאריקער דובנאוו צו זיין 60-יאריקן יובעום (1920?, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (10.12.1920, רוסית, 4 עמודים (2 ריקים))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (29.1.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק למשרד החוץ הליטאי (לגבי דובנוב) (22.5.1921, רוסית, רשום בידו של דובנוב: Перевод письма послан. Евр. М-вом (в) М.И.Д.)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (22.5.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מנחם סולוביצ'יק לדובנוב (11.7.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (26.8.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (10.3.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (20.12.1921, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (5.3.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק לדובנוב (6.4.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב בליטאית (11.10.1921, ליטאית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב למנהל המדור היהודי של הקומיסריון לענייני הלאומים מהקומיסריון לענייני חוץ (לגבי דובנוב) (26.1.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנהל המדור היהודי של הקומיסריון לענייני הלאומים לקומיסריון לענייני חוץ (לגבי דובנוב) (23.1.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מנהל המדור היהודי של הקומיסריון לענייני חוץ לדובנוב (30.1.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) קטע ממכתב (אולי, של מנחם סולוביצ'יק) לראובן רובינשטיין (לגבי דובנוב) (ראשית דצמבר 1921, רוסית, ליטאית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) קטע ממכתב (אולי, של מנחם סולוביצ'יק) לראובן רובינשטיין (לגבי דובנוב) (5.3.1922, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב ממנחם סולוביצ'יק ליורי (יורגיס) באלטרושאיטיס, נציג ליטא ברוסיה (לגבי דובנוב) (סוף 1921?, רוסית)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מברק ממנחם סולוביצ'יק לדובנוב (21.2.1922, רוסית באותיות לטיניות)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מזליג קלמנוביץ' לדובנוב (27.8.1922, יידיש, 4 עמודים (1 ריק))</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מזליג קלמנוביץ לדובנוב (24.7.1922, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מזליג קלמנוביץ' לדובנוב (3.8.1922, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">(5) מכתב מזליג קלמנוביץ' לדובנוב (9.9.1922, יידיש)</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">990048034310205171</subfield>
+            <subfield code="t">Dubnow, Simon</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Archives of the Jewish People</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">CAHJP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">beb 202405</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990047990670205171</subfield>
+            <subfield code="8">22260628330005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives - CAHJP_IL Stacks</subfield>
+            <subfield code="d">P1-10 Dubnow, Simon - Private Collection</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">CAHJP_IL</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990047990670205171</recordIdentifier>
+      <recordPosition>2</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>04060npdaa2200385Ii 4500</leader>
+          <controlfield tag="001">990038183950205171</controlfield>
+          <controlfield tag="005">20260811074725.0</controlfield>
+          <controlfield tag="008">150421s1916    xx      |           und d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003818395NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">und</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="c">V 1180 / 1465</subfield>
+            <subfield code="d">אוסף תווי ספר</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">V 1180 01 02 1465</subfield>
+            <subfield code="d">Ex libris Collection</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">Ex libris Hans Friedlander.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="246">
+            <subfield code="i">כותר בעברית:</subfield>
+            <subfield code="a">תו ספר של הנס פרידלנדר.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">Bookplate of Hans Friedlander.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1916.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 bookplate</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">גון זית. אדם עירום עומד עם גבו לתמונה. מחזיק ביד אחת חרב ובשניה מגן. עומד ומשקיף על הנוף. הצייר: E.A.E. 1916.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Archives Cataloging Project 2011-2015</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו נרשמה והונגשה במסגרת "פרויקט אוצרות ומוצאות", לזכרו של קולונל סימור ג'. פומנרץ, באדיבות ג'יי והוטי פומרנץ.</subfield>
+            <subfield code="b">This record was made available as part of the "Roots and Routes Project", in memory of Colonel Seymour J. Pomrenze, with thanks to Jay and Huti Pomrenze.</subfield>
+            <subfield code="h">Ex libris Collection, The National Library of Israel</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Bookplates</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997012289974205171</subfield>
+            <subfield code="t">סדרה 02: תווי ספר שנאספו ע"י הספרייה הלאומית.</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">הספרייה הלאומית</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">ARC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990038183950205171</subfield>
+            <subfield code="c">IE270379458</subfield>
+            <subfield code="d">FL270379464</subfield>
+            <subfield code="e">Ex libris Hans Friedlander.</subfield>
+            <subfield code="g">archives</subfield>
+            <subfield code="h">20251117</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">1</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">PRESERVATION_MASTER-tif|DERIVATIVE_COPY-jpg</subfield>
+            <subfield code="l">ARC-Ex-Libris_NLI1250651</subfield>
+            <subfield code="n">NLI1250651_0002.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">VAS 202305</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">VTG 201304</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="952">
+            <subfield code="f">אין מגבלת פרטיות</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990038183950205171</subfield>
+            <subfield code="8">22563554090005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives Stacks</subfield>
+            <subfield code="d">V 1180 01 02 1465 Ex libris Collection</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">ARC</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32589632950005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">Ex libris Hans Friedlander.</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990038183950205171</recordIdentifier>
+      <recordPosition>3</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01787ccm a2200397 a 4500</leader>
+          <controlfield tag="001">990030630520205171</controlfield>
+          <controlfield tag="005">20260506085413.0</controlfield>
+          <controlfield tag="008">940316m18961916gw ||a         n    ger d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003063052NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)2358203</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">GZM</subfield>
+            <subfield code="c">GZM</subfield>
+            <subfield code="d">OCL</subfield>
+            <subfield code="d">OCLCG</subfield>
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">ger</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="084">
+            <subfield code="a">784.3</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">PC 719(11,31)</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">Gedichte von Goethe in Compositionen /</subfield>
+            <subfield code="c">herausgegeben von Max Friedlaender.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Weimar :</subfield>
+            <subfield code="b">Goethe-Gesellschaft,</subfield>
+            <subfield code="c">1896-1916.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 v. if music ;</subfield>
+            <subfield code="c">33 cm.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">Schriften der Goethe-Gesellschaft ;</subfield>
+            <subfield code="v">11., 31. Bd.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Vol. 1 has title: Gedichte von Goethe in Compositionen seiner Zeitgenossen.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">For solo voice with piano accompaniment.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">German words.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and index.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Backstage Retro-Cataloging Project 2011-12 [ocm29975847]</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">Goethe, Johann Wolfgang von,</subfield>
+            <subfield code="d">1749-1832</subfield>
+            <subfield code="v">Musical settings</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="740">
+            <subfield code="a">Gedichte von Goethe in Compositionen seiner Zeitgenossen.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="740">
+            <subfield code="a">Gedichte von Goethe in Kompositionen seiner Zeitgenossen.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">990002811640205171</subfield>
+            <subfield code="g">no:11</subfield>
+            <subfield code="g">iss:31</subfield>
+            <subfield code="4">ANA</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Goethe, Johann Wolfgang von,</subfield>
+            <subfield code="d">1749-1832.</subfield>
+            <subfield code="t">Poems.</subfield>
+            <subfield code="k">Selections</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Friedlaender, Max,</subfield>
+            <subfield code="d">1852-1934</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">Schriften der Goethe-Gesellschaft</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="v">11., 31. Bd.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">איסור העתקה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="980">
+            <subfield code="a">Songs with piano</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="987">
+            <subfield code="l">20110606</subfield>
+            <subfield code="s">ocm29975847</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">SCORE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990030630520205171</subfield>
+            <subfield code="8">22586025920005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">PC 719(11,31)</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">2</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990002811640205171</subfield>
+            <subfield code="8">22473097680005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2= PC 719</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:11 1896 until:11 1896</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990030630520205171</recordIdentifier>
+      <recordPosition>4</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01966nam a2200469 a 4500</leader>
+          <controlfield tag="001">990019892560205171</controlfield>
+          <controlfield tag="005">20260803081842.0</controlfield>
+          <controlfield tag="008">050527m19161920pau           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001989256NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)6901300</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="h">rus</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">DS135.R9</subfield>
+            <subfield code="b">D78</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">32 B 2336</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MIC 739</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">32 V 2336</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">RAB 1902</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">קב 4006</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Dubnow, Simon,</subfield>
+            <subfield code="d">1860-1941</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">History of the Jews in Russia and Poland :</subfield>
+            <subfield code="b">from the earliest times until the present day /</subfield>
+            <subfield code="c">by S. M. Dubnow ; translated from the Russian by I. Friedlaender.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="246">
+            <subfield code="a">History of the Jews in Russia and Poland</subfield>
+            <subfield code="h">[microform]</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Philadelphia :</subfield>
+            <subfield code="b">Jewish Publication Society of America,</subfield>
+            <subfield code="c">1916-1920.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">3 v ;</subfield>
+            <subfield code="c">20 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Copy 7: Zug, Swizerland : Inter Documentation Co., [197-?]. -- 23 cards in box ; 9 x 12 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Bibliography: v. 3, p. 171-203.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">v. 1. From the begining until the death of Alexander I (1825). 1916.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">v. 2. From the death of Alexander I until the death of Alexander III (1825-1894). 1918.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">v. 3. From the accession of Nicholas II until the present day ... and Index. 1920.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor RAB</subfield>
+            <subfield code="b">-5 (v.1,2,3)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Book suggested to Google; rejected</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Jews</subfield>
+            <subfield code="z">Soviet Union</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Jews</subfield>
+            <subfield code="z">Poland</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Friedlaender, Israel,</subfield>
+            <subfield code="d">1876-1920</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Jewish Publication Society of America</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 70 years from author death date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">lta 201310</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MIC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019892560205171</subfield>
+            <subfield code="8">22473597540005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">32 B 2336</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">8</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:3</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019892560205171</subfield>
+            <subfield code="8">22473571910005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">32 V 2336</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">5</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:3</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019892560205171</subfield>
+            <subfield code="8">22229769750005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">קב 4006</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">3</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:3</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019892560205171</subfield>
+            <subfield code="8">22565593470005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">R Stacks</subfield>
+            <subfield code="d">32 B 2336</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">3</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:3</subfield>
+            <subfield code="j">RSTACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">4</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990019892560205171</recordIdentifier>
+      <recordPosition>5</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01161naa a2200241 u 4500</leader>
+          <controlfield tag="001">997009165684805171</controlfield>
+          <controlfield tag="005">20260905171553.0</controlfield>
+          <controlfield tag="008">201111s1916    xx      r     000 0 eng d</controlfield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Friedlaender, Israel,</subfield>
+            <subfield code="d">1876-1920</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Note on "An Autograph Responsum of Maimonides" ("JQR.", VI, 225 ff.).</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">Maimonides, Moses,</subfield>
+            <subfield code="d">1135-1204</subfield>
+            <subfield code="v">Autographs</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Responsa</subfield>
+            <subfield code="y">12th century</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Manuscripts, Judeo-Arabic</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="773">
+            <subfield code="t">Jewish Quarterly Review</subfield>
+            <subfield code="x">0021-6682</subfield>
+            <subfield code="g">6,4 (1916) 588-589</subfield>
+          </datafield>
+          <datafield ind1="4" ind2="2" tag="856">
+            <subfield code="u">https://uli.nli.org.il/discovery/search?query=issn,exact,0021-6682&amp;tab=LibraryCatalog&amp;search_scope=MyInstitution&amp;vid=972NNL_ULI_C:MAIN</subfield>
+            <subfield code="z">Locate this publication in Israeli libraries</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">RAMBI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="916">
+            <subfield code="a">Jewish Quarterly Review. Merion Station, PA</subfield>
+            <subfield code="b">JQR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">rar 202012</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">rnb 202011</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARTICLE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22464897210005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">PB 946</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">358</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 1889 until:^ 2012</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22483120380005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2= PB 946</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">6</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:35 1945 until:111 2021</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22281021040005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">6656.5</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">5</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:45 1955 until:48 1957</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judica Display -  Periodicals</subfield>
+            <subfield code="d">ד 36</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">JRR_DPP</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">4</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22281025720005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">ד 36</subfield>
+            <subfield code="e">check_holdings</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">5</subfield>
+            <subfield code="q">NLI Library</subfield>
+            <subfield code="t">1-20, 1888/89-1907/08; NS. 1-98, 1910/11-2008</subfield>
+            <subfield code="t">Not for loan</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22586173820005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">PB 946</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">82</subfield>
+            <subfield code="g">82</subfield>
+            <subfield code="v">from:8 1917-1918 until:87 1997</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">6</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53353118410005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997009165684805171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009165684805171</recordIdentifier>
+      <recordPosition>6</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01618nam a2200385 a 4500</leader>
+          <controlfield tag="001">990010202360205171</controlfield>
+          <controlfield tag="005">20260904222738.0</controlfield>
+          <controlfield tag="008">050530s1916    enk           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001020236NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)49916635</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM 517.4 P71 E5</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">47 B 1139</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">13621</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">Pirqe Rabbi Eliezer.</subfield>
+            <subfield code="l">English.</subfield>
+            <subfield code="f">1916.</subfield>
+            <subfield code="g">London</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Pirke de Rabbi Eliezer :</subfield>
+            <subfield code="b">(The chapters of Rabbi Eliezer the Great) according to the text of the manuscript belonging to Abraham Epstein of Vienna /</subfield>
+            <subfield code="c">translated and annotated with introduction and indices by Gerald Friedlander.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">Chapters of Rabbi Eliezer the Great</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">London :</subfield>
+            <subfield code="b">K. Paul, Trench, Trubner &amp; Co,</subfield>
+            <subfield code="c">1916.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">lx, 490 pages ;</subfield>
+            <subfield code="c">22 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and indexes.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HUJ-000148393</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: BAR-001113479</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 43</subfield>
+            <subfield code="b">-4</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Exodus</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Genesis</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Friedlander, Gerald,</subfield>
+            <subfield code="d">1871-1923</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">editor</subfield>
+            <subfield code="e">translator</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="700">
+            <subfield code="a">Eliezer ben Hyrcanus</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">SCH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">Ja</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="953">
+            <subfield code="a">GSL-0026315</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010202360205171</subfield>
+            <subfield code="8">22211490840005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">47 B 1139</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010202360205171</subfield>
+            <subfield code="8">22211490820005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">13621</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010202360205171</subfield>
+            <subfield code="8">22309570890005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">47 B 1139</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">1</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990010202360205171</recordIdentifier>
+      <recordPosition>7</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01318naa a2200253 u 4500</leader>
+          <controlfield tag="001">997009165685705171</controlfield>
+          <controlfield tag="005">20260905171607.0</controlfield>
+          <controlfield tag="008">201111s1916    xx      r     000 0 eng d</controlfield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Friedlaender, Israel,</subfield>
+            <subfield code="d">1876-1920</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The present position and the original form of the prophecy of eternal peace in Isaiah 2. 1-5 and Micah 4.1-5.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Isaiah</subfield>
+            <subfield code="n">II, 1-5</subfield>
+            <subfield code="x">Criticism, interpretation, etc.</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Micah</subfield>
+            <subfield code="n">IV, 1-5</subfield>
+            <subfield code="x">Criticism, interpretation, etc.</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible</subfield>
+            <subfield code="x">Prophecies</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Peace</subfield>
+            <subfield code="x">Biblical teaching</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="773">
+            <subfield code="t">Jewish Quarterly Review</subfield>
+            <subfield code="x">0021-6682</subfield>
+            <subfield code="g">6,3 (1916) 405-413</subfield>
+          </datafield>
+          <datafield ind1="4" ind2="2" tag="856">
+            <subfield code="u">https://uli.nli.org.il/discovery/search?query=issn,exact,0021-6682&amp;tab=LibraryCatalog&amp;search_scope=MyInstitution&amp;vid=972NNL_ULI_C:MAIN</subfield>
+            <subfield code="z">Locate this publication in Israeli libraries</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">RAMBI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="916">
+            <subfield code="a">Jewish Quarterly Review. Merion Station, PA</subfield>
+            <subfield code="b">JQR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">rnb 202011</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">rjc 202011</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARTICLE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22464897210005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">PB 946</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">358</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 1889 until:^ 2012</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22483120380005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2= PB 946</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">6</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:35 1945 until:111 2021</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22281021040005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">6656.5</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">5</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:45 1955 until:48 1957</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judica Display -  Periodicals</subfield>
+            <subfield code="d">ד 36</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">JRR_DPP</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">4</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22281025720005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">ד 36</subfield>
+            <subfield code="e">check_holdings</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">5</subfield>
+            <subfield code="q">NLI Library</subfield>
+            <subfield code="t">1-20, 1888/89-1907/08; NS. 1-98, 1910/11-2008</subfield>
+            <subfield code="t">Not for loan</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020618770205171</subfield>
+            <subfield code="8">22586173820005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">PB 946</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">82</subfield>
+            <subfield code="g">82</subfield>
+            <subfield code="v">from:8 1917-1918 until:87 1997</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">6</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53353118620005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997009165685705171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009165685705171</recordIdentifier>
+      <recordPosition>8</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>00955nam a2200265 a 4500</leader>
+          <controlfield tag="001">990019775790205171</controlfield>
+          <controlfield tag="005">20260803081801.0</controlfield>
+          <controlfield tag="008">191104s1916    gw            000 0 ger d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001977579NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)7297036</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">VA@</subfield>
+            <subfield code="c">VA@</subfield>
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">ger</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">28 C 14195</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">28 V 14195</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Friedländer, Salomo,</subfield>
+            <subfield code="d">1871-1946</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Schwarz-Weiss-Rot :</subfield>
+            <subfield code="b">Grotesken /</subfield>
+            <subfield code="c">von Mynona [i.e. S. Friedlaender] ; mit zwei Zeichnungen von L. Meidner.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Leipzig :</subfield>
+            <subfield code="b">K. Wolff,</subfield>
+            <subfield code="c">1916, cover 1917.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">42 pages :</subfield>
+            <subfield code="b">ill ;</subfield>
+            <subfield code="c">22 cm.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">Der jüngste Tag ;</subfield>
+            <subfield code="v">Bd. 31</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">Bücherei "Der Jüngste Tag" ;</subfield>
+            <subfield code="v">Bd. 31.</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 70 years from author death date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019775790205171</subfield>
+            <subfield code="8">22310758490005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">28 C 14195</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990019775790205171</recordIdentifier>
+      <recordPosition>9</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>06529nam a2200577 i 4500</leader>
+          <controlfield tag="001">990020461140205171</controlfield>
+          <controlfield tag="005">20260727122745.0</controlfield>
+          <controlfield tag="008">080907m19151916enk           000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002046114NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(NyBlSPH)31863</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)233322642</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">62 A 2239</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">פרידלנדר, יואל בן מאיר,</subfield>
+            <subfield code="d">1871-1923</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">דת ודין :</subfield>
+            <subfield code="b">דיני ישראל ומנהגיו לכל ימות השנה ... על פי הפוסקים הראשונים והאחרונים ובפרט מספרי חיי אדם וקצור שלחן ערוך ... /</subfield>
+            <subfield code="c">ונעתק לשפת אנגלית ע"י יואל בן מאיר פרידלנדר ...</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">Duties of women</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Added t.p:</subfield>
+            <subfield code="a">Laws and customs of Israel :</subfield>
+            <subfield code="b">compiled from the codes Chayye adam חיי אדם and Kizzur Shulchan arukh קיצור שולחן ערוך /</subfield>
+            <subfield code="g">translated by Gerlad Friedlander</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">לונדון :</subfield>
+            <subfield code="b">P. VALLENTINE,</subfield>
+            <subfield code="c">תרע"ה-תרע"ו.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">4 כרכים (חלק א-ד) ;</subfield>
+            <subfield code="c">21 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">Hebrew and English on opposite pages.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Part 4 has title: The duties of women.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">עברית ואנגלית עמוד מול עמוד.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שער נוסף באנגלית.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">א. דיני השכמת הבקר, ציצית, תפלין, מזוזה תפלה ... חלה, מליחה, אכילה וברכת המזון. תרע"ה.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">ב. הלכות מאכלות אסורות ... דיני משא ומתן, ריבית, עסקא ....טוען ונטען ועדות גניבה וגזילה ... תרע"ה.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">ג. קדושת שבת ... דיני ... פסח ... תענית ציבור, תשעה באב, ראש השנה, יום הכיפורים, סוכות, חנוכה, פורים. תרע"ה 1916.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">ד. חובת נשים; כולל כל הדינים השייכים להלכות אישות. תרע"ו.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 207</subfield>
+            <subfield code="b">-2 (Vol.3)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 254</subfield>
+            <subfield code="b">-3 (V.1)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Book is planned to be digitized by Google.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Jewish law</subfield>
+            <subfield code="x">History</subfield>
+            <subfield code="y">1575-</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="740">
+            <subfield code="a">חובת נשים</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Danzig, Abraham ben Jehiel Michal,</subfield>
+            <subfield code="d">1748-1820</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">London (England)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 70 years from author death date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">HFREE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990020461140205171</subfield>
+            <subfield code="c">IE112844908</subfield>
+            <subfield code="d">FL236954042</subfield>
+            <subfield code="e">Vol.4</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20241008</subfield>
+            <subfield code="i">72</subfield>
+            <subfield code="j">5</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">MODIFIED_MASTER_ALTO-xml|PRESERVATION_MASTER-jp2|DERIVATIVE_COPY-jpg|Goobi_Books_jpg-jpg</subfield>
+            <subfield code="n">master_00000064.jp2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990020461140205171</subfield>
+            <subfield code="c">IE112850577</subfield>
+            <subfield code="d">FL236970988</subfield>
+            <subfield code="e">Vol.1</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20241008</subfield>
+            <subfield code="i">206</subfield>
+            <subfield code="j">5</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">Goobi_Books_jpg-jpg|MODIFIED_MASTER_ALTO-xml|DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-jp2</subfield>
+            <subfield code="n">master_00000161.jp2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990020461140205171</subfield>
+            <subfield code="c">IE112855561</subfield>
+            <subfield code="d">FL250774292</subfield>
+            <subfield code="e">Vol.2</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20241110</subfield>
+            <subfield code="i">304</subfield>
+            <subfield code="j">5</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">MODIFIED_MASTER_ALTO-xml|PRESERVATION_MASTER-jp2|Goobi_Books_jpg-jpg|DERIVATIVE_COPY-jpg</subfield>
+            <subfield code="n">master_00000126.jp2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990020461140205171</subfield>
+            <subfield code="c">IE112859556</subfield>
+            <subfield code="d">FL250774603</subfield>
+            <subfield code="e">Vol.3</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20241110</subfield>
+            <subfield code="i">344</subfield>
+            <subfield code="j">5</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">Goobi_Books_jpg-jpg|MODIFIED_MASTER_ALTO-xml|DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-jp2</subfield>
+            <subfield code="n">master_00000286.jp2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Google books 02082018</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">XAG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">lyu 201107</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">EBOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020461140205171</subfield>
+            <subfield code="8">22479837710005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">62 A 2239</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">11</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:4</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32334967000005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">דת ודין</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32334967530005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">דת ודין</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32334987750005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">דת ודין</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32334988250005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">דת ודין</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53388981060005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק ב באתר היברובוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020461140205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53388981000005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק ד בארכיון האינטרנט הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020461140205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53388981020005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק ב בארכיון האינטרנט הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020461140205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298172140005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק ג באתר היברובוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020461140205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53388981080005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק א באתר היברובוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020461140205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298172120005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק ד באתר היברו בוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990020461140205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990020461140205171</recordIdentifier>
+      <recordPosition>10</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T12:41:45+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

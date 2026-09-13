@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>07387nam a2200457 i 4500</leader>
+          <controlfield tag="001">997012364673705171</controlfield>
+          <controlfield tag="005">20260903225538.0</controlfield>
+          <controlfield tag="008">191027s2022    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1382724890</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2023 A 4444</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">י 65.6</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">ספרא.</subfield>
+            <subfield code="f">תשפ"ב.</subfield>
+            <subfield code="g">בית שמש.</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">ספרא :</subfield>
+            <subfield code="b">הנקרא תורת כהנים : עם פירוש חדש בלשון קצר וצח /</subfield>
+            <subfield code="c">המלוקט מן פירוש הראב"ד והר"ש משאנץ והקרבן אהרן ויתר ספרים : וגם נלוה אליו הגהות רביונ אליהו מוולינא ; ביארתי אותם כיד ד' הטובה עלי / ישראל מאיר ב"ר ארי' זאב הכהן מעיר ראדין ; ראש ביהמ"ד ועורך ראשי: הרב מנחם מנדל פומרנץ ; עורך אחראי: הרב אהרן פישר ; עורכים ומבקרים: הרב מרדכי צבי אורנבך [ו-10 אחרים].</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">על הכריכה:</subfield>
+            <subfield code="a">תורת כהנים :</subfield>
+            <subfield code="b">חפץ חיים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">מהדורה חדשה ומפוארת.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">[בית שמש] :</subfield>
+            <subfield code="b">ממלכת התורה עוז והדר,</subfield>
+            <subfield code="c">תשפ"ב [2022]</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">כרכים :</subfield>
+            <subfield code="b">פקסימילים ;</subfield>
+            <subfield code="c">26 ס"מ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בשער: מהדורה חדשה ומפוארת, מאירת עינים, מוגהת בהגהה מדויקת ומתוקנת, נוספו אלפי מראי מקומות וציונים, נפתחו ראשי תיבות וקיצורים, הקטעים חולקו לפיסקאות קצרות, נוספו סימני פיסוק וניקוד, ובתוספת תורה אור השלם.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">עם הפנים מנוקד.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">א. ויקרא-תזריע. 8 עמודים לא ממוספרים, לב, שעד עמודים.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">ב. מצורע-בחקותי. 8 עמודים לא ממוספרים, שכה עמודים.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Sifra</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="700">
+            <subfield code="a">אליהו בן שלמה זלמן (הגר"א),</subfield>
+            <subfield code="d">1720-1797</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">כהן, ישראל מאיר,</subfield>
+            <subfield code="d">1838-1933</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פומרנץ, מנחם מנדל,</subfield>
+            <subfield code="d">1978-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">עורך</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פישר, אהרן אלעזר בן יעקב יחיאל</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">עורך</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="730">
+            <subfield code="a">ספרא.</subfield>
+            <subfield code="f">תשפ"ב.</subfield>
+            <subfield code="g">מקום הוצאה לאור לא ידוע.</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Bet Shemesh (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">In copyright</subfield>
+            <subfield code="d">Protected during author lifetime plus 70 years</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">qok 202305</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">HDR 202305</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מח</subfield>
+            <subfield code="a">מדעי היהדות</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">997012364673705171</subfield>
+            <subfield code="8">22550714500005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">י 65.6</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">997012364673705171</subfield>
+            <subfield code="8">22507362930005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2023 A 4444</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12508976190005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">997012364673705171_FRONT</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12509026010005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">997012364673705171_FRONT</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997012364673705171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:10:06+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

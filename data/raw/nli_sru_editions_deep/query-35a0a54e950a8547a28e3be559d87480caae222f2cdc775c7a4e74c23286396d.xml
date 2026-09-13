@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03379ntm a2200409 i 4500</leader>
+          <controlfield tag="001">990052436040205171</controlfield>
+          <controlfield tag="005">20260802081933.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005243604NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרש;מדרש תהלים;מכילתא דרבי ישמעאל.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">שרידי מדרשים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">ב2 העמודים שלפנינו-שרידים מ2 מדרשים 4)קטעים קטנים(: מכיל א. מדרש לפרשת בראשית? )בענין בריאת העולם(. ב. מדרש לפרשת בשלח. כתיבה מזרחית. )מלות בודדות(.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מיד הרב הרצוג בחסות צוות FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="544">
+            <subfield code="a">Cambridge, CUL: Or.1080 13.2, Or.1080 13.7,</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Jefferson, Rebecca J. W, The Cairo Genizah Unearthed: the Excavations Conducted by the Count d’Hulst on behalf of the Bodleian Library and their Significance for Genizah History. Bhayro, Siam; Outhwaite, Ben, "From a Sacred Source". Brill (2010), עמוד 196 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990052436040205171</subfield>
+            <subfield code="c">IE168294231</subfield>
+            <subfield code="d">FL168294238</subfield>
+            <subfield code="e">Or.1080 13.21</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20220503</subfield>
+            <subfield code="i">12</subfield>
+            <subfield code="j">1</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="n">C146735.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. Or. 1080 13.21</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">137379111</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32402150690005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">Or.1080 13.21</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990052436040205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:10:03+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

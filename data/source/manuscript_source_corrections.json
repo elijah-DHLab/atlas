@@ -1,0 +1,24 @@
+{
+  "schema_version": "0.1.0",
+  "source_label": "Dataset catalogue reconciliation",
+  "row_corrections": [
+    {
+      "correction_id": "parma-2269-cross-sheet-mms",
+      "source_sheet": "Midrash Mss",
+      "source_row": 306,
+      "status": "applied",
+      "updates": {
+        "mms_id": "990000726390205171"
+      },
+      "evidence": "The same shelfmark appears in Minor Mss row 24 as The Palatina Library; Parma; Italy Cod. Parm. 2269 with MMS 990000726390205171.",
+      "note": "The malformed Midrash Mss row placed a work description in the MMS-ID column. The original cell remains in source_mms_value."
+    }
+  ],
+  "excluded_placeholders": [
+    {
+      "source_sheet": "Midrash Mss",
+      "source_rows": [53, 87, 92],
+      "reason": "Rows contain only spreadsheet sequence/category cells and no manuscript identifier, shelfmark, work description, notes, or source URL."
+    }
+  ]
+}

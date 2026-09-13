@@ -1,0 +1,2293 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>14</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02053nam a2200325 i 4500</leader>
+          <controlfield tag="001">997010716852805171</controlfield>
+          <controlfield tag="005">20151005020622.0</controlfield>
+          <controlfield tag="006">m|||||o||d||||||||</controlfield>
+          <controlfield tag="007">cr||||||||||||</controlfield>
+          <controlfield tag="008">090910s2007||||enk     o     ||1 0|eng|d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">1-316-33466-X</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">1-107-17518-6</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">1-283-33089-X</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9786613330895</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-511-36683-3</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-511-61140-4</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">1-139-13093-5</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-511-36742-2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-511-36555-1</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-511-36618-3</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)1000000000754388</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EBL)433061</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)609834582</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(SSID)ssj0000128912</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBManifestationID)11138948</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBTitleCode)TC0000128912</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBWorkID)10069547</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKB)10970776</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(UkCbUP)CR9780511611407</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Au-PeEL)EBL433061</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaPaEBR)ebr10303069</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaONFJC)MIL333089</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC433061</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PPN)223994618</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)991000000000754388</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">UkCbUP</subfield>
+            <subfield code="b">eng</subfield>
+            <subfield code="e">rda</subfield>
+            <subfield code="c">UkCbUP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="043">
+            <subfield code="a">e-gr---</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">DF234.2</subfield>
+            <subfield code="b">.H37 2007</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="082">
+            <subfield code="a">938/.07</subfield>
+            <subfield code="2">22</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Heckel, Waldemar,</subfield>
+            <subfield code="d">1949-</subfield>
+            <subfield code="e">author.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The conquests of Alexander the Great /</subfield>
+            <subfield code="c">Waldemar Heckel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">Cambridge :</subfield>
+            <subfield code="b">Cambridge University Press,</subfield>
+            <subfield code="c">2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (xxi, 218 pages) :</subfield>
+            <subfield code="b">digital, PDF file(s).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">Key conflicts of classical antiquity</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Title from publisher's bibliographic system (viewed on 05 Oct 2015).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references (p. 191-204) and index.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="505">
+            <subfield code="a">COVER; HALF-TITLE; TITLE; COPYRIGHT; DEDICATION; CONTENTS; PREFACE; CHRONOLOGICAL TABLE; CHAPTER ONE INTRODUCTION; CHAPTER TWO HOW DO WE KNOW? SOURCES FOR ALEXANDER THE GREAT; CHAPTER THREE THE MACEDONIAN BACKGROUND; CHAPTER FOUR THE PERSIAN ENEMY; CHAPTER FIVE CONQUEST OF THE ACHAEMENIDS; CHAPTER SIX RESISTANCE ON TWO FRONTS; CHAPTER SEVEN CONQUEST OF THE PUNJAB; CHAPTER EIGHT THE OCEAN AND THE WEST; CHAPTER NINE THE LONG ROAD FROM SUSA TO BABYLON; APPENDIX ONE ALEXANDER'S OFFICERS; APPENDIX TWO NUMBERS OF TROOPS; APPENDIX THREE THE ADMINISTRATION OF THE EMPIRE; GLOSSARY; ABBREVIATIONS; NOTES; BIBLIOGRAPHY; INDEX</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">Waldemar Heckel provides a revisionist overview of the conquests of Alexander the Great. Emphasising the aims and impact of his military expeditions, the political consequences of military action, and the use of propaganda, both for motivation and justification, his underlying premise is that the basic goals of conquest and the keys to military superiority have not changed dramatically over the millennia. Indeed, as Heckel makes clear, many aristocratic and conquest societies are remarkably similar to that of Alexander in their basic aims and organisation. Heckel rejects the view of Alexander as a reincarnation of Achilles - as an irrational youth on a heroic quest for fame and immortality. In an engaging and balanced account of key military events, Heckel shows how Alexander imposed his will on the willing and how the defeated were no longer capable of resisting his military might.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">English</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="600">
+            <subfield code="a">Alexander,</subfield>
+            <subfield code="c">the Great,</subfield>
+            <subfield code="d">356 B.C.-323 B.C.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="651">
+            <subfield code="a">Greece</subfield>
+            <subfield code="x">History</subfield>
+            <subfield code="y">Macedonian Expansion, 359-323 B.C.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="776">
+            <subfield code="z">0-521-60323-4</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="776">
+            <subfield code="z">0-521-84247-6</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">Key conflicts of classical antiquity.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53449522620005171</subfield>
+            <subfield code="c">61444455460005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="m">EBSCOhost Ebook Academic Collection - World Wide</subfield>
+            <subfield code="t">EBSCOhost</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997010716852805171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997010716852805171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01899nam a2200337 a 4500</leader>
+          <controlfield tag="001">990026122100205171</controlfield>
+          <controlfield tag="005">20260912110452.0</controlfield>
+          <controlfield tag="008">080713s2007    is      rm    000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002612210NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2008 D 354=2</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Drobles, Roey</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Preemptive-repeat stochastic scheduling with machine's age constraint /</subfield>
+            <subfield code="c">by Drobles, Roey.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">שער נוסף:</subfield>
+            <subfield code="a">שיבוץ בסביבה סטוכסטית במודל עם חזרתיות תחת אילוץ גיל המכונה /</subfield>
+            <subfield code="g">רואי דרובלס.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">[Tel Aviv] :</subfield>
+            <subfield code="b">[Publisher not identified],</subfield>
+            <subfield code="c">2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">76, i leaves ;</subfield>
+            <subfield code="c">30 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="502">
+            <subfield code="a">Thesis (M.Sc.)--Tel Aviv University, 2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references (leaves 61-64).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">Abstract also in Hebrew.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: TAU-002162956</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Machine theory</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Operations research</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Production scheduling</subfield>
+            <subfield code="x">Mathematical models</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Tel Aviv-Yafo (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">lre 200807</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">cst 200807</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">DIS2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990026122100205171</subfield>
+            <subfield code="8">22478429140005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2= 2008 D 354</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990026122100205171</recordIdentifier>
+      <recordPosition>2</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>07488nam a2200433 i 4500</leader>
+          <controlfield tag="001">990025738470205171</controlfield>
+          <controlfield tag="005">20260903195448.0</controlfield>
+          <controlfield tag="008">070916s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002573847NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)232691368</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="h">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">PS3619.H79A6316 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2008 A 120</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">שטיינגרט, גארי,</subfield>
+            <subfield code="d">1972-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">אבסורדיסטן /</subfield>
+            <subfield code="c">גארי שטיינגרט ; מאנגלית - ניצה פלד.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Title page verso:</subfield>
+            <subfield code="a">Absurdistan /</subfield>
+            <subfield code="g">by Gary Shteyngart.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">תל אביב :</subfield>
+            <subfield code="b">סימנים,</subfield>
+            <subfield code="c">תשס"ז 2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">350 עמודים ;</subfield>
+            <subfield code="c">21 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">רומן.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HAI-001409532</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HAI-001409532</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">מישה ויינברג, המכונה ביס דדי, בנו של אוליגרך רוסי, האיש ה-1238 בעושרו ברוסיה, אוהב אוכל ושתייה בכמויות, תרופות הרגעה ומוזיקת ראפ. הוא בוגר גאה של אקסידנטל קולג בנושא רב-תרבותיות, ומאוהב בבחורה לטינית מדרום ברונקס, ובעיר ניו יורק שבה בילה 12 שנה מחייו ואליה הוא שואף לחזור. אלא שבסנקט פטרבורג רוצח אביו המאפיונר איש עסקים אמריקני מאוקלהומה, ואחר כך גם נרצח בידי שותפיו הגנגסטרים, ובשל מעללי אביו מסרבים שירותי ההגירה האמריקניים לחדש את הוויזה של מישה. בניסיונותיו הנואשים לחזור לניו יורק ולאהובתו טס מישה למדינת אבסורדיסטן השוכנת בין אירן לרוסיה, במטרה לרכוש דרכון בלגי מקונסול מושחת. אבל גם שם הוא מסתבך בתככים ובמלחמות של אחרים, על לא עוול בכפו. כי, על פי שטיינגרט, גבולו ניתן לחצות, משטרים ניתן להחליף, שיטות כלכליות ניתן לתחמן, אבל זהות אי אפשר לשנות. עלילת הסיפור נקטעת יום אחד לפני ה-11 בספטמבר 2001 -- מעטפת אחורית</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Summary field(s) 520 added from ULI 012480854 TAU-002527356 on 20150713</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Humorous stories</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Russians</subfield>
+            <subfield code="z">Middle East</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="651">
+            <subfield code="a">Middle East</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פלד, ניצה,</subfield>
+            <subfield code="d">1956-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Tel Aviv-Yafo (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dnf 200709</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hhl 200801</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chl 200801</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chp 200801</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מכ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990025738470205171</subfield>
+            <subfield code="8">22167283610005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2008 A 120</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990025738470205171</recordIdentifier>
+      <recordPosition>3</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>54637npcaa2200350 a 4500</leader>
+          <controlfield tag="001">997009628343905171</controlfield>
+          <controlfield tag="005">20260727191855.0</controlfield>
+          <controlfield tag="008">210315k19002007xx                      d</controlfield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">IL-INL-YBZ-0198</subfield>
+            <subfield code="d">יד יצחק בן צבי (ישראל נגלית לעין), אוסף אביבה בן-עמי</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">בן-עמי, אביבה</subfield>
+            <subfield code="c">REI-YBZ</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">(יוצר האוסף)</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">אוסף אביבה בן-עמי.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1900-2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="g">02/01/1900-30/09/2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">288 פריטים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">Fonds Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">אוסף זה קוטלג על ידי צוות יד יצחק בן צבי החל מ-01/11/2008 ועד 28/02/2015</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">הערכת מצב השתמרות: טוב</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">צורת אחסון התמונות: אלבום, תפזורת</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Jerusalem and Heritage</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Landmarks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו היא חלק מפרויקט רשת ארכיוני ישראל (רא"י) וזמינה במסגרת שיתוף פעולה בין יד יצחק בן צבי, משרד ירושלים ומורשת והספרייה הלאומית של ישראל.</subfield>
+            <subfield code="a">This bibliographic record is part of the Israel Archive Network project (IAN) and has been made accessible thanks to the collaborative efforts of the Yad Ben Zvi Archive, the Ministry of Jerusalem and Heritage and the National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">אביבה אדלר בן-עמי, נולדה ב-4 ביולי 1917 בסטמפורד קונטיקט, ארצות- הברית. אביה יוסף אדלר ואמה אסתר לבית לוין נולדו ברוסיה. יוסף גדל בעיר קוברין למשפחה שמנתה שניים-עשר אחים ואחיות. מתוכם רק חמישה הגיעו לבגרותם. אמה של אביבה, אסתר, נולדה בעיר מטולצ'ין (כיום באוקראינה) והייתה בת בכורה מבין שמונה אחים ואחיות. בשנות נעוריה התחנכה בריגה, בעיר בה התגוררו סבה וסבתה. מרים, אחותה הבוגרת של אביבה נולדה גם כן בתאריך של - 4 ביולי, אבל שנתיים לפניה (1915). אחיהם הצעיר, מיכאל (מילטון), נולד ב-4 באוקטובר 1920 ונקרא על שם הסבא מצד האב שנפטר ברוסיה. הוריה של אביבה היו ציוניים והשתייכו לזרם של ה'ציוניים הכלליים' (ימניים-ליברליים). בשנת 1911, יוסף השתתף בקונגרס הציוני העשירי שהתקיים בבאזל (שוויץ), כמו גם השתתף בקונגרס הציוני האחד עשרה, שהתקיים בוינה (1913). בשנת 1911 ביקר האב יוסף בארץ-ישראל כדי לבחון מקרוב את האפשרות של הגירת המשפחה. בד בבד הוא הנחיל לילדיו את לימודי השפה העברית כדי להכינם לקראת העלייה. רק בשנת 1924 עלתה המשפחה לארץ-ישראל. בתחילה הם התגוררו בפנסיון קרוץ [Cruz] בתל-אביב. לאחר מכן עברו לגור בדירה ברחוב קאלישר. בבניין זה התגוררו דמויות ציבוריות מוכרות: הרב זאב וולף גולד, נשיא תנועת מזרחי העולמי; ד"ר ווייל, מנהל בית החולים בצפת; ופרשן המקרא הנודע ש.ל. גורדון, שהתיידד מאוד עם המשפחה. בעת ביקורם הראשון בירושלים התגוררה המשפחה בבית המלון 'אמדורסקי' (בפאתי שער יפו בכניסה לעיר העתיקה). באותה עת, שהה במלון גם הנציב העליון הבריטי, סר הרברט סמואל, שהרבה לשחק עם הבן הצעיר, מיכאל. האחיות לבית אדלר, אביבה ומרים, נרשמו ללימודים בבית הספר 'גימנסיה הרצליה' בתל-אביב. אביבה למדה ב"מכינה" [כיתה] ב' ומרים בכיתה ד'. הן היו גאות מאוד שהן זכו להכיר את המשורר שאול טשרניחובסקי שהיה אז הרופא של המוסד החינוכי. אחת מתלמידות בית הספר 'הגמנסיה הרצליה' הייתה שושנה בן-עמי שקשרה קשרי ידידות עם מרים, אחותה הגדולה של אביבה. באחד מהימים היא הזמינה את האחיות לבית אדלר לבקר בביתה ושם הכירה אביבה לראשונה את אחיה של שושנה, אהוד בן-עמי (לימים מי שיהיה בעלה), שהיה באותם הימים רק בן שלוש-עשרה שנה (גם אהוד נולד ב-4 ביולי 1911). כעבור שנה עברה משפחת אדלר לעיר חיפה והתגוררה שם ברחוב בית העם (כיום רחוב פבזנר). מחיפה זוכרת אביבה את החלוצים שסללו את הרחוב, את עמלם הקשה בימים ושמחתם בריקוד ובזמרה בלילות. היא זוכרת כיצד הותקנו מערכות תאורה ברחוב בו הם התגוררו, היא זוכרת את החלבן שחילק חלב לבתי התושבים, את בעל האטליז שמכר בשר לדיירי השכונה ואת אופה החלות. יוסף האב עסק בנדל"ן ובנה בתים על הכרמל. האחיות מרים ואביבה למדו בבית- הספר הריאלי שבעיר. אביבה למדה בבית ספר זה בכיתות ג' ו-ד'. בשנת 1926, בגלל עבודתו של האב, נסעה אביבה יחד עם אמה ואחיה הצעיר מיכאל לארה"ב. מרים, אחותה הבכורה, נשארה בארץ והמשיכה את לימודיה בבית הספר הריאלי. באותה עת למד שם גם אהוד בן-עמי (אחיה הצעיר של שושנה בן-עמי ולימים בעלה של אביבה). הוא קיבל את הכינוי אִבּן-עמי, או פשוט " אִבּן" (מכיוון שלמד מזרחנות וערבית). אהוד שהה בארה"ב תקופה מסויימת ושב ארצה בשנת 1933. כל אותן השנים אביבה התכתבה עימו והקשר ביניהם הלך והתחזק. הם התחילו להיפגש בקביעות, לפי המקובל באותם השנים ובהסכמת ההורים. בשנה הראשונה לשובם של משפחת אדלר לארה"ב הם התגוררו בברוקלין ואביבה למדה בשעות אחרי הצהרים בבית-ספר ללימוד עברית The Hebrew Academy of BoroPark)). כעבור שנה הם עזבו לסטמפורד, קונטיקט והתגוררו בסמוך לאחיו של האב יוסף - הדוד נח והסבתא אסתר. אביבה חזרה ללמוד בכיתה ז' ו-ח' בבית הספר: Burdick Junior High School. היא הצטרפה לתנועת הצופים המקומית. בחודש אוגוסט 1931 נאלצה להיפרד שוב מחבריה החדשים ושבה עם אמה ואחיה מיכאל חזרה לארץ. האב יוסף הצטרף אליהם שנה מאוחר יותר. עם שובם לארץ הם התגוררו ברחוב רמב"ם 13 בתל-אביב, שם הם פגשו בשכן אברהם כהנא, חוקר מקרא נודע והתיידדו עימו. אביבה חזרה ללמוד בבית-הספר "גימנסיה הרצליה" בכיתה ט' (נקרא בשעתו כיתה "חמישית") ונפגשה שוב עם חבריה וחברותיה עימם למדה טרם נסיעתה לארה"ב. כעבור זמן מה המשפחה עברה להתגורר ברחוב פינסקר 8. באביב 1935 נסעו ההורים, יוסף ואסתר, שוב לארצות-הברית, הפעם לשהות קצרה יותר. מרים ואביבה נשארו בארץ והתגוררו באותה עת בפנסיון בתל-אביב, עד שאביבה סיימה את לימודיה באותה שנה, בחודש יולי 1935 (מחזור כ"ג של הגימנסיה הרצליה). עם שובם של ההורים משהות קצרה בארה"ב עלה יחד איתם גם הסבא, המכונה ביידיש "זיידע". המשפחה עברה להתגורר על הכרמל. אביבה זוכרת בחיבה רבה את הסבא. הוא שהה עימם בארץ רק כמה חודשים, עד לאביב 1936, עת ששב בחזרה לארה"ב. עם שובו הוא לקח עימו את נכדתו מרים, האחות הגדולה של אביבה. בגימנסיה "הרצליה" למדה אביבה אצל המוסיקאי והמלחין פועה גרינשפון, הצטרפה למקהלת בית הספר ולתזמורת, למדה את השפה הצרפתית והצטרפה לכיתת לימוד דרמה. צבע עורה הכהה העניק לה את הכינוי 'התימניה האמריקאית' או בפי כל 'אביבה השחורה', להבדיל מחברתה אביבה מרשק, שלמדה איתה באותה הכיתה וזכתה לכינוי: 'אביבה הג'ינג'ית'. טיולים היו חלק מהותי ומרכזי בהווי חיי בית-הספר. דרכם התלמידים למדו להכיר את הגיאוגרפיה וההיסטוריה של הארץ. באביב 1934 יצאה אביבה עם בני כיתתה לטיול בדרומה של הארץ, לים-המלח, מצדה, הערבה ולפטרה שמעבר לירדן. הטיפוס למצדה היה קשה למדי, עדיין לא הייתה דרך סלולה במעלה ההר. בעת הירידה נפגעה אחת התלמידות מסלע שהדרדר לתהום ותלמידת בית הספר, חיה ורטה שמה, צנחה אל מותה. בהוראת המנהל הופסק הטיול והתלמידים נאלצו לשוב לביתם כשהם מוכי הלם ותדהמה. משפחת אדלר אהבה לטייל בארץ. בקיץ שנת 1934 בילתה משפחת אדלר בהרי הלבנון, בדמשק ובאתרים היסטוריים נוספים. טיול פרטי נוסף הזכור הייטב לאביבה היה בשלהי שנת 1935 כאשר המשפחה כולה נסעה לבקר באגם החולה. בתקופת נעוריה של אביבה בארץ-ישראל צעירים רבים התגייסו לארגון הצבאי של היישוב דאז "ההגנה". אביבה בחרה להצטרף לארגון זה והלכה בעקבות חברתה רחל קרופמן (לימים כספי). אביבה זוכרת בהתרגשות רבה את טקס קבלתה כחברה בארגון. אביבה שדיברה את השפה האנגלית סייעה לארגון בכל הנוגע למגע עם רשויות הממשל של המנדט הבריטי. אביבה הוכשרה ב"הגנה" כקשרית ועברה אימונים בנשק. האימונים המפרכים היו בעיקר בסיומו של יום לימודים. בתום לימודיה של אביבה בבית הספר התיכון "גימנסיה הרצליה" היא ביקשה להרשם ללימודי אחיות בבית הספר לאחיות ב"הדסה" שבירושלים, אך בשל המאורעות שפרצו בשנת 1936 ובשל הסכנה הכרוכה בנסיעה זו לירושלים, הוריה אילצו אותה לוותר. אביבה נרשמה ללימודי הדפסה וקצרנות. היא החלה לעבוד בעיר חיפה, במשרדו של אביה, ולאחר מכן עברה לעבוד במשרדו של עו"ד מרדכי נימצוביץ (לימים נימצבי), שהיה גם כן חבר ב"הגנה". יוסף, אביה של אביבה, היה פעיל גם כן בארגון "ההגנה", במאבק נגד הפורעים הערבים בעיר חיפה. במכתב ששלח לאמו שהתגוררה כאמור בארצות הברית הוא סיפר בהתרגשות רבה את המתרחש בארץ (המכתב נכתב באידייש). בל"ג בעומר של שנת 1936 נשא אהוד בן-עמי "אבן" את אביבה לאישה. הזוג הצעיר השתקע על הכרמל בחיפה. שנה לאחר מכן, באביב 1937, נולדה להם בתם הבכורה - תמר (תמי). ערב שמחת תורה 1936, נפטר אביה של אביבה יוסף מדום לב כשהוא רק בן 49 שנים. בשנת 1938 בשל המצב הכלכלי הקשה בארץ החליטו אביבה ואהוד יחד עם ילדתם תמר לצאת את הארץ ולשוב ולהתגורר בארה"ב. הם חשבו כי הם יצאו את הארץ לזמן קצר של שנה עד שישתפר המצב, אולם 'הזמן הקצר' התארך עד מאוד. בראשית דרכם בארה"ב הם התגוררו בסמוך לבני המשפחה המורחבת בעיר ניו-יורק. אביבה ואהוד שימשו מורים לעברית בברוקלין ובסתיו 1943 נולד בנם השני אילן ("לני"). במשך כל השנים בהם אביבה ואהוד התגוררו בארה"ב הם שמרו על קשרים הדוקים עם חבריהם מהארץ. הם נתנו שכם במאבק על 'המדינה שבדרך'. בזמן מלחמת העולם השנייה ולאחריה הם סייעו בעיקר בעזרת קשרים שהיו להם בהעברת נשק מעודפי הצבא האמריקאי ליידי ארגון 'ההגנה' בארץ. במשך שנים רבות אביבה ואהוד שרו במקהלה היהודית של העיר ניו-יורק. במסגרת זו הם ביקרו בארץ מספר פעמים. בשנת 1952 ובשנת 1955, הם השתתפו במפגש מקהלות בינלאומי "הזמרייה", שהתקיים אחת לשלוש שנים בארץ. במשך 37 שנים אביבה לימדה בארה"ב את השפה העברית בבתי ספר שונים בעיר ניו-יורק. בשנת 1967 היא השתתפה בשלוש תכניות של סדרה "Hebrew School "TV שהייתה חלק מסדרת תוכניות טלוויזיה שעסקו במושגים יהודיים. התכנית זכתה לפרסום והצלחה רבה בארה"ב. אהוד שגם הוא בראשית דרכו בארה"ב לימד עברית בבתי-הספר, עבר לעסוק לאחר מספר שנים בתחומי מכירות ופרסום. בתפקידו האחרון שימש כסגן מנהל ארכיון אלברט איינשטיין. (בצוואתו, מסר איינשטיין את כל ארכיונו לאוניברסיטה העברית בירושלים). הודות לכישוריו המקצועיים של אהוד ונועם הליכותיו הוא יצר קשרים מיוחדים עם מדענים בכירים מכל העולם והצליח להזרים כספים רבים לקופת האוניברסיטה העברית בירושלים. בשנת 1990, בהיותו בגיל 79, נפטר אהוד בפתאומיות. הוא השאיר אחריו משפחה אוהבת וחברים רבים וקרובים. הבת תמר התברכה אף היא בכישורים אמנותיים רבים בתחומי הריקוד, הציור, הריקמה והכתיבה. היא התמחתה בעריכת דין ועסקה בו בהצלחה רבה, תוך ניצול ידיעותיה בעברית ובהלכה בטיעוניה המשפטיים. בקיץ של שנת 1977 היא חלתה בסרטן ונפטרה ממחלה זו כשהיא רק בת שישים.</subfield>
+            <subfield code="9">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997009628343105171</subfield>
+            <subfield code="t">ארכיון התמונות של יד יצחק בן צבי.</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">יד יצחק בן צבי (ירושלים)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">REI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם יד יצחק בן צבי 16012017</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">upper level archive</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">יד יצחק בן צבי</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="z">YBZ.0198</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOOCLC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009628343905171</recordIdentifier>
+      <recordPosition>4</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03429ngm a2200361 a 4500</leader>
+          <controlfield tag="001">990035327220205171</controlfield>
+          <controlfield tag="005">20260912122033.0</controlfield>
+          <controlfield tag="007">vd cgaizu</controlfield>
+          <controlfield tag="008">130324s2007    cau|||            vlheb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9788764911039</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003532722NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="d">heb</subfield>
+            <subfield code="d">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2013 V 95</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="099">
+            <subfield code="a">2013 V 95</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">הברד, ל. רון,</subfield>
+            <subfield code="d">1911-1986</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">בעיות העבודה</subfield>
+            <subfield code="h">[הקלטת וידאו] :</subfield>
+            <subfield code="b">יישום סיינטולוגיה בעולם העבודה היומיומי /</subfield>
+            <subfield code="c">רון ל. הברד.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">מהד' ספריות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Los Angeles, California :</subfield>
+            <subfield code="b">golden era productions,</subfield>
+            <subfield code="c">2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">3 תקליטורים במארז [(1-3)] (3:08 שעות) DVD :</subfield>
+            <subfield code="b">קול, צבעוני ;</subfield>
+            <subfield code="c">3/4 4 אינץ' +</subfield>
+            <subfield code="e">1 חוברת: ספר-האודיו.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">"עובד הוא לא רק עובד. פועל הוא לא רק פועל. עובד משרד הוא לא רק עובד משרד. אלה הם עמודי תווך חיים, נושמים, חשובים, שעל גבם מוקם כל המבנה של תרבותנו. הם לא רק ברגים במכונת ענק. הם המכונה עצמה" -- מגב המארז.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Scientology</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Work</subfield>
+            <subfield code="x">Psychological aspects</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Los Angeles (Calif.)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">NSA</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">NOTRA</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">maw 201307</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hsm 201305</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chp 201306</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">RECCOMM</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">DVD</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990035327220205171</subfield>
+            <subfield code="8">22327465830005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2013 V 95</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990035327220205171</recordIdentifier>
+      <recordPosition>5</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>04500nam a2200373 i 4500</leader>
+          <controlfield tag="001">990038732270205171</controlfield>
+          <controlfield tag="005">20260903224011.0</controlfield>
+          <controlfield tag="008">151221s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003873227NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)956678303</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2016 A 4285</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">פריינד, נטע,</subfield>
+            <subfield code="d">1924-2013</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">מחבר</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">ספר חיי עולם נטע :</subfield>
+            <subfield code="b">כאן נקבצו ובאו אמרים ועובדות מחכמי הדורות ללמוד מהם מוסר השכל לעבודת ה', המאמרים נאמרו מידי יום ביומו בשעת השיעורים /</subfield>
+            <subfield code="c">על ידי רבי נתן דוב המכונה ר' נטע פריינד ; המאמרים נכתבו על ידי אחד התלמידים לפני כמה עשרות שנים ונדפסו כלשונם ; בסוף הספר הוספנו עובדות ומאמרים מרבי נטע מספר שיח זקנים מהרב ישראל חיים אשרי.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">מהדורה שלישית.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">מהדורה חדשה עם תיקונים ומפתחות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">[ירושלים] :</subfield>
+            <subfield code="b">הוצאת גבעת שאול,</subfield>
+            <subfield code="c">תשס"ז.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">שנח עמודים, 2 עמודים לא ממוספרים :</subfield>
+            <subfield code="b">פקסימילים ;</subfield>
+            <subfield code="c">25 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="592">
+            <subfield code="a">רכש</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Jewish ethics</subfield>
+            <subfield code="y">21st century</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">אשרי, ישראל חיים בן אפרים</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">מחבר תוכן טקסטואלי נוסף</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">HNS 201607</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">drk 201512</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">car 201607</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מח</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990038732270205171</subfield>
+            <subfield code="8">22319812040005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2016 A 4285</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990038732270205171</recordIdentifier>
+      <recordPosition>6</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>08073nam a2200505 i 4500</leader>
+          <controlfield tag="001">990025979330205171</controlfield>
+          <controlfield tag="005">20260903192421.0</controlfield>
+          <controlfield tag="008">080318s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9789654078207</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002597933NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)660213366</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="h">cat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="050">
+            <subfield code="a">PC3941.R57P6216 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2013 A 1685</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">רודורדה, מרסה,</subfield>
+            <subfield code="d">1908-1983</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="240">
+            <subfield code="a">Place del diamant.</subfield>
+            <subfield code="l">Hebrew</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">כיכר היהלום /</subfield>
+            <subfield code="c">מרסה רודורדה ; תרגם מקטלאנית והוסיף אחרית דבר - רמי סערי.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">ככר היהלום</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">ירושלים :</subfield>
+            <subfield code="b">כרמל,</subfield>
+            <subfield code="c">תשס"ח 2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">260 עמודים ;</subfield>
+            <subfield code="c">21 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">המפעל לתרגום ספרי מופת</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">"כיכר היהלום הוא סיפורה של נטליה המכונה קולומטה, נערת היונים, אישה אחת מני רבות. נטליה, החיה בברצלונה חיים רגילים לגמרי כביכול, מגוללת ברומאן את קורותיה כביומן: במילים פשוטות ואמתיות, בכנות גמורה וברוח נמוכה. תוך כדי כך נחשפים בפני קוראיה, המתוודעים לחברה הקטלאנית ולתרבותה, סדקיו של עולם מורכב, יופיו ושבריו. אם כי יותר משלושים שנות היסטוריה ספרדית סוערת כלולות בספר, הן מועברות לקוראים כאילו בדרך אגב, מבעד לעיניה של נערה מתבגרת, בחורה, אישה ואם לילדים, שבראיית עולמה האנושית ובלשונה האמינה והמשכנעת מצליחה להנציח אינספור גורלות של נשים כמותה, וסיפורה שובה לבבות בקלות בארצה וגם הרחק מגבולותיה" -- מן המעטפת האחורית.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">מול השער: מרכז ההדרכה לספריות בישראל, משרד המדע, התרבות והספורט, מינהל התרבות, המחלקה לספרות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="592">
+            <subfield code="a">עיתון</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Field 050 imported from ULI cluster</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Fiction</subfield>
+            <subfield code="v">Translations into Hebrew</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Women</subfield>
+            <subfield code="z">Spain</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="651">
+            <subfield code="a">Barcelona (Spain)</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Catalan fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">סערי, רמי,</subfield>
+            <subfield code="d">1963-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">מרכז ההדרכה לספריות בישראל</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="710">
+            <subfield code="a">ישראל.</subfield>
+            <subfield code="b">משרד התרבות והספורט.</subfield>
+            <subfield code="b">מינהל התרבות.</subfield>
+            <subfield code="b">המחלקה לספרות</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">המפעל לתרגום ספרי מופת</subfield>
+            <subfield code="9">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dsr 200803</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hsm 201302</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chl 201302</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chp 201303</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מכ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990025979330205171</subfield>
+            <subfield code="8">22281751370005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2013 A 1685</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990025979330205171</recordIdentifier>
+      <recordPosition>7</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>14897nam a2200517 i 4500</leader>
+          <controlfield tag="001">990025600480205171</controlfield>
+          <controlfield tag="005">20260903195227.0</controlfield>
+          <controlfield tag="008">070514s2007    is            000 1 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002560048NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)232686440</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">PJ5054.B315L6 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2007 A 6565</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">בר יוסף, יוסף,</subfield>
+            <subfield code="d">1933-2021</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">לא בבית הזה :</subfield>
+            <subfield code="b">רומאן /</subfield>
+            <subfield code="c">יוסף בר-יוסף ; [עורך הספר - מנחם פרי ; עוזרת לעורך - מירי צפריר].</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Title page verso:</subfield>
+            <subfield code="a">Not in this house /</subfield>
+            <subfield code="g">Yosef Bar-Yosef.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">[תל-אביב] :</subfield>
+            <subfield code="b">הקבוץ המאוחד,</subfield>
+            <subfield code="c">תשס"ז 2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">239 עמודים ;</subfield>
+            <subfield code="c">21 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">הספריה החדשה למנויים, 2007 ;</subfield>
+            <subfield code="v">[4]</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בשער גם: ספרי סימן קריאה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HAI-001399400</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HUJ-001404861</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">בסוף הקיץ חוזר פתאום אביו של עמי, עמנואל רבינזון (המכונה מָנוּ), משנתיים בניו-יורק - איש כבן 65 במשבר, על סף אובדן כל נכסיו. ביום ובלילה הארוך והסוער שלאחר שובו- שבהם מתרחש בקצב מואץ רובו של הרומאן- מתחוללת שורת תסבוכות בתוך המשולש הכולל את האב, את בנו עמי, ואישה צעירה בשם נימי. דומה שאל היממה הטעונה הזאת זורמים כל חייהם של השלושה עד כה, ומכאן יימשכו חייהם בשלושה אפיקים חדשים, יותר או פחות. לעומת מָנוּ, הדון ז'ואן, שהיו לו 109 (110?) נשים בחייו, ובכך הוא משיג את הסבא אריך, הדוקטור היפה והגנדרן של תל-אביב הקטנה בשנות השלושים- עמי, שבנערותו היה עד לבגידות של אביו ולכאבה של אמו, נשאר בתול עד גיל 29 ; וגם אחר-כך הוא חולם על אהבה אחת טהורה וגדולה, שאין מילים לתארה, כלומר מוסיף להיות מעין-בתול עד גיל 36: ואז נקלעת אל הבית הצהוב, הדומה לאונייה, שגרים בו הבן והאב, דיירת חדשה השוכרת את המרתף- נימי. נימי היא בת בתי אונגרים החרדית בירושלים, שמילדותה חלמה על אופנה, נתפסה בחטאים, ובכל זאת נישאה לרב אלמן זקן, אך לבסוף גורשה ממנו ומירושלים, וגם ילדתה נלקחה ממנה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">בתל-אביב מתחילים להתרקם לאיטם יחסים מהוססים ועדינים בינה לבין עמי. עד שמָנוּ חוזר. האם לפנינו תחרות בין דון- ז'ואן זקן לבנו הבלום, על אותה אישה צעירה? בהחלט כן, אבל גם בהחלט לא. אחרי קריירה ארוכה, בת למעלה מ-40 שנה, של מחזאי בכיר, כותב יוסף בר-יוסף רומאן ראשון ביד כה בוטחת, עד כי אין לו מתחרים רבים אצלנו במיומנות הכתיבה. אכן, היה אפשר לצפות לדיאלוגים הקצביים המבריקים שבספר, ואף להתחלפות הזריזה של התמונות. גם ההתנהלות של הדמויות- אנשים תועים בקצוות של הנפש ושל המציאות-ממשיכה את מחזותיו של בר-יוסף ומשווה לריאליזם הפיוטי שלו דוֹק פנטסטי. אבל הישגו הגדול של הרומאן הוא בתנועה התזזיתית בין החוץ לבין פְּנים הנפש, תנועה שמלווה אותה מספֵּר שהטמיע את האקלים הנפשי של דמויותיו, את הטון שלהן, ואת לשונן, עם המטאפורות הנהדרות שבה. והדמויות הללו, גם אם הן קומיות, הן לא פחות מרגשות בכאבן העדין והצָרוּף, והן מעוררות לא רק את הזדהותו של המספר, אלא גם את זו של קוראיו.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Summary field(s) 520 added from ULI 007741725 AHV-000073792 on 20150713</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Fathers and sons</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Romance fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Man-woman relationships</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Orthodox Judaism</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Purity (Ethics)</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="651">
+            <subfield code="a">Tel Aviv-Yafo (Israel)</subfield>
+            <subfield code="v">Fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פרי, מנחם,</subfield>
+            <subfield code="d">1942-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">צפריר, מירי</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Tel Aviv-Yafo (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">הספריה החדשה למנויים, 2007 ;</subfield>
+            <subfield code="v">[4]</subfield>
+            <subfield code="9">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dsr 200705</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hsr 200710</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chl 200710</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מכ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990025600480205171</subfield>
+            <subfield code="8">22192760500005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2007 A 6565</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">3</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990025600480205171</recordIdentifier>
+      <recordPosition>8</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03986nam a2200373 i 4500</leader>
+          <controlfield tag="001">990026799060205171</controlfield>
+          <controlfield tag="005">20260913163346.0</controlfield>
+          <controlfield tag="008">071230s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002679906NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">בורג'ל, אברהם בן עזוז,</subfield>
+            <subfield code="d">נפטר 1595 בערך</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">מחבר</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">ספר לחם אבירים :</subfield>
+            <subfield code="b">מסכת יבמות /</subfield>
+            <subfield code="c">לרבינו אברהם בן עזוז המכונה בן בורג'יל ; יוצא לאור בצירוף ציוני מקורות, הערות וביאורים / מאת בני החבורה בישיבת בנין אב.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">ירושלים :</subfield>
+            <subfield code="b">ישיבת בנין אב,</subfield>
+            <subfield code="c">תשס"ח [2007]</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">כרכים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הספר איננו בספרייה הלואמית. הרשומה נוצרה על פי הצילום שבהיברו בוקס.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="588">
+            <subfield code="a">הרשומה נוצרה על פי הצילום שבהיברו בוקס.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">[א]. כסלו תשס"ח. פרקים א-ב. קד עמודות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">קוטלג במסגרת פרויקט היברו בוקס. עותקי החובה טרם התקבלו בספרייה.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Talmud Bavli.</subfield>
+            <subfield code="p">Yevamot</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">ישיבת בנין אב (ירושלים)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">HFREE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dsr 200911</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">HDR 202505</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">גח</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOTINNLI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53300528540005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק א באתר היברובוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990026799060205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53300528520005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחלק א באתר היברובוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990026799060205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990026799060205171</recordIdentifier>
+      <recordPosition>9</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>06609nam a2200541 i 4500</leader>
+          <controlfield tag="001">990026479860205171</controlfield>
+          <controlfield tag="005">20260903223616.0</controlfield>
+          <controlfield tag="008">071015s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002647986NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)429176966</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM 517.4 T61 B8 1960</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2009 A 4550</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">יא 105.2</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="100">
+            <subfield code="a">טוביה בן אליעזר</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">מדרש לקח טוב :</subfield>
+            <subfield code="b">המכונה פסיקתא זוטרתא : על חמשה חומשי תורה וחמש מגילות ... /</subfield>
+            <subfield code="c">אשר חיברו ויסדו רבינו טוביה ב"ר אליעזר ... ; בתוספת ביאורים וציונים והערות ... על כל הספר, להג"ר ירוחם פערלא ; יוצא לאור מחדש, [יונתן בלייער].</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">לקח טוב</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא זוטרתא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">במהד' מפוארת ... מוגהת.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">ירושלים :</subfield>
+            <subfield code="b">זכרון אהרן,</subfield>
+            <subfield code="c">תשס"ז.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">3 כרכים ([א-ג]) :</subfield>
+            <subfield code="b">פקסימילים ;</subfield>
+            <subfield code="c">25 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">[א]. בראשית, שמות. בתוספת ביאורים וציונים וציונים והערות מהרב שלמה באבער. [5], 7, [1], ג-תקפו ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">[ב]. ויקרא, במדבר, דברים. בתוספת ביאורים וציונים והערות [בשם ביאור הרא"ם] ... מהרה"ג אהרן מאיר פאדווה ; ... וספר שמו אברהם / ר' אברהם פאלאג'י. [5], 2, [2], תשמז ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">[ג]. חמש מגילות. בסופו: מבוא כללי לספר לקח טוב, מהרב שלמה באבער. [3], ריט; [1], 85, [7] ע'.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HUJ-000308347</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HUJ-000308347; HUJ-001415630</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor P 1</subfield>
+            <subfield code="b">-1</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="600">
+            <subfield code="a">טוביה בן אליעזר.</subfield>
+            <subfield code="t">מדרש לקח טוב</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Pentateuch</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Midrash</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Midrash</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">בלייער, יונתן</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פערלא, יהודה ירוחם פישל בן אריה צבי,</subfield>
+            <subfield code="d">1846-1934</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">בובר, שלמה,</subfield>
+            <subfield code="d">1827-1906</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פדובה, אהרן משה בן יעקב מאיר.</subfield>
+            <subfield code="t">באור הרא"ם</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פאלאג'י, אברהם בן חיים,</subfield>
+            <subfield code="d">1809-1899.</subfield>
+            <subfield code="t">שמו אברהם</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dnz 200905</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hnz 200906</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">car 200906</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">גח</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990026479860205171</subfield>
+            <subfield code="8">22477130920005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2009 A 4550</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">6</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:3</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990026479860205171</subfield>
+            <subfield code="8">22265171360005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">יא 105.2</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">3</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:3</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990026479860205171</recordIdentifier>
+      <recordPosition>10</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03534njm a2200349 a 4500</leader>
+          <controlfield tag="001">990040937420205171</controlfield>
+          <controlfield tag="005">20260812140214.0</controlfield>
+          <controlfield tag="008">050731s2007    is |||||r|||||||| | heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)004093742NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="d">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="099">
+            <subfield code="a">CD/12398</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">[מלל]</subfield>
+            <subfield code="k">הקלטת סקר</subfield>
+            <subfield code="h">[הקלטת שמע] :</subfield>
+            <subfield code="b">הערה ביוגרפיה על בעל התפילה אברהם וינגוט (המכונה "השוחט").</subfield>
+            <subfield code="n">00.00.08.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">מילים אחדות מפי אליעזר לב יונה, על אופן ההגייה של העברית בתפילתו של ר' אברהם וינגוט, ממובילי נוסח ראשונים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="599">
+            <subfield code="a">CD-12398_V01_08.wav</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">מסורת: אשכנזים :מזרח / ישראל</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Synagogue music</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Musical traditions (Jewish), Ashkenazi, Eastern-European</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">990039389670205171</subfield>
+            <subfield code="t">קולות ראשונים - תפילות וניגונים מבית הכנסת שדה יעקב, דיסק 1,</subfield>
+            <subfield code="g">שיר 08.</subfield>
+            <subfield code="4">ANA</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">לב-יונה, אליעזר</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">דובר</subfield>
+            <subfield code="e">מבצע</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">NSA</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990040937420205171</subfield>
+            <subfield code="c">IE52199025</subfield>
+            <subfield code="d">FL52199029</subfield>
+            <subfield code="e">CD-12398_V01_08</subfield>
+            <subfield code="g">Music</subfield>
+            <subfield code="h">20210504</subfield>
+            <subfield code="i">1</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-mp3|PRESERVATION_MASTER-wav</subfield>
+            <subfield code="n">CD-12398_V01_08.wav</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">MAK 201707</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="980">
+            <subfield code="a">זמר ללא ליווי</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">SONG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">AUDIO FILE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">RECETHNO</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">SOUND ALBUM</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990039389670205171</subfield>
+            <subfield code="8">22249758560005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives - NSA</subfield>
+            <subfield code="d">CD 12398 (1-2)</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NSA</subfield>
+            <subfield code="k">0</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32363050870005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">CD-12398_V01_08</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990040937420205171</recordIdentifier>
+      <recordPosition>11</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>12602nam a2200673 i 4500</leader>
+          <controlfield tag="001">990025791110205171</controlfield>
+          <controlfield tag="005">20260903195533.0</controlfield>
+          <controlfield tag="008">071106s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9789659111602</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002579111NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)232692903</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">HV 1559 I75 N38 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">HV1559.I8N34 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2008 A 692</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">נגישות החברה הישראלית לאנשים עם מוגבלות בפתח המאה ה-21 /</subfield>
+            <subfield code="c">עורכים - דינה פלדמן, יעל דניאלי להב, שמואל חיימוביץ'.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">נגישות החברה הישראלית לאנשים עם מגבלות בפתח המאה ה-21</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Title page verso:</subfield>
+            <subfield code="a">Accessibility of the Israeli society for persons with disabilities on the threshold of the 21st century /</subfield>
+            <subfield code="g">Dina Feldman, Yael Danieli Lahav, Shmuel Haimovitz.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">נגישות החברה הישראלית לאנשים עם מוגבלות בפתח המאה העשרים ואחת</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">נגישות החברה הישראלית לאנשים עם מגבלות בפתח המאה העשרים ואחת</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">מהד' ב מתוקנת.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">[ירושלים] :</subfield>
+            <subfield code="b">נציבות השוויון לאנשים עם מוגבלות - משרד המשפטים,</subfield>
+            <subfield code="c">תשס"ז 2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1106 עמודים :</subfield>
+            <subfield code="b">איורים, דיאגרמות ;</subfield>
+            <subfield code="c">24 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">כולל ביבליוגרפיות.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">"בעשור האחרון, מאז חקיקת חוק שוויון זכויות לאנשים עם מוגבלות, התשנ"ח-1998, עוברת החברה הישראלית מהפכה משמעותית שנוגעת למציאות חייהם של אנשים עם מוגבלות בישראל. עיקרה - יישום זכויות אדם שנוגעות לכל תחומי החיים, על בסיס של שוויון הזדמנויות והכרה בערך ההשתתפות הפעילה והתורמת של אנשים עם כל מגוון המוגבלויות, אחד האמצעים המרכזיים לקידום ההשתלבות וההשתתפות הפעילה של אנשים עם מוגבלות בחברה הוא הבטחת זכותם לנגישות ולהתאמות במבנים, תשתיות סביבה ושירותים ציבוריים, קיימים וחדשים כאחד. תיקון מספר 2 לחוק השוויון (התשס"ה-2005) המכונה 'פרק הנגישות' מסדיר תחום זה, אשר אמור בתוך עשור מיום חתימת התקנות לצדו לשנות את המציאות הישראלית ללא הכר. נציבות השוויון לאנשים עם מוגבלות במשרד המשפטים מופקדת על קידום החזון החברתי, והיא שהפיקה ספר זה במטרה לאפשר לציבור הרחב להיחשף להיבטים המגוונים של תחום הנגישות לאנשים עם מוגבלות בישראל ... עוסק בתיאור העשייה בישראל מנקודת מבטם של מעצבי מדיניות, אנשי מקצוע ופעילים מקרב אנשים עם מוגבלות"--מן המעטפת האחורית.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HAI-001397102; HUJ-001416432</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HUJ-001416432</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 2302</subfield>
+            <subfield code="b">-5</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Barrier-free design for children with disabilities</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Barrier-free design for older people</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Barrier-free design for students with disabilities</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Barrier-free design</subfield>
+            <subfield code="x">Law and legislation</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Barrier-free design</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">College buildings</subfield>
+            <subfield code="x">Barrier-free design</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Civil rights</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Employment</subfield>
+            <subfield code="x">Law and legislation</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Government policy</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Law and legislation</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Legal status, laws, etc.</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Rehabilitation</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">People with disabilities</subfield>
+            <subfield code="x">Services for</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Public buildings</subfield>
+            <subfield code="x">Barrier-free design</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Work environment</subfield>
+            <subfield code="x">Barrier-free design</subfield>
+            <subfield code="z">Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">פלדמן, דינה,</subfield>
+            <subfield code="d">1950-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">דניאלי-להב, יעל</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">חיימוביץ', שמואל</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="710">
+            <subfield code="a">ישראל.</subfield>
+            <subfield code="b">משרד המשפטים.</subfield>
+            <subfield code="b">נציבות השוויון לאנשים עם מוגבלות</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dnf 200711</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hhl 200801</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">cgs 200801</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">פמ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990025791110205171</subfield>
+            <subfield code="8">22476646560005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2008 A 692</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">6</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990025791110205171</subfield>
+            <subfield code="8">22586972080005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">2008 A 692</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">2</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12533481240005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">997012789368305171_BACK</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12533481250005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">997012789368305171_FRONT</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990025791110205171</recordIdentifier>
+      <recordPosition>12</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09503nam a2200493 i 4500</leader>
+          <controlfield tag="001">990025442730205171</controlfield>
+          <controlfield tag="005">20260903190743.0</controlfield>
+          <controlfield tag="008">070124s2007    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9654932881</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002544273NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)232680797</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="h">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">DG 274.G63 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">DG274.G6616 2007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2007 A 3202</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="1" tag="245">
+            <subfield code="a">הקיסרים האנטונינים :</subfield>
+            <subfield code="b">הביוגרפיות של לוקיוס אייליוס, אנטונינוס פיוס, מרקוס אורליוס, לוקיוס ורוס, אווידיוס קסיוס, קומודוס אנטונינוס, הלוויוס פרטינקס, דידיוס יוליאנוס /</subfield>
+            <subfield code="c">תרגם מלטינית, הוסיף מבוא והערות דוד גולן.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Added t.p.:</subfield>
+            <subfield code="a">Vitae Antoninorum /</subfield>
+            <subfield code="g">e Latino in Hebraicum sermonem vertit praefastio adnotationesque adiecit David Golan.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Added t.p.:</subfield>
+            <subfield code="a">Lives of the Antonines /</subfield>
+            <subfield code="g">Introduced, translated and annotated by David Golan.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">ירושלים :</subfield>
+            <subfield code="b">הוצאת ספרים ע"ש י"ל מאגנס - האוניברסיטה העברית,</subfield>
+            <subfield code="c">תשס"ז.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">276, [4] עמודים ;</subfield>
+            <subfield code="c">23 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בראש השער: היסטוריה אוגוסטה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">ביבליוגרפיה: ע' [251]-265.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: BGU-001956670; HAI-001384504</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HUJ-001446692</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">ירושלים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">הביוגרפיות של הקיסרים האנטונינים פורסות יריעה רחבה של קורות האימפריה הרומית ומנהיגיה במאה השנייה. הן מאירות באור מיוחד את תקופתם- השנים 138–193 לסה"נ - שהן המחצית השנייה של פרק הזמן המכונה 'השלום הרומאי'. בצד קווי האופי של הקיסרים, נחשפות בהן הליכות האישות שלהם ונבדק הקשר שלהם להתרחשויות. הביוגרפיות מציגות את מערכות השלטון ומאירות את אורחותיה של האימפריה הרומית כמדינה וכחברה, ואת טבעם של מפעיליה בדורות שעיצבו את התרבות המדינית של המערב. ניכרת בהן המגמה שרווחה אז להשתית את חיי האזרחים והתושבים על חוק המעוגן בחשיבה פילוסופית כללית על העולם והאדם. הקיסרים האנטונינים לא ביטלו את מוסד העבדות, אך היחס לעבד בימיהם היה אנושי יותר. יהודי ארץ ישראל זכו בימיהם לביטול גזרות הדריאנוס והתאוששו מן המכה שהנחיתו עליהם הרומאים בעקבות מרד בר כוכבא.</subfield>
+            <subfield code="c">אתר מאגנס</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Summary field(s) 520 added from ULI 013053036 JVC-000268696 on 20150713</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Emperors</subfield>
+            <subfield code="z">Rome</subfield>
+            <subfield code="v">Biography</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="740">
+            <subfield code="a">היסטוריה אוגוסטה</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">גולן, דוד,</subfield>
+            <subfield code="d">1927-2019</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">רונן, ישראל</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="4" ind2="1" tag="856">
+            <subfield code="u">https://www.magnespress.co.il/book/5262/read</subfield>
+            <subfield code="z">לספר הקיסרים האנטונינים במאגר מאגנס הקש כאן [מתוך הספרייה].</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">QRS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">crc 200705</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dmg 200701</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">hhl 200705</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">chp 200705</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">אב</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990025442730205171</subfield>
+            <subfield code="8">22248973770005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2007 A 3202</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990025442730205171</recordIdentifier>
+      <recordPosition>13</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>04271npdaa2200313Ii 4500</leader>
+          <controlfield tag="001">997013348395205171</controlfield>
+          <controlfield tag="005">20260804145458.0</controlfield>
+          <controlfield tag="008">121204k19832007xx      |           heb d</controlfield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="a">eng</subfield>
+            <subfield code="a">ger</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">ARC. 4* 2151 01 41</subfield>
+            <subfield code="d">ארכיון אליעזר שביד</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">שביד, אליעזר,</subfield>
+            <subfield code="d">1929-2022</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">מחבר</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">שפינוזה ומנדלסון.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">ca. 1983-2007.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">ראו גם את התיק ARC. 4* 2151 02 25 בעניין תרגומיו של ספריו של שביד לאנגלית. כתב היד החלקי כאן הוא כנראה תרגומו של ספרו "תולדות פילוסופיית הדת היהודית בזמן החדש".</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">בתיק: מאמר וכ"י [חלקי] של ספר מאת שביד. המאמר: "מעמדו וערכו של היחיד במשנת שפינוזה" [2 עותקים מודפסים, יצא לאור בכתב העת "דעת", תשמ"ג]. כתב היד באנגלית, עמ' 77-254 מתוך ספר. בין הכותרות: "Spinoza And Judaism", "Mendelsohn On Judaism".</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="g">ארכיון אליעזר שביד, הספרייה הלאומית</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">Spinoza, Benedictus de,</subfield>
+            <subfield code="d">1632-1677</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">Mendelsohn, Moses,</subfield>
+            <subfield code="d">1782-1861</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997013202095705171</subfield>
+            <subfield code="t">סדרה 01: כתבי יד</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">הספרייה הלאומית</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000007</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">ARC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם סבינה שביד ארכיון אליעזר שביד 31052022.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">VAN 202506</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="952">
+            <subfield code="f">אין מגבלת פרטיות</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">997013348395205171</subfield>
+            <subfield code="8">22568834240005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives Stacks</subfield>
+            <subfield code="d">ARC. 4* 2151 01 41 ארכיון אליעזר שביד</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">ARC</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997013348395205171</recordIdentifier>
+      <recordPosition>14</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:09:23+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

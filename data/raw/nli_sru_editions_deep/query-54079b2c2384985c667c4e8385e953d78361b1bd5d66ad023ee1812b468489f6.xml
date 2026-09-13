@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>5</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>05480npdaa2200373 a 4500</leader>
+          <controlfield tag="001">997009684951605171</controlfield>
+          <controlfield tag="005">20260809120220.0</controlfield>
+          <controlfield tag="008">210404s1904    xx                      d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(ADLIB)511077015</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(REI)IL-HAD-001-000001-000001.3916</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">IL-HAD-001-000001-000001.3916</subfield>
+            <subfield code="d">ארכיון מוזיאון החאן חדרה</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">11 גלויות של נחום וילבושביץ וילבוש אמה לצילה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1904.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">סוג חומר: Documents</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שיוך לוגי: ארכיון המוזיאון-ארכיון אישי-פיינברג אבשלום-גלויות-11 גלויות של נחום וילבושביץ וילבוש אמה לצילה; מסמך</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">כנראה שכל הגלויות משנת 1904 צילה בת 10</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">HA50000</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו היא חלק מפרויקט רשת ארכיוני ישראל (רא"י) וזמינה במסגרת שיתוף פעולה בין ארכיון מוזיאון החאן חדרה, משרד ירושלים ומורשת והספרייה הלאומית של ישראל.</subfield>
+            <subfield code="a">This bibliographic record is part of the Israel Archive Network project (IAN) and has been made accessible thanks to the collaborative efforts of the Khan Museum Archive, the Ministry of Jerusalem and Heritage and the National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Jerusalem and Heritage</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Landmarks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">לתשומת לבכם, לא ניתן לצפות בפריט זה באופן מקוון. למידע נוסף אנא פנו למוסד הבעלים הנוכחיים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">This item cannot be viewed online. For more information, please contact the item's current owner.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="o">(ADLIB)511050003</subfield>
+            <subfield code="t">ארכיון אישי</subfield>
+            <subfield code="4">UP</subfield>
+            <subfield code="w">997009678732305171</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">מוזיאון החאן לתולדות חדרה.</subfield>
+            <subfield code="b">ארכיון</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">REI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם ארכיון "החאן" חדרה 12072016</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">ארכיון מוזיאון החאן חדרה</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="3">סימול:</subfield>
+            <subfield code="z">000001-000001.3916</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOOCLC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009684951605171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>06042nkdaa2200361 a 4500</leader>
+          <controlfield tag="001">997009636593605171</controlfield>
+          <controlfield tag="005">20260810064342.0</controlfield>
+          <controlfield tag="008">210317s1904    xx |||            ||    d</controlfield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">IL-INL-YBZ-0533-180</subfield>
+            <subfield code="d">יד יצחק בן צבי (ישראל נגלית לעין), אוסף תמר אשל לבית שוהם</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">צילה פיינברג בת העשר (משמאל) עם חסיה גינזבורג (שיץ).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1904.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">Item Record</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">יושבות בחצר לבושות בלבן. צילה מחזיקה בידה ציפור נחליאלי.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">צילה כאן בת 10 עם ציפור נחליאלי בידה אחרי שגילחה את ראשה לכבוד חתונת אחותה שושנה. חסיה לבית שיף נשאה לימים למאיר שיף. צילה היא בתם של פאני לבית בלקינד וישראל (לוליק) פיינברג. נולדה בשנת 1894 ונפטרה בשנת 1988. נישאה לזאב שוהם (פינקלשטיין).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Jerusalem and Heritage</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Landmarks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו היא חלק מפרויקט רשת ארכיוני ישראל (רא"י) וזמינה במסגרת שיתוף פעולה בין יד יצחק בן צבי, משרד ירושלים ומורשת והספרייה הלאומית של ישראל.</subfield>
+            <subfield code="a">This bibliographic record is part of the Israel Archive Network project (IAN) and has been made accessible thanks to the collaborative efforts of the Yad Ben Zvi Archive, the Ministry of Jerusalem and Heritage and the National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Photographs</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997009628431905171</subfield>
+            <subfield code="t">אוסף תמר אשל לבית שוהם.</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">יד יצחק בן צבי (ירושלים)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000011</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">REI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">997009636593605171</subfield>
+            <subfield code="c">IE169875830</subfield>
+            <subfield code="d">FL170014304</subfield>
+            <subfield code="e">צילה פיינברג בת העשר (משמאל) עם חסיה גינזבורג (שיץ).</subfield>
+            <subfield code="g">archives</subfield>
+            <subfield code="h">20221207</subfield>
+            <subfield code="i">1</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-tif</subfield>
+            <subfield code="n">YBZ_0533_180.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם יד יצחק בן צבי 16012017</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">FLR 202103</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">יד יצחק בן צבי</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="z">YBZ.0533.180</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">PHOTOGRAPH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOOCLC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32408048740005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">צילה פיינברג בת העשר (משמאל) עם חסיה גינזבורג (שיץ).</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009636593605171</recordIdentifier>
+      <recordPosition>2</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>05307nkdaa2200361 a 4500</leader>
+          <controlfield tag="001">997009636593405171</controlfield>
+          <controlfield tag="005">20260810064331.0</controlfield>
+          <controlfield tag="008">210317s1904    xx |||            ||    d</controlfield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">IL-INL-YBZ-0533-181</subfield>
+            <subfield code="d">יד יצחק בן צבי (ישראל נגלית לעין), אוסף תמר אשל לבית שוהם</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Woroschilsky, M</subfield>
+            <subfield code="c">REI-YBZ</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">photographer</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">צילה פיינברג (משמאל) עם רבקה רזניקוב (מימין).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1904.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">Item Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">צילה עם ראש מגולח אחרי שגילחה את ראשה לכבוד חתונת אחותה שושנה. צילה היא בתם של פאני לבית בלקינד וישראל (לוליק) פיינברג. נולדה בשנת 1894 ונפטרה בשנת 1988. נישאה לזאב שוהם (פינקלשטיין).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Jerusalem and Heritage</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Landmarks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו היא חלק מפרויקט רשת ארכיוני ישראל (רא"י) וזמינה במסגרת שיתוף פעולה בין יד יצחק בן צבי, משרד ירושלים ומורשת והספרייה הלאומית של ישראל.</subfield>
+            <subfield code="a">This bibliographic record is part of the Israel Archive Network project (IAN) and has been made accessible thanks to the collaborative efforts of the Yad Ben Zvi Archive, the Ministry of Jerusalem and Heritage and the National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Photographs</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997009628431905171</subfield>
+            <subfield code="t">אוסף תמר אשל לבית שוהם.</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">יד יצחק בן צבי (ירושלים)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000011</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">REI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">997009636593405171</subfield>
+            <subfield code="c">IE169875839</subfield>
+            <subfield code="d">FL169978012</subfield>
+            <subfield code="e">צילה פיינברג (משמאל) עם רבקה רזניקוב (מימין).</subfield>
+            <subfield code="g">archives</subfield>
+            <subfield code="h">20221207</subfield>
+            <subfield code="i">1</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">PRESERVATION_MASTER-tif|DERIVATIVE_COPY-jpg</subfield>
+            <subfield code="n">YBZ_0533_181.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם יד יצחק בן צבי 16012017</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">FLR 202103</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">יד יצחק בן צבי</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="z">YBZ.0533.181</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">PHOTOGRAPH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOOCLC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32407693670005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">צילה פיינברג (משמאל) עם רבקה רזניקוב (מימין).</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009636593405171</recordIdentifier>
+      <recordPosition>3</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>05358nkdaa2200349 a 4500</leader>
+          <controlfield tag="001">997009636614005171</controlfield>
+          <controlfield tag="005">20260809101037.0</controlfield>
+          <controlfield tag="008">210317s1904    xx |||            ||    d</controlfield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">IL-INL-YBZ-0533-105</subfield>
+            <subfield code="d">יד יצחק בן צבי (ישראל נגלית לעין), אוסף תמר אשל לבית שוהם</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">שושנה וילבושביץ (וילבוש) לבית פיינברג, לפני נישואיה, דיוקן.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1904.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">Item Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שושנה לבית פיינברג היא בתם של פאני וישראל (לוליק) פיינברג.ואחותם הבכורה של אבשלום וצילה. לימים נישאה לנחום וילבוש אחיהם של מייסדי אגודת 'השומר' ישראל ומניה שוחט.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Jerusalem and Heritage</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Landmarks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו היא חלק מפרויקט רשת ארכיוני ישראל (רא"י) וזמינה במסגרת שיתוף פעולה בין יד יצחק בן צבי, משרד ירושלים ומורשת והספרייה הלאומית של ישראל.</subfield>
+            <subfield code="a">This bibliographic record is part of the Israel Archive Network project (IAN) and has been made accessible thanks to the collaborative efforts of the Yad Ben Zvi Archive, the Ministry of Jerusalem and Heritage and the National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Photographs</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997009628431905171</subfield>
+            <subfield code="t">אוסף תמר אשל לבית שוהם.</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">יד יצחק בן צבי (ירושלים)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000011</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">REI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">997009636614005171</subfield>
+            <subfield code="c">IE169875177</subfield>
+            <subfield code="d">FL169963001</subfield>
+            <subfield code="e">שושנה וילבושביץ (וילבוש) לבית פיינברג לפני נישואיה דיוקן.</subfield>
+            <subfield code="g">archives</subfield>
+            <subfield code="h">20221207</subfield>
+            <subfield code="i">1</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-tif</subfield>
+            <subfield code="n">YBZ_0533_105.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם יד יצחק בן צבי 16012017</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">FLR 202103</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">יד יצחק בן צבי</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="z">YBZ.0533.105</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">PHOTOGRAPH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOOCLC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32407565900005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">שושנה וילבושביץ (וילבוש) לבית פיינברג  לפני נישואיה  דיוקן.</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009636614005171</recordIdentifier>
+      <recordPosition>4</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>05174npdaa2200361 a 4500</leader>
+          <controlfield tag="001">997009682429105171</controlfield>
+          <controlfield tag="005">20260810073436.0</controlfield>
+          <controlfield tag="008">210404s1904    xx                      d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(ADLIB)511108180</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(REI)IL-HAD-001-000001-000090.106</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">IL-HAD-001-000001-000090.106</subfield>
+            <subfield code="d">ארכיון מוזיאון החאן חדרה</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">"תלונה אל הועד המחוזי מאת מורשה פיינברג, יעקב סמסונוב".</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1904.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">סוג חומר: Documents</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שיוך לוגי: ארכיון המוזיאון-התנחלות-"תלונה אל הועד המחוזי מאת מורשה פיינברג, יעקב סמסונוב"; מסמך</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">HA50000</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">רשומה זו היא חלק מפרויקט רשת ארכיוני ישראל (רא"י) וזמינה במסגרת שיתוף פעולה בין ארכיון מוזיאון החאן חדרה, משרד ירושלים ומורשת והספרייה הלאומית של ישראל.</subfield>
+            <subfield code="a">This bibliographic record is part of the Israel Archive Network project (IAN) and has been made accessible thanks to the collaborative efforts of the Khan Museum Archive, the Ministry of Jerusalem and Heritage and the National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Jerusalem and Heritage</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">sponsor: Landmarks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">לתשומת לבכם, לא ניתן לצפות בפריט זה באופן מקוון. למידע נוסף אנא פנו למוסד הבעלים הנוכחיים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">This item cannot be viewed online. For more information, please contact the item's current owner.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="o">(ADLIB)511050092</subfield>
+            <subfield code="t">התנחלות</subfield>
+            <subfield code="4">UP</subfield>
+            <subfield code="w">997009682300305171</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">מוזיאון החאן לתולדות חדרה.</subfield>
+            <subfield code="b">ארכיון</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">REI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">הסכם ארכיון "החאן" חדרה 12072016</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">ארכיון מוזיאון החאן חדרה</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="3">סימול:</subfield>
+            <subfield code="z">000001-000090.106</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOOCLC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997009682429105171</recordIdentifier>
+      <recordPosition>5</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T12:41:16+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

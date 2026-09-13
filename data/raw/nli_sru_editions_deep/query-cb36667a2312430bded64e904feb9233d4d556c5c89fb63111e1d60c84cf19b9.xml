@@ -1,0 +1,2398 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>16</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01446nam a2200349 i 4500</leader>
+          <controlfield tag="001">997010720197505171</controlfield>
+          <controlfield tag="005">20230731000221.0</controlfield>
+          <controlfield tag="006">m     o  d |</controlfield>
+          <controlfield tag="007">cr#||#||||||||</controlfield>
+          <controlfield tag="008">230731s1992    caua    o     000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9780520912380</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0520912381</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9780585101439</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0585101434</subfield>
+          </datafield>
+          <datafield ind1="7" ind2=" " tag="024">
+            <subfield code="a">10.1525/9780520912380</subfield>
+            <subfield code="2">doi</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)111000211183364</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MH)002606421-9</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(SSID)ssj0000107882</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBManifestationID)12026295</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBTitleCode)TC0000107882</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBWorkID)10036542</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKB)10410037</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(DE-B1597)544153</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1149441277</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(DE-B1597)9780520912380</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC30495583</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Au-PeEL)EBL30495583</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Perlego)3905551</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)99111000211183364</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">MiAaPQ</subfield>
+            <subfield code="b">eng</subfield>
+            <subfield code="e">rda</subfield>
+            <subfield code="e">pn</subfield>
+            <subfield code="c">MiAaPQ</subfield>
+            <subfield code="d">MiAaPQ</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="h">jpn</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="043">
+            <subfield code="a">a-ja---</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="044">
+            <subfield code="a">cau</subfield>
+            <subfield code="c">US-CA</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">HX947.Z67</subfield>
+            <subfield code="b">.A986 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="051">
+            <subfield code="a">HX947.Z67</subfield>
+            <subfield code="b">O76413 1992 Copy 3</subfield>
+            <subfield code="c">Additional gift: Estate of Paul Avrich, 2006.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="072">
+            <subfield code="a">HIS003000</subfield>
+            <subfield code="2">bisacsh</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="082">
+            <subfield code="a">335.83092</subfield>
+            <subfield code="2">23</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Osugi, Sakae,</subfield>
+            <subfield code="e">author.</subfield>
+            <subfield code="4">aut</subfield>
+            <subfield code="4">http://id.loc.gov/vocabulary/relators/aut</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="240">
+            <subfield code="a">Jijoden.</subfield>
+            <subfield code="l">English</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="4" tag="245">
+            <subfield code="a">The autobiography of Osugi Sakae /</subfield>
+            <subfield code="c">translated with annotations by Byron K. Marshall.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">Reprint 2019</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">Berkeley, California :</subfield>
+            <subfield code="b">University of California Press, Ltd.,</subfield>
+            <subfield code="c">[1992]</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="264">
+            <subfield code="c">©1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (xx, 167 p. )</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="490">
+            <subfield code="a">Voices from Asia ;</subfield>
+            <subfield code="v">6</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Translation of: Jijoden.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="505">
+            <subfield code="t">Front matter --</subfield>
+            <subfield code="t">CONTENTS --</subfield>
+            <subfield code="t">ACKNOWLEDGMENTS --</subfield>
+            <subfield code="t">TRANSLATOR'S INTRODUCTION --</subfield>
+            <subfield code="t">CHRONOLOGY OF MAJOR EVENTS IN THE AUTOBIOGRAPHY --</subfield>
+            <subfield code="t">CHAPTER I. FIRST MEMORIES TO 1894 --</subfield>
+            <subfield code="t">CHAPTER 2. CHILDHOOD 1894-1895 --</subfield>
+            <subfield code="t">CHAPTER 3. A YOUNG HOOLIGAN 1895-1899 --</subfield>
+            <subfield code="t">CHAPTER 4. CADET SCHOOL 1899-1901 --</subfield>
+            <subfield code="t">CHAPTER 5. A NEW LIFE 1901-1902 --</subfield>
+            <subfield code="t">CHAPTER 6. MEMORIES OF MOTHER 1902-1904 --</subfield>
+            <subfield code="t">CHAPTER 7. LIFE IN PRISON 1906-1910 --</subfield>
+            <subfield code="t">BIBLIOGRAPHY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">In the Japanese labor movement of the early twentieth century, no one captured the public imagination as vividly as Osugi Sakae (1885-1923): rebel, anarchist, and martyr. Flamboyant in life, dramatic in death, Osugi came to be seen as a romantic hero fighting the oppressiveness of family and society.    Osugi helped to create this public persona when he published his autobiography (Jijoden) in 1921-22. Now available in English for the first time, this work offers a rare glimpse into a Japanese boy's life at the time of the Sino-Japanese (1894-95) and the Russo-Japanese (1904-5) wars. It reveals the innocent--and not-so-innocent--escapades of children in a provincial garrison town and the brutalizing effects of discipline in military preparatory schools. Subsequent chapters follow Osugi to Tokyo, where he discovers the excitement of radical thought and politics.    Byron Marshall rounds out this picture of the early Osugi with a translation of his Prison Memoirs (Gokuchuki), originally published in 1919. This essay, one of the world's great pieces of prison writing, describes in precise detail the daily lives of Japanese prisoners, especially those incarcerated for political crimes.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">English</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="588">
+            <subfield code="a">Description based on print version record.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="600">
+            <subfield code="a">Ōsugi, Sakae,</subfield>
+            <subfield code="d">1885-1923.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">Anarchists</subfield>
+            <subfield code="z">Japan</subfield>
+            <subfield code="v">Biography.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Marshall, Byron K.,</subfield>
+            <subfield code="e">translator.</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Paul Avrich Collection (Library of Congress)</subfield>
+            <subfield code="e">Content Provider</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">9780520077607</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">0520077601</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">9780520077591</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">0520077598</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">Voices from Asia Series</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53450465390005171</subfield>
+            <subfield code="c">61444455460005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="m">EBSCOhost Ebook Academic Collection - World Wide</subfield>
+            <subfield code="t">EBSCOhost</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997010720197505171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997010720197505171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01571nam a2200349 a 4500</leader>
+          <controlfield tag="001">990023528420205171</controlfield>
+          <controlfield tag="005">20260903195114.0</controlfield>
+          <controlfield tag="008">191104s1992    nyu           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002352842NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)234150523</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">2004 A 1856</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Danzig, Abraham ben Jehiel Michal,</subfield>
+            <subfield code="d">1748-1820</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Chayei Adam :</subfield>
+            <subfield code="b">the laws of Chanukah /</subfield>
+            <subfield code="c">an English translation with additional halachic annotations, Yair Hoffman.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="246">
+            <subfield code="a">Hayye adam</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="246">
+            <subfield code="a">Laws of Chanukah</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="246">
+            <subfield code="a">Laws of Hanukka</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">New York :</subfield>
+            <subfield code="b">Y. Hoffman,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">31 [i.e. 30], 29 ;</subfield>
+            <subfield code="c">22 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Chiefly English and Hebrew.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בשער המעטפת גם: חיי אדם.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Cover title.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Hanukkah (Jewish law)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">990023512740205171</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Hoffman, Yair,</subfield>
+            <subfield code="c">Rabbi</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">re</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">lre 202201</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="945">
+            <subfield code="a">דנציג, אברהם בן יחיאל מיכל: חיי אדם</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990023512740205171</subfield>
+            <subfield code="8">22326018050005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">2004 A 1856</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990023528420205171</recordIdentifier>
+      <recordPosition>2</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01130nam a2200313 a 4500</leader>
+          <controlfield tag="001">990012261000205171</controlfield>
+          <controlfield tag="005">20260904184323.0</controlfield>
+          <controlfield tag="008">191104s1992    nyu           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0879514361</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001226100NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)24173190</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="h">yid</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">PJ5129.R37A26 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">93 B 558</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Reisen, Abraham,</subfield>
+            <subfield code="d">1876-1953</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The heart-stirring sermon and other stories /</subfield>
+            <subfield code="c">Avraham Reisen ; edited, translated [from the Yiddish], and with an introduction and annotations, by Curt Leviant.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Woodstock, N.Y :</subfield>
+            <subfield code="b">Overlook Press,</subfield>
+            <subfield code="c">1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">xxiv, 204 pages ;</subfield>
+            <subfield code="c">21 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HAI-000654701</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Yiddish fiction</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Leviant, Curt</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">rp</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="930">
+            <subfield code="a">ks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">ol</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990012261000205171</subfield>
+            <subfield code="8">22318332840005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">93 B 558</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990012261000205171</recordIdentifier>
+      <recordPosition>3</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01843npdaa2200277Ii 4500</leader>
+          <controlfield tag="001">997012427623505171</controlfield>
+          <controlfield tag="005">20260804151527.0</controlfield>
+          <controlfield tag="008">191202k19891992enk     r           eng d</controlfield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="a">heb</subfield>
+            <subfield code="a">ita</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="093">
+            <subfield code="c">ARC. 4* 2123 01 52</subfield>
+            <subfield code="d">Valmadonna Trust Archive</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">Institute of Microfilmed Hebrew Manuscripts.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="c">1989-1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="351">
+            <subfield code="c">File Record</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">File 3 of 3. Continues from file 51.</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="520">
+            <subfield code="a">In the file: correspondence and photocopies of pages of manuscripts sent to the Valmadonna Trust Library by the Institute of Microfilmed Hebrew Manuscripts in the Jewish National and University Library, Jerusalem (=the National Library of Israel); copy of the Relazione sulla Biblioteca della Comunità Israelitica di Ferrara, by Isaiah Sonne, 1937; typewritten catalog of the manuscripts of the Jewish community of Ferrara, with handwritten annotations. The correspondence mainly concerns manuscripts of the Valmadonna Library coming from the Jewish Community of Ferrara.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="h">Valmadonna Trust Archive, The National Library of Israel</subfield>
+          </datafield>
+          <datafield ind1="2" ind2="7" tag="610">
+            <subfield code="a">Comunità ebraica di Ferrara</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="8" tag="773">
+            <subfield code="w">997012384673005171</subfield>
+            <subfield code="t">Series 1: Library activities.</subfield>
+            <subfield code="4">UP</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Makhon le-tatslume kitve-ha-yad ha-ʻIvriyim (Jerusalem)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">הספרייה הלאומית</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">בעלים נוכחיים</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000007</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">ARC</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">VAV 202308</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARCHIVE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">997012427623505171</subfield>
+            <subfield code="8">22513101790005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">ARC</subfield>
+            <subfield code="c">Archives Stacks</subfield>
+            <subfield code="d">ARC. 4* 2123 01 52 Valmadonna Trust Archive</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">ARC</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Archive Dept</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997012427623505171</recordIdentifier>
+      <recordPosition>4</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01542nam a2200385 a 4500</leader>
+          <controlfield tag="001">990012219100205171</controlfield>
+          <controlfield tag="005">20260904184319.0</controlfield>
+          <controlfield tag="008">191105s1992    ctu           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0300051077</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001221910NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)24010389</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM517.M77E5 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">92 B 5401</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">Midrash Proverbs.</subfield>
+            <subfield code="l">English.</subfield>
+            <subfield code="f">1992.</subfield>
+            <subfield code="g">New Haven</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The Midrash on Proverbs /</subfield>
+            <subfield code="c">translated from the Hebrew with an introduction and annotations by Burton L. Visotzky.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">New Haven :</subfield>
+            <subfield code="b">Yale University Press,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">170 pages ;</subfield>
+            <subfield code="c">25 cm.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="490">
+            <subfield code="a">Yale Judaica series ;</subfield>
+            <subfield code="v">v. 27</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">תרגום של: מדרש משלי.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and indexes.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HAI-000549194</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: HUJ-001205695</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Midrash Proverbs</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Midrash</subfield>
+            <subfield code="v">Translations into English</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Visotzky, Burton L.</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">Yale Judaica series</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="v">v. 27.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">jg</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="930">
+            <subfield code="a">ks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">ol</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990012219100205171</subfield>
+            <subfield code="8">22325482670005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">92 B 5401</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990012219100205171</recordIdentifier>
+      <recordPosition>5</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01782nam a2200421 a 4500</leader>
+          <controlfield tag="001">990012357670205171</controlfield>
+          <controlfield tag="005">20260904184425.0</controlfield>
+          <controlfield tag="008">191104s1992    enk     r     000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001235767NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)27992283</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="a">fre</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">B 3998 L8</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="084">
+            <subfield code="a">199.1</subfield>
+            <subfield code="b">Spinoza, Baruch (about).</subfield>
+            <subfield code="q">IsJJNL</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">93 B 1687</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Lucas, Jean Maximilien,</subfield>
+            <subfield code="d">-1697</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">supposed author</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The oldest biography of Spinoza /</subfield>
+            <subfield code="c">edited and translated, with an introduction and annotations, by A. Wolf.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Bristol :</subfield>
+            <subfield code="b">Thoemmes Press,</subfield>
+            <subfield code="c">1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">196 p., [6] leaves of plates :</subfield>
+            <subfield code="b">ill., facsim., ports ;</subfield>
+            <subfield code="c">21 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Reprint of the edition: London : G. Allen &amp; Unwin, 1927.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Originally published in French in 1719 under title: La vie de Spinosa.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Authorship variously ascribed to J.M. Lucas and to D. de Saint-Glain.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">"La vie de feu Monsieur de Spinosa": p. 91-128.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Includes index.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">"Select literature of Spinoza biography": p. 36-37.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Field 050 imported from HUJ (partial key)</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">Spinoza, Benedictus de,</subfield>
+            <subfield code="d">1632-1677</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="740">
+            <subfield code="a">La vie de feu Monsieur de Spinosa</subfield>
+          </datafield>
+          <datafield ind1="3" ind2=" " tag="740">
+            <subfield code="a">La vie de Spinosa</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Saint-Glain, Dominique de,</subfield>
+            <subfield code="d">active 17th century</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Wolf, A.</subfield>
+            <subfield code="q">(Abraham),</subfield>
+            <subfield code="d">1876-1948</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">rp</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="930">
+            <subfield code="a">ks</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">ol</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990012357670205171</subfield>
+            <subfield code="8">22316329900005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">93 B 1687</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990012357670205171</recordIdentifier>
+      <recordPosition>6</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01442nam a2200385 a 4500</leader>
+          <controlfield tag="001">990013417680205171</controlfield>
+          <controlfield tag="005">20260911184445.0</controlfield>
+          <controlfield tag="008">191105s1992    inu           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0916301044</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001341768NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)30541972</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">JX1954</subfield>
+            <subfield code="b">.K44 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">96 C 701</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Kiang, John C. K.,</subfield>
+            <subfield code="d">1911-2003</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">One world :</subfield>
+            <subfield code="b">the approach to permanent peace on earth and the general happiness of mankind : a popular manifesto with scholarly annotations /</subfield>
+            <subfield code="c">by John Kiang.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">Rev. &amp; enl. ed</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Notre Dame, Ind :</subfield>
+            <subfield code="b">One World Pub,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">xliii, 633 pages ;</subfield>
+            <subfield code="c">24 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Parallel title in Chinese characters.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and indexes.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Marc 6863 G 10</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from MRC01-002329739</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from MRC01-002329739</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">International organization</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Peace</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">One World Movement</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">HK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">OL</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990013417680205171</subfield>
+            <subfield code="8">22312431530005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">96 C 701</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990013417680205171</recordIdentifier>
+      <recordPosition>7</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03382cam a22005534a 4500</leader>
+          <controlfield tag="001">997010716335705171</controlfield>
+          <controlfield tag="005">20240405183034.0</controlfield>
+          <controlfield tag="006">m     o  d</controlfield>
+          <controlfield tag="007">cr#-n---------</controlfield>
+          <controlfield tag="008">150623r20151992kyu     o      00 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-8131-6247-5</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)3710000000334461</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EBL)1915664</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(SSID)ssj0001435374</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBManifestationID)11850724</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBTitleCode)TC0001435374</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBWorkID)11433868</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKB)10030991</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC1915664</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)900345059</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MdBmJHUP)muse44691</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)993710000000334461</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">MdBmJHUP</subfield>
+            <subfield code="c">MdBmJHUP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="043">
+            <subfield code="a">n-us---</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">E337.8</subfield>
+            <subfield code="b">.C55 1959eb Suppl.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="082">
+            <subfield code="a">973.6/3/092</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Clay, Henry,</subfield>
+            <subfield code="d">1777-1852,</subfield>
+            <subfield code="e">author.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The Papers of Henry Clay</subfield>
+            <subfield code="b">Supplement 1793--1852 /</subfield>
+            <subfield code="p">Supplement, 1793-1852 /</subfield>
+            <subfield code="h">[electronic resource] :</subfield>
+            <subfield code="c">Melba Porter Hay, editor ; Anna B. Perry, Mackelene Smith, Kenneth H. Williams, assistant editors.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">1st ed.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">Lexington, Kentucky :</subfield>
+            <subfield code="b">The University Press of Kentucky,</subfield>
+            <subfield code="c">1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="264">
+            <subfield code="c">©1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (401 p.)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="505">
+            <subfield code="a">Cover; Title; Copyright; Contents; Preface; Symbols and Abbreviations; THE PAPERS OF HENRY CLAY; Calendar of Unpublished Documents; Essay and Calendar of Clay Artwork, by Clifford Amyx; Comprehensive Bibliography of Works Cited; Errata; Name &amp; Subject Index: Supplement; A; B; C; D; E; F; G; H; I; J; K; L; M; N; O; P; Q; R; S; T; U; V; W; Y; Z</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">English</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Includes index.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and index.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">This supplement to The Papers of Henry Clay contains documents discovered too late to be included in the proper chronological sequence in earlier volumes. Spanning the years from 1793 to 1852, the items shed important light on Clay's early years in Kentucky, his legal career, and his work for the Bank of the United States. Material dealing with the "Corrupt Bargain" charge is particularly rich, and many of the letters that appear in this volume fill gaps in exchanges already published. Clay's correspondence with Benjamin Watkins Lee of Virginia and Mary Bayard, wife of Delaware senator Richard Henry Bayard, is especially interesting. An essay on Clay portraits by Clifford Amyx, professor emeritus of art at the University of Kentucky, provides a detailed discussion of the paintings, statues, busts, engravings, and daguerreotypes that featured Clay as the subject. Appended to the essay is a calendar listing each major work, the artist, date of completion, and present location. A comprehensive bibliography of works cited in the entire series will benefit researchers seeking information in addition to that provided in the annotations. This supplement is an essential addition to the earlier volumes in the series.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="588">
+            <subfield code="a">Description based on print version record.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="651">
+            <subfield code="a">United States</subfield>
+            <subfield code="x">Politics and government</subfield>
+            <subfield code="y">1815-1861.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Williams, Kenneth H.,</subfield>
+            <subfield code="e">editor.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Smith, Mackelene,</subfield>
+            <subfield code="e">editor.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Perry, Anna B.,</subfield>
+            <subfield code="e">editor.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Hay, Melba Porter,</subfield>
+            <subfield code="d">1949-</subfield>
+            <subfield code="e">editor.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="776">
+            <subfield code="z">1-322-60106-2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="776">
+            <subfield code="z">0-8131-5173-2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53449349280005171</subfield>
+            <subfield code="c">61444455460005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="m">EBSCOhost Ebook Academic Collection - World Wide</subfield>
+            <subfield code="t">EBSCOhost</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997010716335705171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997010716335705171</recordIdentifier>
+      <recordPosition>8</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01680nam a2200373 i 4500</leader>
+          <controlfield tag="001">997014456994405171</controlfield>
+          <controlfield tag="005">20250709164542.0</controlfield>
+          <controlfield tag="006">m     o  d |</controlfield>
+          <controlfield tag="007">cr || ||||||||</controlfield>
+          <controlfield tag="008">250709s1992    cau     o     000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9780520341890</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0520341899</subfield>
+          </datafield>
+          <datafield ind1="7" ind2=" " tag="024">
+            <subfield code="a">10.1525/9780520341890</subfield>
+            <subfield code="2">doi</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)4100000011631635</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(DE-B1597)565007</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(DE-B1597)9780520341890</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1224277947</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC30771375</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Au-PeEL)EBL30771375</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1409032063</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Perlego)4258204</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)994100000011631635</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">MiAaPQ</subfield>
+            <subfield code="b">eng</subfield>
+            <subfield code="e">rda</subfield>
+            <subfield code="e">pn</subfield>
+            <subfield code="c">MiAaPQ</subfield>
+            <subfield code="d">MiAaPQ</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="043">
+            <subfield code="a">n-us---</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="044">
+            <subfield code="a">cau</subfield>
+            <subfield code="c">US-CA</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">E185.97.K5</subfield>
+            <subfield code="b">.P374 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="072">
+            <subfield code="a">NON000000</subfield>
+            <subfield code="2">bisacsh</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="082">
+            <subfield code="a">323.092</subfield>
+            <subfield code="2">23</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Luther, Martin,</subfield>
+            <subfield code="e">author.</subfield>
+            <subfield code="4">aut</subfield>
+            <subfield code="4">http://id.loc.gov/vocabulary/relators/aut</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="4" tag="245">
+            <subfield code="a">The Papers of Martin Luther King, Jr.</subfield>
+            <subfield code="n">Volume I,</subfield>
+            <subfield code="p">Called to Serve, January 1929-June 1951 /</subfield>
+            <subfield code="c">Martin Luther King [and three others] editors.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">First edition.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">Berkeley, California :</subfield>
+            <subfield code="b">University of California Press,</subfield>
+            <subfield code="c">[1992]</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="264">
+            <subfield code="c">©1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (510 p.)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="490">
+            <subfield code="a">Martin Luther King Papers ;</subfield>
+            <subfield code="v">Volume 1</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="505">
+            <subfield code="t">Frontmatter --</subfield>
+            <subfield code="t">ADVISORY BOARD --</subfield>
+            <subfield code="t">TABLE OF CONTENTS --</subfield>
+            <subfield code="t">THE PAPERS --</subfield>
+            <subfield code="t">ACKNOWLEDGMENTS --</subfield>
+            <subfield code="t">INTRODUCTION --</subfield>
+            <subfield code="t">CHRONOLOGY --</subfield>
+            <subfield code="t">EDITORIAL PRINCIPLES AND PRACTICES --</subfield>
+            <subfield code="t">LIST OF ABBREVIATIONS --</subfield>
+            <subfield code="t">I. Childhood --</subfield>
+            <subfield code="t">II. Morehouse Years --</subfield>
+            <subfield code="t">III. Crozer Years --</subfield>
+            <subfield code="t">CALENDAR OF DOCUMENTS --</subfield>
+            <subfield code="t">INDEX</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">More than two decades since his death, Martin Luther King, Jr.'s ideas--his call for racial equality, his faith in the ultimate triumph of justice, and his insistence on the power of nonviolent struggle to bring about a major transformation of American society--are as vital and timely as ever. The wealth of his writings, both published and unpublished, that constitute his intellectual legacy are now preserved in this authoritative, chronologically arranged, multi-volume edition. Faithfully reproducing the texts of his letters, speeches, sermons, student papers, and articles, this edition has no equal.    Volume One contains many previously unpublished documents beginning with the letters King wrote to his mother and father during his childhood. We read firsthand his surprise and delight in his first encounter (during a trip to Connecticut) with the less segregated conditions in the North. Through his student essays and exams, we discover King's doubts about the religion of his father and we can trace his theological development. We learn of his longing for the emotional conversion experience that he witnessed others undergoing, and we follow his search to know God through study at theological seminaries. Throughout the first volume, we are treated to tantalizing hints of his mature rhetorical abilities, as in his 1945 letter to the Atlanta Constitution that spoke out against white racism.    Each volume in this series contains an introductory essay that traces the biographical details of Dr. King's life during the period covered. Ample annotations accompany the documents. Each volume also contains a chronology of key events in his life and a "Calendar of Documents" that lists all important, extant documents authored by King or by others, including those that are not trnascribed in the document itself.    The preparation of this edition is</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="520">
+            <subfield code="a">sponsored by the Martin Luther King, Jr. Center for Nonviolent Social Change in Atlanta with Stanford University and Emory University.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">In English.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="588">
+            <subfield code="a">Description based on online resource; title from PDF title page (publisher's Web site, viewed 25. Nov 2020)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="588">
+            <subfield code="a">Description based on print version record.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">African Americans</subfield>
+            <subfield code="x">Civil rights.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">Civil rights movements</subfield>
+            <subfield code="z">United States</subfield>
+            <subfield code="x">History</subfield>
+            <subfield code="y">20th century.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">King, Martin Luther,</subfield>
+            <subfield code="c">Jr.,</subfield>
+            <subfield code="e">editor.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">9780520079502</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">0520079507</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">Martin Luther King Papers</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53640057040005171</subfield>
+            <subfield code="c">61444455460005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="m">EBSCOhost Ebook Academic Collection - World Wide</subfield>
+            <subfield code="t">EBSCOhost</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997014456994405171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997014456994405171</recordIdentifier>
+      <recordPosition>9</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01277nam a2200313 a 4500</leader>
+          <controlfield tag="001">990012472700205171</controlfield>
+          <controlfield tag="005">20260911181530.0</controlfield>
+          <controlfield tag="008">191104s1992    |||           000 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001247270NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">NK1175</subfield>
+            <subfield code="b">.R513 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">93 C 3805</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Riegl, Alois,</subfield>
+            <subfield code="d">1858-1905</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Problems of style :</subfield>
+            <subfield code="b">foundations for a history of ornament /</subfield>
+            <subfield code="c">Alois Riegl ; translated by Evelyn Kain ; annotations, glossary, and introduction by David Castriota ; preface by Henri Zerner.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Princeton, N.J :</subfield>
+            <subfield code="b">Princeton University Press,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">xxxiii, 406 pages :</subfield>
+            <subfield code="b">ill ;</subfield>
+            <subfield code="c">24 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Translation of: Stilfragen.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from MRC01-002179913</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from MRC01-002179913</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Decoration and ornament</subfield>
+            <subfield code="x">History</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Castriota, David,</subfield>
+            <subfield code="d">1950-</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">Mih</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">OL</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990012472700205171</recordIdentifier>
+      <recordPosition>10</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01064naa a2200217 a 4500</leader>
+          <controlfield tag="001">990000693550705171</controlfield>
+          <controlfield tag="005">20260905155220.0</controlfield>
+          <controlfield tag="008">060427s1992    xx            000 0 eng^^</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)000069355RMB01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Levy, Gershom</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The spider genera "Palaestina, Trygetus, Zodarion" and "Ranops" (Araneae, Zodariidae) in Israel with annotations on species of the Middle East.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Plants</subfield>
+            <subfield code="z">Eretz Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Animals</subfield>
+            <subfield code="z">Eretz Israel</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="773">
+            <subfield code="t">Israel Journal of Zoology</subfield>
+            <subfield code="x">0021-2210</subfield>
+            <subfield code="g">38,2 (1992) 67-110</subfield>
+          </datafield>
+          <datafield ind1="4" ind2="2" tag="856">
+            <subfield code="u">https://uli.nli.org.il/discovery/search?query=issn,exact,0021-2210&amp;tab=LibraryCatalog&amp;search_scope=MyInstitution&amp;vid=972NNL_ULI_C:MAIN</subfield>
+            <subfield code="z">Locate this publication in Israeli libraries</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">RAMBI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARTICLE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020295980205171</subfield>
+            <subfield code="8">22503603870005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">PD 2816</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">98</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:5 1955-56 until:51 2006</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020295980205171</subfield>
+            <subfield code="8">22328098190005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">PERIODICALS DEPT. STACKS</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">1</subfield>
+            <subfield code="g">1</subfield>
+            <subfield code="v">from:52 2006 until:52 2006</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020295980205171</subfield>
+            <subfield code="8">22587431870005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="d">PD 2816</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">28</subfield>
+            <subfield code="g">28</subfield>
+            <subfield code="v">from:37 1990-1992 until:51 2005</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">3</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990000693550705171</recordIdentifier>
+      <recordPosition>11</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>05570nam  2200673Ia 4500</leader>
+          <controlfield tag="001">997010716438205171</controlfield>
+          <controlfield tag="005">20251117003539.0</controlfield>
+          <controlfield tag="006">m     o  d |</controlfield>
+          <controlfield tag="007">cr cn|||||||||</controlfield>
+          <controlfield tag="008">910925s1992    quc     ob    001 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="016">
+            <subfield code="z">91090605X</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">1-282-85569-7</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9786612855696</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-7735-6308-3</subfield>
+          </datafield>
+          <datafield ind1="7" ind2=" " tag="024">
+            <subfield code="a">10.1515/9780773563087</subfield>
+            <subfield code="2">doi</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)1000000000713570</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EBL)3331026</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(SSID)ssj0000284638</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBManifestationID)11239323</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBTitleCode)TC0000284638</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBWorkID)10281590</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKB)10517703</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaPaEBR)400765</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Au-PeEL)EBL3331026</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaPaEBR)ebr10141697</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaONFJC)MIL285569</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)929121165</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(VaAlCD)20.500.12592/kt8tq0</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(schport)gibson_crkn/2009-12-01/1/400765</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC3331026</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(DE-B1597)657770</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(DE-B1597)9780773563087</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC3245265</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)732600974</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)991000000000713570</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">MiAaPQ</subfield>
+            <subfield code="b">eng</subfield>
+            <subfield code="e">rda</subfield>
+            <subfield code="e">pn</subfield>
+            <subfield code="c">MiAaPQ</subfield>
+            <subfield code="d">MiAaPQ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="044">
+            <subfield code="a">xxc</subfield>
+            <subfield code="c">CA</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">PR6023.O96</subfield>
+            <subfield code="b">Z868 1992</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="2" tag="055">
+            <subfield code="a">PS8523*eb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="072">
+            <subfield code="a">LIT000000</subfield>
+            <subfield code="2">bisacsh</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="082">
+            <subfield code="a">813/.54</subfield>
+            <subfield code="2">20</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Grace, Sherrill E,</subfield>
+            <subfield code="e">author.</subfield>
+            <subfield code="4">aut</subfield>
+            <subfield code="4">http://id.loc.gov/vocabulary/relators/aut</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">Swinging the maelstrom :</subfield>
+            <subfield code="b">new perspectives on Malcolm Lowry /</subfield>
+            <subfield code="c">edited by Sherrill Grace.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">1st ed.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Montreal ;</subfield>
+            <subfield code="a">Buffalo :</subfield>
+            <subfield code="b">McGill-Queen's University Press,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (286 p.)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Description based upon print version of record.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and index.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="505">
+            <subfield code="a">""Contents""; ""Frontispiece: El Ans del Consul""; ""Acknowledgments""; ""Abbreviations and Editions""; ""Putting Lowry in Perspective: An Introduction""; ""PART ONE: LOWRY AND THE FICTION OF LIFE""; ""Not with a Bang""; """"A Norwegian at Heart"": Lowry and the Grieg Connection""; """"Nordahl Grieg, I greet you!""""; ""Lowry and the Aesthetics of Salvation""; ""PART TWO: UNDER THE VOLCANO""; ""Genus Floridum: Translating Under the Volcano""; ""Praxis as Prophylaxis: A Political Reading of Under the Volcano""; ""Revision and Illusion in Under the Volcano""</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">""The Consul as Communicator: The Voice under the Volcano""""The Volcano of a Postmodern Lowry""; ""The Uses of Intertextuality in Under the Volcano""; ""PART THREE: IN THE SHADOW OF THE VOLCANO""; ""The Road to Renewal: Dark as the Grave and the Rite of Initiation""; ""From Innocent Story to Charon's Boat: Reading the ""October Ferry"" Manuscripts""; ""Hear us O Lord and Lowry's Micro/Macro Text""; ""The Emergence of an Authorial Figure in the Manuscripts of Lowry's Poetry""; ""Under the Shadow of the Volcano: Malcolm Lowry's Poetry""; ""PART FOUR: SWINGING THE MAELSTROM: AN APOSTROPHE""</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">""Lowry, Jazz, and ""The Day of the Dead""""""Hear us O Lord and the Orpheus Occasion""; ""Contributors""; ""Index""; ""A""; ""B""; ""C""; ""D""; ""E""; ""F""; ""G""; ""H""; ""I""; ""J""; ""K""; ""L""; ""M""; ""N""; ""O""; ""P""; ""Q""; ""R""; ""S""; ""T""; ""V""; ""W""; ""Y""</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">Sherrill Grace's introductory essay describes the influence of Lowry's work on artists working in other media. She also includes an important letter from Lowry to the Norwegian writer Nordahl Grieg, published here, with annotations, for the first time. Jan Gabrial, Lowry's first wife, provides an intimate glimpse of Lowry in a biographical story which has been out of print for more than forty years, Hallvard Dahlie documents the connection between Lowry and Nordahl Grieg, and David Falk conjures up an image of Lowry "groping his way through a labyrinth of paper" in an attempt to salvage himself and his texts. Christine Pagnoulle considers the major Volcano translations, Hilda Thomas astutely relates Volcano to contemporary politics and writing, and Frederick Asals provides a valuable study of the evolution of the Volcano manuscript. Joan Mulholland illustrates the centrality of speech acts in a Lowry text, Sue Vice successfully locates Lowry within the vanguard of post-modernism, and Donald Jewison links Lowry with Elias Canetti, Jorge Louis Borges, and Umberto Eco. Cynthia Sugars returns Lowry's Dark as a Grave to the critical limelight, Victor Doyen chronicles the extraordinary gestation of Lowry's final work, October Ferry to Gabriola, and Elsa Linguanti argues that the stories in Hear us O Lord from heaven thy dwelling place are among the best of Lowry's work. Suzanne Kim analyses his creative process and the significant "figures" within Lowry's poems and Mark Ellis Thomas makes a convincing case for the need for further study of Lowry's poetry. Graham Collier, a British jazz composer, discusses the compositional similarities between Lowry's texts and "free jazz"; Robert Kroetsch -- poet, novelist, and critic -- weaves the Lowry voice into his own "celebration of the anguish and ecstasy of creation." The suitability of Lowry's work to investigation by a variety of approaches and the array of international scholars who have contributed to this collection confirm Lowry's reputation as a major twentieth-century writer and make this book an exciting contribution to Lowry studies.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">English</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="600">
+            <subfield code="a">Lowry, Malcolm,</subfield>
+            <subfield code="d">1909-1957</subfield>
+            <subfield code="x">Criticism and interpretation.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">English literature.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Grace, Sherrill,</subfield>
+            <subfield code="d">1944-</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">0-7735-0862-7</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53449398680005171</subfield>
+            <subfield code="c">61444455460005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="m">EBSCOhost Ebook Academic Collection - World Wide</subfield>
+            <subfield code="t">EBSCOhost</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997010716438205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997010716438205171</recordIdentifier>
+      <recordPosition>12</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01832cam a22005294a 4500</leader>
+          <controlfield tag="001">997007876937705171</controlfield>
+          <controlfield tag="005">20230207222451.0</controlfield>
+          <controlfield tag="006">m     o  d</controlfield>
+          <controlfield tag="007">cr#mnummmmuuuu</controlfield>
+          <controlfield tag="008">930115s1992    wiu     o      00 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="010">
+            <subfield code="z">92019496</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9780299133139</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0299133133</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">9780585271170</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0585271178</subfield>
+          </datafield>
+          <datafield ind1="7" ind2=" " tag="024">
+            <subfield code="a">2027/heb08777</subfield>
+            <subfield code="2">hdl</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)111004366647542</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(dli)HEB08777</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(SSID)ssj0000274240</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBManifestationID)11219702</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBTitleCode)TC0000274240</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBWorkID)10323659</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKB)10074407</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC3444924</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)45728336</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MdBmJHUP)muse12470</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiU)MIU01000000000000011661675</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(BIP)32539936</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(BIP)1763296</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)99111004366647542</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">MdBmJHUP</subfield>
+            <subfield code="c">MdBmJHUP</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="h">xho</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="043">
+            <subfield code="a">f-sa---</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="050">
+            <subfield code="a">GR359.2.X64</subfield>
+            <subfield code="b">Z46 1992</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="082">
+            <subfield code="a">398.2/089/963985</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Zenani, Nongenile Masithathu.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The world and the word :</subfield>
+            <subfield code="b">tales and observations from the Xhosa oral tradition /</subfield>
+            <subfield code="c">Nongenile Masithathu Zenani ; collected and edited, with an introduction, commentaries, and annotations by Harold Scheub.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Madison, Wis. :</subfield>
+            <subfield code="b">University of Wisconsin Press,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (xii, 499 p. )</subfield>
+            <subfield code="b">ill., map ;</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Bibliographic Level Mode of Issuance: Monograph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">A master storyteller of the Xhosa people of South Africa, Nongenile Masithathu Zenani gives us an unprecedented view of an oral society from within. Twenty-four of her complex and beautiful tales about birth, puberty, marriage, and work, as told to the renowned collector of African oral tradition, Harold Scheub, are gathered here. Accompanying the stories are Zenani's detailed commentaries and analyses and Scheub's striking photographs of her in performance.  The combination of these historical and cultural observations with a richly symbolic collection of tales from a single traditional storyteller make The World and the Word a remarkable document.     "The storyteller's materials are simple," Zenani told Scheub, "the world, and the word." She presents to us the entire world of the Xhosa people, how they first came to be, the origins of their customs, how they order their world and deal with transgressors, how they manage all of life's transitions from birth to death. She depicts both the world as it exists and as it is shaped in the words of the storyteller. Inheriting tales from the Xhosa tradition, Zenani has transformed them into imaginative new stories marked by her own artistry.     Scheub's introduction to The World and the Word discusses Xhosa oral tradition and Zenani's particular characteristics as an artist within that tradition; Zenani's personal history and her work as both a storyteller and a healer; and Scheub's friendship with her and his role in recording her legacy.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">English</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="588">
+            <subfield code="a">Description based on print version record.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">Xhosa (African people)</subfield>
+            <subfield code="x">Social life and customs.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">Tales</subfield>
+            <subfield code="z">South Africa.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="650">
+            <subfield code="a">Xhosa (African people)</subfield>
+            <subfield code="v">Folklore.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Scheub, Harold.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">9780299133108</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">0299133109</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">ACLS Humanities E-Book.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53331125350005171</subfield>
+            <subfield code="c">61330879810005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="l">NLI</subfield>
+            <subfield code="m">ACLS Humanities eBook</subfield>
+            <subfield code="t">ACLS Humanities eBook</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997007876937705171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997007876937705171</recordIdentifier>
+      <recordPosition>13</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01982nad a2200361 a 4500</leader>
+          <controlfield tag="001">990035568370205171</controlfield>
+          <controlfield tag="005">20260504175142.0</controlfield>
+          <controlfield tag="007">cr mnummmmuuuu</controlfield>
+          <controlfield tag="008">930310s1992    wiuab  |sb   s00| 0 eng d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003556837NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(dli)HEB08777</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">NyNyACL</subfield>
+            <subfield code="c">NyNyACL</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+            <subfield code="h">xho</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="050">
+            <subfield code="a">GR359.2.X64</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">Zenani, Nongenile Masithathu</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="4" tag="245">
+            <subfield code="a">The world and the word</subfield>
+            <subfield code="h">[electronic resource] :</subfield>
+            <subfield code="b">tales and observations from the Xhosa oral tradition /</subfield>
+            <subfield code="c">Nongenile Masithathu Zenani ; collected and edited, with an introduction, commentaries, and annotations by Harold Scheub.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Madison, Wis :</subfield>
+            <subfield code="b">University of Wisconsin Press,</subfield>
+            <subfield code="c">c1992.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">xii, 499 pages :</subfield>
+            <subfield code="b">ill., map ;</subfield>
+            <subfield code="c">24 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="533">
+            <subfield code="a">Electronic text and image data.</subfield>
+            <subfield code="b">Ann Arbor, Mich. :</subfield>
+            <subfield code="c">University of Michigan, MPublishing,</subfield>
+            <subfield code="d">2012.</subfield>
+            <subfield code="e">Includes both TIFF files and keyword searchable text.</subfield>
+            <subfield code="f">([ACLS Humanities E-Book])</subfield>
+            <subfield code="n">Mode of access: Intranet.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Ebook records from provider, uploaded 20130707, /exlibris/aleph/u20_1/nnl01/scratch/acls.dat.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Tales</subfield>
+            <subfield code="z">South Africa</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Xhosa (African people)</subfield>
+            <subfield code="v">Folklore</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Xhosa (African people)</subfield>
+            <subfield code="x">Social life and customs</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="776">
+            <subfield code="c">Original</subfield>
+            <subfield code="z">0299133109</subfield>
+            <subfield code="w">(DLC) 92050261</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="773">
+            <subfield code="t">ACLS Humanities E-Book.</subfield>
+            <subfield code="n">URL: http://www.humanitiesebook.org</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Scheub, Harold</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">American Council of Learned Societies</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="0" tag="830">
+            <subfield code="a">ACLS Humanities E-Book.</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">איסור העתקה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">EBOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298309450005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">Online access (within library only)</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990035568370205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990035568370205171</recordIdentifier>
+      <recordPosition>14</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>05041nam a2200481 i 4500</leader>
+          <controlfield tag="001">990034294520205171</controlfield>
+          <controlfield tag="005">20260506065639.0</controlfield>
+          <controlfield tag="006">m        d</controlfield>
+          <controlfield tag="007">cr b|||||uuuuu</controlfield>
+          <controlfield tag="008">001218s1992    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)003429452NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">ורטהיימר, שלמה אהרן בן יעקב,</subfield>
+            <subfield code="d">1866-1935</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">מחבר</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">משנת שלמה :</subfield>
+            <subfield code="b">פירוש וביאור לששה סדרי משנה : מוסר אב : פירוש וביאור רחב על מסכת אבות על פי מדרשי חז"ל ומוסרי הראשונים /</subfield>
+            <subfield code="c">מאת רבי שלמה אהרן ורטהימר ; [העורך:] אברהם יוסף בלאאמו"ר משה ורטהימר.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">מוסר אב</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">On added title page:</subfield>
+            <subfield code="a">Mishnath Shlomo :</subfield>
+            <subfield code="b">a commentary on the six orders of the Mishna, together with various textual comparisons, annotations, and explanations of early commentators from old manuscripts : Musar Av : an expanded commentary on the Ethics of the Fathers /</subfield>
+            <subfield code="g">by Rabbi Solomon Aaron Wertheimer</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">Musar Av</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="1" tag="264">
+            <subfield code="a">ירושלים :</subfield>
+            <subfield code="b">מכון כתב-יד וספר,</subfield>
+            <subfield code="c">תשנ"ב.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">11 עמודים לא ממוספרים, רפו עמודים, 1 עמוד לא ממוספר ;</subfield>
+            <subfield code="c">29 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="347">
+            <subfield code="a">text file</subfield>
+            <subfield code="b">PDF</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="347">
+            <subfield code="a">text file</subfield>
+            <subfield code="b">EPUB</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">עמודים [קפ]-רמט: מוסר אב : פירוש על מסכת אבות על-פי מדרשי חז"ל ומוסרי הראשונים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="592">
+            <subfield code="a">אלף 300</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="588">
+            <subfield code="a">מקור מקוון; כותר מדף השער של הקובץ (נצפה 13 ביוני 2018).</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Mishnah</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Mishnah.</subfield>
+            <subfield code="p">Avot</subfield>
+            <subfield code="v">Commentaries</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">ורטהימר, אברהם יוסף בן משה,</subfield>
+            <subfield code="d">1916-2001</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="e">עורך</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">In copyright</subfield>
+            <subfield code="d">Less than 70 years from author death date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990034294520205171</subfield>
+            <subfield code="c">IE50038456</subfield>
+            <subfield code="d">FL223289596</subfield>
+            <subfield code="e">משנת שלמה</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20240908</subfield>
+            <subfield code="i">304</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_IP_RANGE</subfield>
+            <subfield code="o">Goobi_Books_pdf-pdf|MODIFIED_MASTER-tif|MODIFIED_MASTER_ALTO-xml|PRESERVATION_MASTER-tif|Goobi_Books_epub-epub|DERIVATIVE_COPY-jpg|Goobi_Books_jpg-jpg</subfield>
+            <subfield code="l">003429452</subfield>
+            <subfield code="n">master_3429452_0146.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">car 202010</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">dsr 201206</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">HDR 201806</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">איסור העתקה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מח</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">EBOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990034294520205171</subfield>
+            <subfield code="8">22588212900005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">UNASSIGNED location</subfield>
+            <subfield code="e">unavailable</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">2</subfield>
+            <subfield code="j">UNASSIGNED</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32362955850005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">משנת שלמה</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990034294520205171</recordIdentifier>
+      <recordPosition>15</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03837nam a2200385 i 4500</leader>
+          <controlfield tag="001">990012617830205171</controlfield>
+          <controlfield tag="005">20260903201557.0</controlfield>
+          <controlfield tag="008">060319s1992    is            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001261783NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)1268438527</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">93 A 4197</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">היטלר, אדולף,</subfield>
+            <subfield code="d">1889-1945</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">פרקים מתוך "מאבקי" של אדולף היטלר כרך א /</subfield>
+            <subfield code="c">עריכה מדעית - משה צימרמן ועודד היילברונר ; תרגום - דן ירון.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">ירושלים :</subfield>
+            <subfield code="b">אקדמון,</subfield>
+            <subfield code="c">תשנ"ב.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">134 עמודים צ"ל 136 עמודים ;</subfield>
+            <subfield code="c">22 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בראש השער: המרכז להיסטוריה גרמנית ע"ש קבנר - האוניברסיטה העברית בירושלים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">A Hebrew translation of sections of Hitler's "Mein Kampf", with annotations and accompanying commentary by the editors, published for the use of students at the Hebrew University.</subfield>
+            <subfield code="c">(From the Bibliography of the Vidal Sassoon International Center for the Study of Antisemitism - The Hebrew University of Jerusalem)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Abstract imported from BAS record: 000069669</subfield>
+          </datafield>
+          <datafield ind1="2" ind2="7" tag="610">
+            <subfield code="a">Nationalsozialistische Deutsche Arbeiter-Partei</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">National socialism</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="651">
+            <subfield code="a">Germany</subfield>
+            <subfield code="x">History</subfield>
+            <subfield code="y">20th century</subfield>
+            <subfield code="x">Philosophy</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">ירון, דן,</subfield>
+            <subfield code="d">1922-1999</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">היילברונר, עודד,</subfield>
+            <subfield code="d">1956-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">צימרמן, משה,</subfield>
+            <subfield code="d">1943-</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">האוניברסיטה העברית בירושלים.</subfield>
+            <subfield code="b">המרכז להיסטוריה גרמנית על שם ריכרד קבנר</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Jerusalem (Israel)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">Mil</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">מכ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990012617830205171</subfield>
+            <subfield code="8">22175651550005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">93 A 4197</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">3</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:1</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990012617830205171</recordIdentifier>
+      <recordPosition>16</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T12:41:38+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

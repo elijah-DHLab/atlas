@@ -1,0 +1,3209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>19</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03780ntm a2200445 i 4500</leader>
+          <controlfield tag="001">990051151510205171</controlfield>
+          <controlfield tag="005">20260802093801.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005115151NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרש;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="246">
+            <subfield code="i">Title in English:</subfield>
+            <subfield code="a">Midrash</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 דף ;</subfield>
+            <subfield code="c">15.20 x 20.00 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">ויהי בשלח (יא), עמ' 186, שורה 2 - עמ' 188, שורה 3; (ע"כ לרנר); מנדלבוים לא עשה שימוש בקטע זה; (ע"כ מעתיק).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 402 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990051151510205171</subfield>
+            <subfield code="c">IE164529034</subfield>
+            <subfield code="d">FL164529039</subfield>
+            <subfield code="e">T-S C2.44</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_TXT-txt|PRESERVATION_MASTER-tif|DERIVATIVE_CLEAR_BACKGROUND-png|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_PDF-pdf|DERIVATIVE_COPY-ptif</subfield>
+            <subfield code="n">C237436.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. T-S C 2.44</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">3860101</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32394250690005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">T-S C2.44</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990051151510205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>04800ntm a2200445 i 4500</leader>
+          <controlfield tag="001">990051151520205171</controlfield>
+          <controlfield tag="005">20260802093816.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005115152NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרש;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="246">
+            <subfield code="i">Title in English:</subfield>
+            <subfield code="a">Midrash</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 דף ;</subfield>
+            <subfield code="c">14.10 x 21.00 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">1 דף; (ע"כ לרנר); העומר (ח) עמ' 142 שורה 5 - עמ' 145 שורה 12; נוסח הקטע הוא בוודאי של פסיקתא ולא של המקבילה בויקרא רבה, וההסבר להסכמות בין נוסח הקטע ובין נוסח הדפוסים ונוסח כתב יד פריז של ויקרא רבה הוא ששני הנוסחים האלה של ויקרא רבה מיוסדים על נוסח הפסיקתא; מנדלבוים לא עשה שימוש בקטע זה; (ח"מ).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מCambridge University Library, T-S A - K</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 402 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990051151520205171</subfield>
+            <subfield code="c">IE164529124</subfield>
+            <subfield code="d">FL164529130</subfield>
+            <subfield code="e">T-S C2.45</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_COPY-ptif|DERIVATIVE_PDF-pdf|DERIVATIVE_TXT-txt|PRESERVATION_MASTER-tif|DERIVATIVE_CLEAR_BACKGROUND-png</subfield>
+            <subfield code="n">C237438.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. T-S C 2.45</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">3861101</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32394264780005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">T-S C2.45</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990051151520205171</recordIdentifier>
+      <recordPosition>2</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>06582ntm a2200505 i 4500</leader>
+          <controlfield tag="001">990051152540205171</controlfield>
+          <controlfield tag="005">20260802093811.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005115254NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרש;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="246">
+            <subfield code="i">Title in English:</subfield>
+            <subfield code="a">Midrash</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">13.20 x 20.10 cm.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">איכה (טו), עמ' 259 שורה 1 - נחמו (טז), עמ' 269 שורה 1; תאור: מנדלבוים, מבוא, עמ יג; (ע"כ לרנר).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">פסיקתא דרב כהנא, 1. בית המדרש לרבנים באמריקה (1962), עמוד xiii (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, פסיקתא דרב כהנא (מנדלבוים דב, מהד’ ב עם הוספות), א. בית המדרש לרבנים באמריקה (תשמ"ז), עמוד 264-268 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, פסיקתא דרב כהנא (מנדלבוים דב, מהד’ ב עם הוספות), א. בית המדרש לרבנים באמריקה (תשמ"ז), עמוד יג (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ספר המקורות (המילון ההסטורי ללשון העברית) (מהדורה ראשונה). (1963), עמוד 65 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 318, 43 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">פסיקתא דרב כהנא, 1. בית המדרש לרבנים באמריקה (1962), עמוד 264-8 (איזכור, יש העתקה (מלא)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990051152540205171</subfield>
+            <subfield code="c">IE164541509</subfield>
+            <subfield code="d">FL164541514</subfield>
+            <subfield code="e">T-S C2.147</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_PDF-pdf|DERIVATIVE_COPY-ptif|DERIVATIVE_TXT-txt|PRESERVATION_MASTER-tif|DERIVATIVE_CLEAR_BACKGROUND-png</subfield>
+            <subfield code="n">C211147.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. T-S C 2.147</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">3963101</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32580496410005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">T-S C2.147</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990051152540205171</recordIdentifier>
+      <recordPosition>3</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>17024ntm a2200601 u 4500</leader>
+          <controlfield tag="001">990053295050205171</controlfield>
+          <controlfield tag="005">20260803104404.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005329505NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרשי אגדה;מדרשים בסגנון תנחומא;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="246">
+            <subfield code="i">Title in English:</subfield>
+            <subfield code="a">Tanhuma-type Midrashim: Exodus Yitro Petihta 19:1</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">מדרשים בסגנון תנחומא: שמות יתרו פתיחתא יט:א</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">94.00 x 150.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">(הדפים כנראה רצופים; רק החלק העליון של הדפים השתמר); לפרשת בחודש השלישי (שמ' יט:א) (קריאה לשבועות); 19 ע"א: פתיחתא הפותחת בשה"ש ב:ה, מקביל לפסיקתא דרב כהנא בחודש השלישי ג עמ' 205; 19 ע"ב: פתיחתא הפותחת בשה"ש ב:ג (זש"ה), מקביל לפסיקתא דרב כהנא שם י עמ' 210; 20 ע"א: פתיחתא הפותחת במשלי כב:כ, מקביל לפסיקתא דרב כהנא עמ' 213 (= מדרש תנחומא-ילמדנו לפרשת יתרו); 20 ע"ב: חלק נזכר ע"י קטלוג אוסף אדלר, עמ' 147; עיין מנדלבוים, מבוא לפסיקתא דרב כהנא, עמ' יג (קטעי גניזה מס' 1); מנדלבוים זיהה קטע זה כקטע פסיקתא דרב כהנא, והביא שינויים ממנו במדור השנו"ס במהדורתו, עמ' 205 ואילך; אבל הנוסח שונה מאוד ונראה שאין כאן אלא מקבילות לפסיקתא דרב כהנא מתוך ספרות התנחומא-ילמדנו לפרשת בחודש השלישי; נמצאים בקטע שני מאמרים המיוחסים לר' תנחומא; קטע זה והקטע הנמצא בשטרסבורג הועתקו מאותו חיבור; (ע"כ ברגמן); העמוד הראשון (19r) אינו קריא לחלוטין; כתיבה על הגליון; נוצל לחילופי הנוסח של פסיקתא דרב כהנא מהד' מנדלבוים בעמודים 205, 210, 213; (ע"כ מגיה); פסיקתא לחג השבועות ("בחדש השלישי"); כתיבה על הגיליון; מחובר: 20/19; דומה לפסיקתא דרב כהנא, פיסקא יב:ג,י,יב (מהד' מנדלבוים, עמ' 205, 210, 213; נוצל שם בח"נ); מוזכר בידי ברגמן, תנחומא, עמ' 60-61; בקטלוג אדלר, עמ' 9, זוהה כפסיקתא, וכן במהד' מנדלבוים, מבוא, עמ' יג (בקטלוג אדלר, עמ' 147, זוהה כתנחומא מהד' בובר); (ע"כ דנציג). צריכים לבדוק אם 19 אכן 19.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">בן חיים, זאב, ספר המקורות (המילון ההסטורי ללשון העברית), מהד’ ב' ובה מילואים ותיקונים--. האקדמיה ללשון העברית ומוסד ביאליק (תש"ל), עמוד 65, 66 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 309 note 26 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Steller, Hans-Ernst, Preliminary remarks to a new edition of Shir Hashirim Rabbah. Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 39 note 26 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ברגמן, מרק, ספרות תנחומא-ילמדנו: תיאור נוסחיה ועיונים בדרכי התהוותם, הוצאה לאור של הדיסרטציה,תשנ"א. Gorgias Press (תשס"ד), עמוד 6-61 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 216 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, Prolegomenon to the Pesikta. PAAJR, 23 (1954)- עמוד 51-52 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, פסיקתא דרב כהנא (מנדלבוים דב, מהד’ ב עם הוספות), א. בית המדרש לרבנים באמריקה (תשמ"ז), עמוד 25 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, פסיקתא דרב כהנא (מנדלבוים דב, מהד’ ב עם הוספות), א. בית המדרש לרבנים באמריקה (תשמ"ז), עמוד יג (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 257, 42 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">מדרשים בסגנון תנחומא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053295050205171</subfield>
+            <subfield code="c">IE153199119</subfield>
+            <subfield code="d">FL153199126</subfield>
+            <subfield code="e">ENA 3665.19</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_TXT-txt|DERIVATIVE_COPY-ptif|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_PDF-pdf|PRESERVATION_MASTER-tif</subfield>
+            <subfield code="n">C47705.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 3665.19</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">26143401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 3665.19</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32354912680005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 3665.19</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053295050205171</recordIdentifier>
+      <recordPosition>4</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>17025ntm a2200601 u 4500</leader>
+          <controlfield tag="001">990053295060205171</controlfield>
+          <controlfield tag="005">20260803104407.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005329506NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">מדרשי אגדה;מדרשים בסגנון תנחומא;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="246">
+            <subfield code="i">Title in English:</subfield>
+            <subfield code="a">Tanhuma-type Midrashim: Exodus Yitro Petihta 19:1</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">מדרשים בסגנון תנחומא: שמות יתרו פתיחתא יט:א</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">94.00 x 150.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">(הדפים כנראה רצופים; רק החלק העליון של הדפים השתמר); לפרשת בחודש השלישי (שמ' יט:א) (קריאה לשבועות); 19 ע"א: פתיחתא הפותחת בשה"ש ב:ה, מקביל לפסיקתא דרב כהנא בחודש השלישי ג עמ' 205; 19 ע"ב: פתיחתא הפותחת בשה"ש ב:ג (זש"ה), מקביל לפסיקתא דרב כהנא שם י עמ' 210; 20 ע"א: פתיחתא הפותחת במשלי כב:כ, מקביל לפסיקתא דרב כהנא עמ' 213 (= מדרש תנחומא-ילמדנו לפרשת יתרו); 20 ע"ב: חלק נזכר ע"י קטלוג אוסף אדלר, עמ' 147; עיין מנדלבוים, מבוא לפסיקתא דרב כהנא, עמ' יג (קטעי גניזה מס' 1); מנדלבוים זיהה קטע זה כקטע פסיקתא דרב כהנא, והביא שינויים ממנו במדור השנו"ס במהדורתו, עמ' 205 ואילך; אבל הנוסח שונה מאוד ונראה שאין כאן אלא מקבילות לפסיקתא דרב כהנא מתוך ספרות התנחומא-ילמדנו לפרשת בחודש השלישי; נמצאים בקטע שני מאמרים המיוחסים לר' תנחומא; קטע זה והקטע הנמצא בשטרסבורג הועתקו מאותו חיבור; (ע"כ ברגמן); העמוד הראשון (19r) אינו קריא לחלוטין; כתיבה על הגליון; נוצל לחילופי הנוסח של פסיקתא דרב כהנא מהד' מנדלבוים בעמודים 205, 210, 213; (ע"כ מגיה); פסיקתא לחג השבועות ("בחדש השלישי"); כתיבה על הגיליון; מחובר: 20/19; דומה לפסיקתא דרב כהנא, פיסקא יב:ג,י,יב (מהד' מנדלבוים, עמ' 205, 210, 213; נוצל שם בח"נ); מוזכר בידי ברגמן, תנחומא, עמ' 60-61; בקטלוג אדלר, עמ' 9, זוהה כפסיקתא, וכן במהד' מנדלבוים, מבוא, עמ' יג (בקטלוג אדלר, עמ' 147, זוהה כתנחומא מהד' בובר); (ע"כ דנציג). צריכים לבדוק אם 19 אכן 19.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 309 note 26 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Steller, Hans-Ernst, Preliminary remarks to a new edition of Shir Hashirim Rabbah. Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 309 note 26 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">בן חיים, זאב, ספר המקורות (המילון ההסטורי ללשון העברית), מהד’ ב' ובה מילואים ותיקונים--. האקדמיה ללשון העברית ומוסד ביאליק (תש"ל), עמוד 65, 66 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ברגמן, מרק, ספרות תנחומא-ילמדנו: תיאור נוסחיה ועיונים בדרכי התהוותם, הוצאה לאור של הדיסרטציה,תשנ"א. Gorgias Press (תשס"ד), עמוד 6-61 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 216 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, Prolegomenon to the Pesikta. PAAJR, 23 (1954)- עמוד 51-52 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, פסיקתא דרב כהנא (מנדלבוים דב, מהד’ ב עם הוספות), א. בית המדרש לרבנים באמריקה (תשמ"ז), עמוד 25 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, פסיקתא דרב כהנא (מנדלבוים דב, מהד’ ב עם הוספות), א. בית המדרש לרבנים באמריקה (תשמ"ז), עמוד יג (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 257, 42 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">מדרשים בסגנון תנחומא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053295060205171</subfield>
+            <subfield code="c">IE153199069</subfield>
+            <subfield code="d">FL153199077</subfield>
+            <subfield code="e">ENA 3665.20</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_TXT-txt|PRESERVATION_MASTER-tif|DERIVATIVE_COPY-ptif|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_PDF-pdf</subfield>
+            <subfield code="n">C47707.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 3665.20</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">26144401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 3665.20</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32354959410005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 3665.20</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053295060205171</recordIdentifier>
+      <recordPosition>5</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03124ntm a2200409 i 4500</leader>
+          <controlfield tag="001">990051946820205171</controlfield>
+          <controlfield tag="005">20260802093118.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005194682NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">ספרות חז"ל;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">לקוטי מדרש - פסיקתא דרב כהנא (מנדלבוים) נספחים</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מיעקב זוסמן, ראש צוות FGP לT-S NS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 19, 58, 401 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990051946820205171</subfield>
+            <subfield code="c">IE167462675</subfield>
+            <subfield code="d">FL167462681</subfield>
+            <subfield code="e">T-S AS 82.177</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20220703</subfield>
+            <subfield code="i">6</subfield>
+            <subfield code="j">1</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="n">C116848.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. T-S AS 82.177</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">87789107</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32400376020005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">T-S AS 82.177</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990051946820205171</recordIdentifier>
+      <recordPosition>6</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03579ntm a2200433 i 4500</leader>
+          <controlfield tag="001">990051993500205171</controlfield>
+          <controlfield tag="005">20260802094244.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005199350NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">ספרות חז"ל;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא דרב כהנא: יא:כב; יא:כד</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 דף.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שהקטעים מצטרפים לדף אחד; ויהי בשלח, יא:כב,כד, מהד' מנדלבוים, עמ' 197 - 198, 200.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 402 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990051993500205171</subfield>
+            <subfield code="c">IE167538312</subfield>
+            <subfield code="d">FL167538317</subfield>
+            <subfield code="e">T-S AS 95.144</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20220628</subfield>
+            <subfield code="i">6</subfield>
+            <subfield code="j">1</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="n">C112360.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. T-S AS 95.144</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">92823107</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32400475610005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">T-S AS 95.144</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990051993500205171</recordIdentifier>
+      <recordPosition>7</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03579ntm a2200433 i 4500</leader>
+          <controlfield tag="001">990051993510205171</controlfield>
+          <controlfield tag="005">20260802094243.0</controlfield>
+          <controlfield tag="008">190515nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005199351NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">ספרות חז"ל;פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא דרב כהנא: יא:כב; יא:כד</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 דף.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">שהקטעים מצטרפים לדף אחד; ויהי בשלח, יא:כב,כד, מהד' מנדלבוים, עמ' 197 - 198, 200.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 402 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Cambridge University Library, "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990051993510205171</subfield>
+            <subfield code="c">IE167538332</subfield>
+            <subfield code="d">FL167538337</subfield>
+            <subfield code="e">T-S AS 95.145</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20220503</subfield>
+            <subfield code="i">6</subfield>
+            <subfield code="j">1</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="n">C112362.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract Cambridge University Library 21122022</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain non commercial use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">Cambridge University Library</subfield>
+            <subfield code="x">Cambridge</subfield>
+            <subfield code="c">England</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. T-S AS 95.145</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">92824107</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32400464800005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">T-S AS 95.145</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990051993510205171</recordIdentifier>
+      <recordPosition>8</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02946naa a2200265 u 4500</leader>
+          <controlfield tag="001">990003322330705171</controlfield>
+          <controlfield tag="005">20260812133409.0</controlfield>
+          <controlfield tag="008">060427s1968    xx            000 0 heb^^</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)000332233RMB01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="100">
+            <subfield code="a">גולדברג, אברהם,</subfield>
+            <subfield code="d">1913-2012</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">[על] דב מנדלבוים (מהדיר), "פסיקתא דרב כהנא" (תשכב).</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="7" tag="600">
+            <subfield code="a">מנדלבוים, דב (מהדיר)</subfield>
+            <subfield code="t">פסיקתא דרב כהנא (ביקורת)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Pesikta de-Rav Kahana</subfield>
+            <subfield code="x">Criticism, interpretation, etc.</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="773">
+            <subfield code="t">קרית ספר</subfield>
+            <subfield code="x">0023-1851</subfield>
+            <subfield code="g">מג (תשכח) 68-79</subfield>
+          </datafield>
+          <datafield ind1="4" ind2="2" tag="856">
+            <subfield code="u">https://uli.nli.org.il/discovery/search?query=issn,exact,0023-1851&amp;tab=LibraryCatalog&amp;search_scope=MyInstitution&amp;vid=972NNL_ULI_C:MAIN</subfield>
+            <subfield code="z">אתר את הפרסום בקטלוג המאוחד של ספריות ישראל</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">RAMBI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990003322330705171</subfield>
+            <subfield code="c">IE47257568</subfield>
+            <subfield code="d">FL223101766</subfield>
+            <subfield code="e">[על] דב מנדלבוים (מהדיר), "פסיקתא דרב כהנא" (תשכב)</subfield>
+            <subfield code="g">GoobiBook</subfield>
+            <subfield code="h">20240923</subfield>
+            <subfield code="i">12</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">PRESERVATION_MASTER-tif|Goobi_Books_pdf-pdf|Goobi_Books_jpg-jpg|MODIFIED_MASTER-tif|MODIFIED_MASTER_ALTO-xml|DERIVATIVE_COPY-jpg</subfield>
+            <subfield code="l">000332233</subfield>
+            <subfield code="n">master_1844.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות קרית ספר 24052017</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">מדיניות הנגשת חומרי ארכיון על בסיס שימוש הוגן 06022024</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">fair use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">ARTICLE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32439859770005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">[על] דב מנדלבוים (מהדיר), "פסיקתא דרב כהנא" (תשכב)</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990003322330705171</recordIdentifier>
+      <recordPosition>9</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09911ntm a2200517 u 4500</leader>
+          <controlfield tag="001">990053071240205171</controlfield>
+          <controlfield tag="005">20260803093839.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005307124NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">4 דף ;</subfield>
+            <subfield code="c">160.00 x 245.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">2 דף לפרשת שקלים, 2 דף לפרשת זכור; מתואר במהד' מנדלבוים, מבוא, עמ' יג מס' 2 (בטעות מספר וציוני העמודים); ראה: קטלוג אדלר, עמ' 10. (ע"כ דנציג); סדר העמודים הוא 4 ע"א, 4 ע"ב, 1 ע"א, 1 ע"ב (טקסט רצוף בפרשת שקלים, עמ' 19 שורה 4 - עמ' 28 שורה 3), 2 ע"ב, 2 ע"א, 3 ע"א, 3 ע"ב (טקסט רצוף בפרשת זכור, עמ' 43 שורה 4 - עמוד 53 שורה 1); פירוט של כל עמוד: 4 ע"א: עמ' 19 שורה 4 - עמ' 21 שורה 5; 4 ע"ב: עמ' 21 שורה 5 - עמ' 24 שורה 1; 1 ע"א: עמ' 24 שורה 2 - עמ' 26 שורה 1; 1 ע"ב: עמ' 26 שורה 3 - עמ' 28 שורה 3; 2 ע"א: עמ' 43 שורה 4 - עמ' 45 שורה 7; 2 ע"ב: עמ' 45 שורה 9 - עמ' 48 שורה 7; 3 ע"א: עמ' 48 שורה 7 - עמ' 51 שורה 1; 3 ע"ב: עמ' 51 שורה 1 - עמ' 53 שורה 1; הדפים בתעתיק מסודרים על פי הסדר הנכון ולא על פי הסימון של הספרייה; הגהה נוספת נעשתה ע"י ח"מ בניו יורק (מאי 2005; לא הגיה שורות 1-15 בדף 2, שני העמודים).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">בן חיים, זאב, ספר המקורות (המילון ההסטורי ללשון העברית), מהד’ ב' ובה מילואים ותיקונים--. האקדמיה ללשון העברית ומוסד ביאליק (תש"ל), עמוד 65 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 19 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, Prolegomenon to the Pesikta. PAAJR, 23 (1954)- עמוד 52 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 18, 183, 41 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053071240205171</subfield>
+            <subfield code="c">IE149078606</subfield>
+            <subfield code="d">FL149078623</subfield>
+            <subfield code="e">ENA 1190.1</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221222</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_PDF-pdf|DERIVATIVE_COPY-ptif|PRESERVATION_MASTER-tif|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_TXT-txt</subfield>
+            <subfield code="n">C9780.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 1190.1</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">5107401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 1190.1</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32352962350005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 1190.1</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053071240205171</recordIdentifier>
+      <recordPosition>10</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09911ntm a2200517 u 4500</leader>
+          <controlfield tag="001">990053071260205171</controlfield>
+          <controlfield tag="005">20260803093837.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005307126NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">4 דף ;</subfield>
+            <subfield code="c">160.00 x 245.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">2 דף לפרשת שקלים, 2 דף לפרשת זכור; מתואר במהד' מנדלבוים, מבוא, עמ' יג מס' 2 (בטעות מספר וציוני העמודים); ראה: קטלוג אדלר, עמ' 10. (ע"כ דנציג); סדר העמודים הוא 4 ע"א, 4 ע"ב, 1 ע"א, 1 ע"ב (טקסט רצוף בפרשת שקלים, עמ' 19 שורה 4 - עמ' 28 שורה 3), 2 ע"ב, 2 ע"א, 3 ע"א, 3 ע"ב (טקסט רצוף בפרשת זכור, עמ' 43 שורה 4 - עמוד 53 שורה 1); פירוט של כל עמוד: 4 ע"א: עמ' 19 שורה 4 - עמ' 21 שורה 5; 4 ע"ב: עמ' 21 שורה 5 - עמ' 24 שורה 1; 1 ע"א: עמ' 24 שורה 2 - עמ' 26 שורה 1; 1 ע"ב: עמ' 26 שורה 3 - עמ' 28 שורה 3; 2 ע"א: עמ' 43 שורה 4 - עמ' 45 שורה 7; 2 ע"ב: עמ' 45 שורה 9 - עמ' 48 שורה 7; 3 ע"א: עמ' 48 שורה 7 - עמ' 51 שורה 1; 3 ע"ב: עמ' 51 שורה 1 - עמ' 53 שורה 1; הדפים בתעתיק מסודרים על פי הסדר הנכון ולא על פי הסימון של הספרייה; הגהה נוספת נעשתה ע"י ח"מ בניו יורק (מאי 2005; לא הגיה שורות 1-15 בדף 2, שני העמודים).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">בן חיים, זאב, ספר המקורות (המילון ההסטורי ללשון העברית), מהד’ ב' ובה מילואים ותיקונים--. האקדמיה ללשון העברית ומוסד ביאליק (תש"ל), עמוד 65 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 19 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, Prolegomenon to the Pesikta. PAAJR, 23 (1954)- עמוד 52 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 18, 183, 41 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053071260205171</subfield>
+            <subfield code="c">IE149078677</subfield>
+            <subfield code="d">FL149078686</subfield>
+            <subfield code="e">ENA 1190.2</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221222</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-ptif|DERIVATIVE_TXT-txt|ALT_DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-tif|DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_PDF-pdf</subfield>
+            <subfield code="n">C9782.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 1190.2</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">5108401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 1190.2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32353014640005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 1190.2</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053071260205171</recordIdentifier>
+      <recordPosition>11</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09911ntm a2200517 u 4500</leader>
+          <controlfield tag="001">990053071280205171</controlfield>
+          <controlfield tag="005">20260803093836.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005307128NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">4 דף ;</subfield>
+            <subfield code="c">160.00 x 245.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">2 דף לפרשת שקלים, 2 דף לפרשת זכור; מתואר במהד' מנדלבוים, מבוא, עמ' יג מס' 2 (בטעות מספר וציוני העמודים); ראה: קטלוג אדלר, עמ' 10. (ע"כ דנציג); סדר העמודים הוא 4 ע"א, 4 ע"ב, 1 ע"א, 1 ע"ב (טקסט רצוף בפרשת שקלים, עמ' 19 שורה 4 - עמ' 28 שורה 3), 2 ע"ב, 2 ע"א, 3 ע"א, 3 ע"ב (טקסט רצוף בפרשת זכור, עמ' 43 שורה 4 - עמוד 53 שורה 1); פירוט של כל עמוד: 4 ע"א: עמ' 19 שורה 4 - עמ' 21 שורה 5; 4 ע"ב: עמ' 21 שורה 5 - עמ' 24 שורה 1; 1 ע"א: עמ' 24 שורה 2 - עמ' 26 שורה 1; 1 ע"ב: עמ' 26 שורה 3 - עמ' 28 שורה 3; 2 ע"א: עמ' 43 שורה 4 - עמ' 45 שורה 7; 2 ע"ב: עמ' 45 שורה 9 - עמ' 48 שורה 7; 3 ע"א: עמ' 48 שורה 7 - עמ' 51 שורה 1; 3 ע"ב: עמ' 51 שורה 1 - עמ' 53 שורה 1; הדפים בתעתיק מסודרים על פי הסדר הנכון ולא על פי הסימון של הספרייה; הגהה נוספת נעשתה ע"י ח"מ בניו יורק (מאי 2005; לא הגיה שורות 1-15 בדף 2, שני העמודים).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">בן חיים, זאב, ספר המקורות (המילון ההסטורי ללשון העברית), מהד’ ב' ובה מילואים ותיקונים--. האקדמיה ללשון העברית ומוסד ביאליק (תש"ל), עמוד 65 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 19 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, Prolegomenon to the Pesikta. PAAJR, 23 (1954)- עמוד 52 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 18, 183, 41 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053071280205171</subfield>
+            <subfield code="c">IE149078651</subfield>
+            <subfield code="d">FL149078665</subfield>
+            <subfield code="e">ENA 1190.3</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221222</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-ptif|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_PDF-pdf|DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_TXT-txt|PRESERVATION_MASTER-tif</subfield>
+            <subfield code="n">C9784.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 1190.3</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">5109401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 1190.3</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32352962270005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 1190.3</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053071280205171</recordIdentifier>
+      <recordPosition>12</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09911ntm a2200517 u 4500</leader>
+          <controlfield tag="001">990053071300205171</controlfield>
+          <controlfield tag="005">20260803093829.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005307130NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">4 דף ;</subfield>
+            <subfield code="c">160.00 x 245.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">2 דף לפרשת שקלים, 2 דף לפרשת זכור; מתואר במהד' מנדלבוים, מבוא, עמ' יג מס' 2 (בטעות מספר וציוני העמודים); ראה: קטלוג אדלר, עמ' 10. (ע"כ דנציג); סדר העמודים הוא 4 ע"א, 4 ע"ב, 1 ע"א, 1 ע"ב (טקסט רצוף בפרשת שקלים, עמ' 19 שורה 4 - עמ' 28 שורה 3), 2 ע"ב, 2 ע"א, 3 ע"א, 3 ע"ב (טקסט רצוף בפרשת זכור, עמ' 43 שורה 4 - עמוד 53 שורה 1); פירוט של כל עמוד: 4 ע"א: עמ' 19 שורה 4 - עמ' 21 שורה 5; 4 ע"ב: עמ' 21 שורה 5 - עמ' 24 שורה 1; 1 ע"א: עמ' 24 שורה 2 - עמ' 26 שורה 1; 1 ע"ב: עמ' 26 שורה 3 - עמ' 28 שורה 3; 2 ע"א: עמ' 43 שורה 4 - עמ' 45 שורה 7; 2 ע"ב: עמ' 45 שורה 9 - עמ' 48 שורה 7; 3 ע"א: עמ' 48 שורה 7 - עמ' 51 שורה 1; 3 ע"ב: עמ' 51 שורה 1 - עמ' 53 שורה 1; הדפים בתעתיק מסודרים על פי הסדר הנכון ולא על פי הסימון של הספרייה; הגהה נוספת נעשתה ע"י ח"מ בניו יורק (מאי 2005; לא הגיה שורות 1-15 בדף 2, שני העמודים).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">בן חיים, זאב, ספר המקורות (המילון ההסטורי ללשון העברית), מהד’ ב' ובה מילואים ותיקונים--. האקדמיה ללשון העברית ומוסד ביאליק (תש"ל), עמוד 65 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 19 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">מנדלבוים, דב, Prolegomenon to the Pesikta. PAAJR, 23 (1954)- עמוד 52 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 18, 183, 41 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053071300205171</subfield>
+            <subfield code="c">IE149078612</subfield>
+            <subfield code="d">FL149078633</subfield>
+            <subfield code="e">ENA 1190.4</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221222</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_COPY-ptif|DERIVATIVE_TXT-txt|DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_PDF-pdf|ALT_DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-tif</subfield>
+            <subfield code="n">C9785.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 1190.4</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">5110401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 1190.4</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32353014760005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 1190.4</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053071300205171</recordIdentifier>
+      <recordPosition>13</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>10158ntm a2200553 u 4500</leader>
+          <controlfield tag="001">990053174500205171</controlfield>
+          <controlfield tag="005">20260803101135.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005317450NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">156.00 x 168.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">אצל דנציג בטעות 1 דף; סדר העמודים הוא כך: 2 ע"ב, 2 ע"א, 1 ע"א, 1 ע"ב; דף 2 = שור או כשב או עז (עמ' 146 שורה 7 - עמ' 149 שורה 1); דף 1 = עשר תעשר (עמ' 171 שורה 9 - עמ' 174 שורה 4), אחר ביום שמיני עצרת (עמ' 421 שורה 15 - עמ' 422 שורה 1); אינו מובא בין קטעי הגניזה במהד' מנדלבוים, עמ' יג; בקטלוג אדלר, עמ' 149, זוהה בטעות כויקרא רבה; (ע"כ דנציג); 2 ע"ב: שור או כשב או עז (ט), עמ' 146 שו' 7 - עמ' 147 שו' 13; 2 ע"א: שור או כשב או עז (ט), עמ' 147 שורה 14 - עמ' 149 שורה 1; 1 ע"א: עשר תעשר (י), עמ' 171 שורה 9 - עמ' 173 שורה 2; 1 ע"ב שורות 1-18: עמ' 173 שורה 2 - עמ' 174 שורה 4; שורות 18-25 (סוף העמוד): אחר ליום שמיני עצרת (נספח 1), עמ' 421 שורה 15 - עמ' 422 שורה 1; שייבר כתב בטעות שקטע זה הוא של שיר השירים רבה, ראה על Budapest, Kaufmann Geniza 27.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד מב (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 308 note 24 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Steller, Hans-Ernst, Preliminary remarks to a new edition of Shir Hashirim Rabbah. Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 38 note 24 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 76,77 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">חירון-בלנק, לואיס פ., Aproximacion a la lengua de Shir ha-Shirim Rabba y modelo de edicion. MEAH, 37-38 (1988)- עמוד page 252 note 21 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 2, 57, 42 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שייבר, אלכסנדר, Ein Fragment aus dem Midrasch Schir Haschirim Rabba. Acta Orientalia Academiae Scientiarum Hungaricae, 32 (1978)- עמוד 241 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053174500205171</subfield>
+            <subfield code="c">IE156445267</subfield>
+            <subfield code="d">FL156445329</subfield>
+            <subfield code="e">ENA 2571.1</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221222</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">PRESERVATION_MASTER-tif|DERIVATIVE_TXT-txt|DERIVATIVE_CLEAR_BACKGROUND-png|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_COPY-ptif|DERIVATIVE_PDF-pdf</subfield>
+            <subfield code="n">C20797.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 2571.1</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">11932401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 2571.1</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32370069520005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 2571.1</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053174500205171</recordIdentifier>
+      <recordPosition>14</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>10157ntm a2200553 u 4500</leader>
+          <controlfield tag="001">990053174510205171</controlfield>
+          <controlfield tag="005">20260803101133.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005317451NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">156.00 x 168.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">אצל דנציג בטעות 1 דף; סדר העמודים הוא כך: 2 ע"ב, 2 ע"א, 1 ע"א, 1 ע"ב; דף 2 = שור או כשב או עז (עמ' 146 שורה 7 - עמ' 149 שורה 1); דף 1 = עשר תעשר (עמ' 171 שורה 9 - עמ' 174 שורה 4), אחר ביום שמיני עצרת (עמ' 421 שורה 15 - עמ' 422 שורה 1); אינו מובא בין קטעי הגניזה במהד' מנדלבוים, עמ' יג; בקטלוג אדלר, עמ' 149, זוהה בטעות כויקרא רבה; (ע"כ דנציג); 2 ע"ב: שור או כשב או עז (ט), עמ' 146 שו' 7 - עמ' 147 שו' 13; 2 ע"א: שור או כשב או עז (ט), עמ' 147 שורה 14 - עמ' 149 שורה 1; 1 ע"א: עשר תעשר (י), עמ' 171 שורה 9 - עמ' 173 שורה 2; 1 ע"ב שורות 1-18: עמ' 173 שורה 2 - עמ' 174 שורה 4; שורות 18-25 (סוף העמוד): אחר ליום שמיני עצרת (נספח 1), עמ' 421 שורה 15 - עמ' 422 שורה 1; שייבר כתב בטעות שקטע זה הוא של שיר השירים רבה, ראה על Budapest, Kaufmann Geniza 27.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נושא נוסף: ספרות חז"ל - מדרש - מדרשי אגדה.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 38 note 24 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">Steller, Hans-Ernst, Preliminary remarks to a new edition of Shir Hashirim Rabbah. Sed-Rajna, Gabrielle, Urbach com I. (1993), עמוד page 38 note 24 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 76,77 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד מב (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">חירון-בלנק, לואיס פ., Aproximacion a la lengua de Shir ha-Shirim Rabba y modelo de edicion. MEAH, 37-38 (1988)- עמוד page 252 note 21 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (221), עמוד 2, 57, 42 (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שייבר, אלכסנדר, Ein Fragment aus dem Midrasch Schir Haschirim Rabba. Acta Orientalia Academiae Scientiarum Hungaricae, 32 (1978)- עמוד 241 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="698">
+            <subfield code="a">פסיקתא דרב כהנא</subfield>
+            <subfield code="2">FGP</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053174510205171</subfield>
+            <subfield code="c">IE156445255</subfield>
+            <subfield code="d">FL156445264</subfield>
+            <subfield code="e">ENA 2571.2</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221222</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">ALT_DERIVATIVE_COPY-jpg|PRESERVATION_MASTER-tif|DERIVATIVE_CLEAR_BACKGROUND-png|DERIVATIVE_TXT-txt|DERIVATIVE_PDF-pdf|DERIVATIVE_COPY-ptif</subfield>
+            <subfield code="n">C20800.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 2571.2</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">11933401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 2571.2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32370069580005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 2571.2</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053174510205171</recordIdentifier>
+      <recordPosition>15</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09359ntm a2200553 u 4500</leader>
+          <controlfield tag="001">990053306060205171</controlfield>
+          <controlfield tag="005">20260803104441.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005330606NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">מדרש אגדה דומה לפסיקתא דרב כהנא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">112.00 x 117.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בחדש השלישי סי' כד-כה; השווה פסיקתא דרב כהנא, מהד' מנדלבוים, עמ' 223, ותנחומא בובר, יתרו סי' טז-יז; בקטלוג אדלר,עמ' 98, זוהה בטעות כ"לקח טוב"; (ע"כ דנציג).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 236 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 42 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, יצחק אבן כלפון. תרביץ: רבעון למדעי היהדות, ז (תרצ"ו), ג-ד עמוד 293 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, יצחק אבן כלפון. תרביץ: רבעון למדעי היהדות, ז (תרצ"ו), ג-ד עמוד 39 (איזכור, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 125-126 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 125-126 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 132 (איזכור, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 18 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053306060205171</subfield>
+            <subfield code="c">IE154201720</subfield>
+            <subfield code="d">FL154201757</subfield>
+            <subfield code="e">ENA 3798.2</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_PDF-pdf|PRESERVATION_MASTER-tif|DERIVATIVE_COPY-ptif|DERIVATIVE_TXT-txt|DERIVATIVE_CLEAR_BACKGROUND-png|ALT_DERIVATIVE_COPY-jpg</subfield>
+            <subfield code="n">C50352.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 3798.2</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">27437401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 3798.2</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32357078020005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 3798.2</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053306060205171</recordIdentifier>
+      <recordPosition>16</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>09359ntm a2200553 u 4500</leader>
+          <controlfield tag="001">990053306070205171</controlfield>
+          <controlfield tag="005">20260803104433.0</controlfield>
+          <controlfield tag="008">190919nuuuuuuuuxx            000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)005330607NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+            <subfield code="e">rda</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">MSS-D</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">מדרש אגדה דומה לפסיקתא דרב כהנא</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 דף ;</subfield>
+            <subfield code="c">112.00 x 117.00 mm</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+            <subfield code="2">rdacontent</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">unmediated</subfield>
+            <subfield code="b">n</subfield>
+            <subfield code="2">rdamedia</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">volume</subfield>
+            <subfield code="b">nc</subfield>
+            <subfield code="2">rdacarrier</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">בחדש השלישי סי' כד-כה; השווה פסיקתא דרב כהנא, מהד' מנדלבוים, עמ' 223, ותנחומא בובר, יתרו סי' טז-יז; בקטלוג אדלר,עמ' 98, זוהה בטעות כ"לקח טוב"; (ע"כ דנציג).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">הנתונים מבוססים על מידע מחיים מיליקובסקי, ראש צוות FGP למדרשי אגדה</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד 236 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="597">
+            <subfield code="a">Courtesy of the Library of the Jewish Theological Seminary, The National Library of Israel. "Ktiv" Project, The National Library of Israel.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">דנציג, נחמן, קטלוג של שרידי הלכה ומדרש מגניזת-קאהיר באוסף א"נ אדלר . בית המדרש לרבנים באמריקה (תשנ"ח), עמוד נח (דיון).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">ליברמן, שאול, Lieberman Catalog. עמוד unknown (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">עצמון, ארנון, עריכה ומשמעות בפסיקתא דרב כהנא. הוצאת ספרים ע"ש י"ל מאגנס (2021), עמוד 42 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, יצחק אבן כלפון. תרביץ: רבעון למדעי היהדות, ז (תרצ"ו), ג-ד עמוד 293 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, יצחק אבן כלפון. תרביץ: רבעון למדעי היהדות, ז (תרצ"ו), ג-ד עמוד 39 (איזכור, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 125-126 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 125-126 (דיון, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 132 (איזכור, יש העתקה (חלקי)).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="581">
+            <subfield code="a">שירמן, חיים, לתולדות השירה והדראמה העברית, א. הדפסה ב. מוסד ביאליק (תשס"ג), עמוד 18 (איזכור).</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="655">
+            <subfield code="a">Cairo Genizah fragments</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">current owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">former owner</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MSS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GNZ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">DIG</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="907">
+            <subfield code="a">Y</subfield>
+            <subfield code="b">990053306070205171</subfield>
+            <subfield code="c">IE154201773</subfield>
+            <subfield code="d">FL154201822</subfield>
+            <subfield code="e">ENA 3798.3</subfield>
+            <subfield code="g">manuscripts</subfield>
+            <subfield code="h">20221224</subfield>
+            <subfield code="i">2</subfield>
+            <subfield code="j">2</subfield>
+            <subfield code="k">AR_EVERYONE</subfield>
+            <subfield code="o">DERIVATIVE_PDF-pdf|DERIVATIVE_TXT-txt|PRESERVATION_MASTER-tif|DERIVATIVE_CLEAR_BACKGROUND-png|ALT_DERIVATIVE_COPY-jpg|DERIVATIVE_COPY-ptif</subfield>
+            <subfield code="n">C50354.tif</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 01062014</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="915">
+            <subfield code="a">Contract The Jewish Theological Seminary of America 11082025</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="942">
+            <subfield code="a">The Jewish Theological Seminary of America</subfield>
+            <subfield code="x">New York, NY</subfield>
+            <subfield code="c">USA</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. ENA 3798.3</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">The Friedberg Genizah Project (FGP)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">27438401</subfield>
+          </datafield>
+          <datafield ind1="4" ind2=" " tag="942">
+            <subfield code="a">Adler, Elkan Nathan</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="z">Ms. 3798.3</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="966">
+            <subfield code="a">Digitized manuscripts</subfield>
+            <subfield code="9">lat</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">MANUSCRIPT</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="b">NOULI</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">32357077900005171</subfield>
+            <subfield code="c">REMOTE_REPRESENTATION</subfield>
+            <subfield code="d">Rosetta MARC</subfield>
+            <subfield code="e">ENA 3798.3</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990053306070205171</recordIdentifier>
+      <recordPosition>17</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>02510nam a2200313 i 4500</leader>
+          <controlfield tag="001">990010631860205171</controlfield>
+          <controlfield tag="005">20260903213252.0</controlfield>
+          <controlfield tag="008">191104s1987    nyu           000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001063186NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)232935644</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM 517.2 M3 1987</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">88 A 5051</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="094">
+            <subfield code="a">יא 70.4</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">פסיקתא.</subfield>
+            <subfield code="f">תשמ"ז.</subfield>
+            <subfield code="g">ניו-יורק</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא :</subfield>
+            <subfield code="b">על פי כתב יד אוקספורד ושנויי נוסחאות מכל כתבי היד ושרידי הגניזה, עם פירוש ומבוא /</subfield>
+            <subfield code="c">מאת דוב ב"ר יעקב ישראל מנדלבוים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">מהד' ב עם הוספות. -- כרך א-ב.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">ניוארק :</subfield>
+            <subfield code="b">בית המדרש לרבנים שבאמריקה,</subfield>
+            <subfield code="c">תשמ"ז.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 כרכים ;</subfield>
+            <subfield code="c">26 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HUJ-000280331</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Pesikta de-Rav Kahana</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">מנדלבוים, דב,</subfield>
+            <subfield code="d">1922-2001</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">New York (N.Y.)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">JRR</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010631860205171</subfield>
+            <subfield code="8">22477861700005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">88 A 5051</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">4</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990010631860205171</subfield>
+            <subfield code="8">22202539320005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Judaica &amp; Islam</subfield>
+            <subfield code="d">יא 70.4</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">JRR</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53490706840005171</subfield>
+            <subfield code="c">61489825250005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="l">NLI</subfield>
+            <subfield code="m">Otzar HaHochma</subfield>
+            <subfield code="n">לגרסא האלקטרונית באוסף "אוצר החכמה – בסיס" הקישו כאן</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990010631860205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990010631860205171</recordIdentifier>
+      <recordPosition>18</recordPosition>
+    </record>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>03604nam a2200445 i 4500</leader>
+          <controlfield tag="001">990020429990205171</controlfield>
+          <controlfield tag="005">20260903221635.0</controlfield>
+          <controlfield tag="008">071119s1962    nyu           000 0 heb d</controlfield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)002042999NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)233321521</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM 517.2 M3</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM517.P34 1962</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">63 A 905</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">ז 25</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">13631</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">פסיקתא.</subfield>
+            <subfield code="f">תשכ"ב.</subfield>
+            <subfield code="g">ניו יורק</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">פסיקתא דרב כהנא :</subfield>
+            <subfield code="b">על פי כתב יד אוקספורד ושנויי נוסחאות מכל כתבי היד ושרידי הגניזה /</subfield>
+            <subfield code="c">עם פירוש ומבוא מאת דוב ב"ר יעקב ישראל מנדלבוים.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Added t.p.:</subfield>
+            <subfield code="a">Pesikta de Rav Kahana according to an Oxford manuscript</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">פסיקתא. תשכ"ב</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">נויארק :</subfield>
+            <subfield code="b">בית המדרש לרבנים שבאמריקה,</subfield>
+            <subfield code="c">תשכ"ב.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">2 כרכים, (כרך א-ב, 529, XXI עמודים), לו"ת :</subfield>
+            <subfield code="b">פקסימיל ;</subfield>
+            <subfield code="c">26 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">נוספו שער, תכן הענינים ודברי המבוא באנגלית.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">הס</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: HAI-000472535; HUJ-000180887</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="7" tag="630">
+            <subfield code="a">Pesikta de-Rav Kahana</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="740">
+            <subfield code="a">Pesikta de Rav Kahana</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">מנדלבוים, דב,</subfield>
+            <subfield code="d">1922-2001</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="2" ind2=" " tag="710">
+            <subfield code="a">בית המדרש לרבנים באמריקה (ניו יורק)</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="730">
+            <subfield code="a">Pesiqta de Rav Kahana.</subfield>
+            <subfield code="l">English.</subfield>
+            <subfield code="f">1962.</subfield>
+            <subfield code="g">New York</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">New York (N.Y.)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">Library premises only;</subfield>
+            <subfield code="b">000000008</subfield>
+            <subfield code="c">Copyright status not determined</subfield>
+            <subfield code="d">No copyright analysis</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">SCH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="919">
+            <subfield code="h">LOAN COPY</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">XAB</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">no license subject to copyright</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="953">
+            <subfield code="a">GSL-0039091</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020429990205171</subfield>
+            <subfield code="8">22476325410005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">NLX Stacks</subfield>
+            <subfield code="d">63 A 905</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">6</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">NLX_STACKS</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990020429990205171</subfield>
+            <subfield code="8">22286077760005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">13631</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">2</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:2</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990020429990205171</recordIdentifier>
+      <recordPosition>19</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:09:22+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

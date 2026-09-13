@@ -1,26 +1,48 @@
-# Midrashic occurrences dataset
+# Midrash occurrence metadata pipeline
 
-This is the production data-build track. The existing map/API under `apps/`,
-`packages/atlas`, and `data/generated/atlas` remains the geographic proof of
-concept; it is not an input to this pipeline.
+This directory builds the production metadata dataset for printed and
+manuscript occurrences of midrashic works. The map/API under `apps/`,
+`packages/atlas`, and `data/generated/atlas` is the earlier geographic proof of
+concept and is not an input to this pipeline.
 
-See [the technical account](../../docs/midrash-occurrences-data-build.md) for
-the complete source-to-output lineage, matching rules, counts, and limitations
-of the current first-pass build.
+For objectives, design decisions, field maps, result counts, and the questions
+prepared for Eliezer, see
+[`docs/midrash-occurrences-data-build.md`](../../docs/midrash-occurrences-data-build.md).
 
-The pipeline preserves three layers:
+## Published results
 
-1. source rows from the print and manuscript workbooks;
-2. RDF-controlled composition identities and labels;
-3. explicit source-to-work assertions, including unresolved and uncertain
-   assertions in a review queue.
+Only the following derived files are project deliverables:
 
-No fuzzy match becomes an accepted relationship. A match is automatic only
-when a source label is an unambiguous RDF label/alias. A composition found only
-inside a print citation is emitted as an inferred match and stays in review
-unless a provenance-bearing human decision explicitly confirms it.
+| File | Purpose |
+| --- | --- |
+| `prints.csv` | Source-preserving print rows, RDF work assignments, corrections, duplicate state, and reviewed NLI result |
+| `manuscripts.csv` | Retained manuscript rows with validated MMS IDs and NLI metadata |
+| `manuscript_work_assertions.csv` | Recognized manuscript-to-RDF-work claims |
+| `marc_relationships.csv` | Flat requested/parent/sibling/related record index |
+| `marc_records.json` | Complete MARC families for manuscripts and resolved prints |
+| `summary.json` | Machine-readable build counts |
 
-Run from the repository root:
+They are written under `data/derived/occurrences/`. Large search joins and
+workbook inputs go under the ignored `data/derived/occurrences/_work/`
+directory. The review workbook is generated under the ignored `outputs/`
+directory; neither is a parallel source of truth.
+
+## Authority and evidence rules
+
+- Noam Kashi's RDF v5 is authoritative for work identity, Hebrew labels,
+  aliases, codes, and work-level NLI authority identifiers.
+- The two source workbooks remain evidence: corrections create effective
+  values without overwriting the original cell values.
+- Automatic work matching is accepted only for one unambiguous normalized RDF
+  label or alias. Human-confirmed mappings live in decision manifests.
+- NLI parent, volume, analytic-child, and digital records remain distinct.
+- Uncertain or competing assertions remain reviewable rather than being
+  collapsed into one unsupported truth.
+
+## Rebuild
+
+Run from the repository root. Replace the two workbook paths with local copies
+of the project inputs.
 
 ```bash
 python3 pipelines/midrash_occurrences/build_dataset.py \
@@ -29,121 +51,86 @@ python3 pipelines/midrash_occurrences/build_dataset.py \
   --manuscripts-xlsx /path/to/רישום\ מדרשים.xlsx \
   --print-work-decisions data/source/print_work_decisions.json \
   --print-corrections data/source/print_source_corrections.json \
-  --output-dir data/derived/occurrences
-```
+  --manuscript-corrections data/source/manuscript_source_corrections.json \
+  --output-dir data/derived/occurrences/_work
 
-`print_source_corrections.json` preserves Daniel Caine's correction text and
-applies only definite changes. Duplicates remain as source evidence with
-`duplicate_of` and `canonical_active=false`; unresolved scholarly and policy
-questions are exported separately. The manifest points to
-`data/source/daniel_caine_corrections_email.md`, which preserves the complete
-original email verbatim under the source label `Daniel Caine Corrections`.
-
-The importer uses only the Python standard library. It can read the Google
-Sheets fallbacks embedded in the print workbook, so the broken Excel
-`DUMMYFUNCTION` cells do not become `#NAME?` values in the dataset.
-
-Confirmed human print-to-work mappings live in
-`data/source/print_work_decisions.json`. They are validated against the RDF and
-applied after automatic matching, with decision provenance retained on each
-affected print row.
-
-Search the NLI catalog for edition-record candidates after building:
-
-```bash
 python3 pipelines/midrash_occurrences/nli_print_search.py \
-  --dataset data/derived/occurrences/dataset.json \
-  --output data/derived/occurrences/nli_print_matches.json
-```
+  --dataset data/derived/occurrences/_work/dataset.json \
+  --output data/derived/occurrences/_work/nli_print_matches.json
 
-Candidate MARC is preserved in the output. A single MMS ID is accepted only
-when the title/year/citation score clears a conservative threshold and is
-separated from the next candidate; all other candidates remain review items.
+python3 pipelines/midrash_occurrences/nli_print_deep_search.py \
+  --dataset data/derived/occurrences/_work/dataset.json \
+  --matches data/derived/occurrences/_work/nli_print_matches.json \
+  --decisions data/source/print_nli_decisions.json \
+  --catalogue-verifications data/source/print_nli_catalogue_verifications.json \
+  --output data/derived/occurrences/_work/nli_print_matches.json
 
-Retrieve the manuscript MARC records by their supplied MMS IDs and follow
-their parent links:
+python3 pipelines/midrash_occurrences/recommend_print_nli_decisions.py \
+  --dataset data/derived/occurrences/_work/dataset.json \
+  --print-matches data/derived/occurrences/_work/nli_print_matches.json \
+  --decisions data/source/print_nli_decisions.json \
+  --catalogue-verifications data/source/print_nli_catalogue_verifications.json
 
-```bash
 python3 tools/nli/nli_sru.py \
-  --csv data/derived/occurrences/manuscripts.csv \
+  --csv data/derived/occurrences/_work/manuscripts.csv \
   --csv-column mms_id \
   --related parents \
-  --output data/derived/occurrences/nli_manuscript_marc.json
-```
+  --output data/derived/occurrences/_work/nli_manuscript_marc.json
 
-The raw SRU responses are cached under `data/raw/nli_sru`. Repeated source rows
-with the same MMS ID are requested only once. Rows without a valid numeric MMS
-ID remain in the review dataset but cannot be retrieved from NLI.
-
-After manuscript retrieval and print review, expand accepted records to their
-parent and sibling MARC families:
-
-```bash
 python3 pipelines/midrash_occurrences/nli_related_export.py \
-  --manuscript-marc data/derived/occurrences/nli_manuscript_marc.json \
-  --print-matches data/derived/occurrences/nli_print_matches.json \
+  --manuscript-marc data/derived/occurrences/_work/nli_manuscript_marc.json \
+  --print-matches data/derived/occurrences/_work/nli_print_matches.json \
   --print-decisions data/source/print_nli_decisions.json \
-  --output data/derived/occurrences/nli_related_marc.json
-```
+  --output data/derived/occurrences/marc_records.json
 
-Finally, assemble the source mappings and NLI results into the enriched JSON
-and CSV review dataset:
-
-```bash
 python3 pipelines/midrash_occurrences/assemble_dataset.py \
-  --dataset data/derived/occurrences/dataset.json \
-  --print-matches data/derived/occurrences/nli_print_matches.json \
-  --related-marc data/derived/occurrences/nli_related_marc.json \
+  --dataset data/derived/occurrences/_work/dataset.json \
+  --print-matches data/derived/occurrences/_work/nli_print_matches.json \
+  --related-marc data/derived/occurrences/marc_records.json \
   --print-decisions data/source/print_nli_decisions.json \
-  --output-dir data/derived/occurrences
-```
-
-Build the editable print review tables:
-
-```bash
-python3 pipelines/midrash_occurrences/recommend_print_nli_decisions.py \
-  --dataset data/derived/occurrences/dataset_enriched.json \
-  --print-matches data/derived/occurrences/nli_print_matches.json \
-  --decisions data/source/print_nli_decisions.json
+  --work-dir data/derived/occurrences/_work \
+  --published-dir data/derived/occurrences
 
 python3 pipelines/midrash_occurrences/build_print_review.py \
-  --dataset data/derived/occurrences/dataset_enriched.json \
-  --print-matches data/derived/occurrences/nli_print_matches.json \
+  --dataset data/derived/occurrences/_work/dataset_enriched.json \
+  --print-matches data/derived/occurrences/_work/nli_print_matches.json \
   --review-decisions data/source/print_nli_decisions.json \
-  --output-dir data/derived/occurrences
+  --output-dir data/derived/occurrences/_work
 ```
 
-The recommendation pass preserves existing human decisions and fills every
-remaining row as reviewed by `Codex`, with `reviewer_type=ai`. Automatic
-acceptances remain resolved. Other candidates resolve only when a
-citation-aware score is at least 0.55 and leads the next candidate by at least
-0.07 (or is the only candidate). Weak, tied, or missing evidence becomes
-`needs_research`, without asserting a preferred MMS ID.
+The first print search is conservative. The deep pass adds bounded
+creator/citation searches for unresolved rows while retaining the SRU
+responses under `data/raw`. `recommend_print_nli_decisions.py` preserves
+existing resolved decisions, applies explicit catalogue verifications, and
+marks weak or tied evidence `needs_research` without asserting a preferred MMS
+ID.
 
-`print_nli_review.csv` contains one row per print. Its review decision fields
-are `preferred_mms_id`, `preferred_record_level`, `parent_mms_id`,
-`volume_mms_ids`, `digital_mms_ids`, `selection_reason`, `review_status`,
-`reviewer`, `reviewer_type`, `review_method`, and `reviewed_at`. A multivolume edition keeps one preferred record
-while retaining parent, volume, and digital-record identifiers separately.
-`print_nli_candidates.csv` contains every candidate and accepts the decisions
-`preferred`, `include`, `reject`, and `needs_research`.
-Confirmed decisions collected during review are stored in
-`data/source/print_nli_decisions.json`, so rebuilding these tables or the
-workbook preserves them.
+The manuscript retrieval is exact by source MMS ID. `nli_related_export.py`
+then follows `773 $w` parent links and accepts a sibling only when the sibling's
+own `773 $w` points back to the discovered parent.
 
-The workbook builder uses `@oai/artifact-tool` and writes a guided Excel review
-interface from `dataset_enriched.json` and `print_nli_review.json`:
+## Review workbook
+
+After the rebuild, create the optional workbook from the two working JSON
+files:
 
 ```bash
 node pipelines/midrash_occurrences/build_review_workbook.mjs \
-  data/derived/occurrences/dataset_enriched.json \
-  data/derived/occurrences/print_nli_review.json \
+  data/derived/occurrences/_work/dataset_enriched.json \
+  data/derived/occurrences/_work/print_nli_review.json \
   outputs/midrash_occurrences_review.xlsx \
   /tmp/midrash-atlas-review-previews
 ```
 
-Text is intentionally deferred in this pass. The supplied print rows do not
-contain stable text identifiers, and NLI MARC/digital-service links primarily
-identify catalog records and page images. Adding full text therefore requires
-a separate version-level mapping and rights/provenance policy rather than a
-low-cost field extraction.
+The workbook is an interface over the committed decision manifests and
+published results. Editing it alone does not alter the dataset.
+
+## Tests
+
+```bash
+python3 -m unittest pipelines.midrash_occurrences.test_pipeline
+```
+
+Raw NLI responses are cached, so a repeat build normally avoids network calls.
+Full text is intentionally outside this phase: the sources do not provide a
+uniform, version-level path from every occurrence to reusable text.

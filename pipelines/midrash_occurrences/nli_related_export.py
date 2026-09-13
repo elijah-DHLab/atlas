@@ -117,6 +117,19 @@ def main() -> int:
         for mms_id in print_requested
         if mms_id in candidate_by_id
     }
+    # A reviewed decision is authoritative even when its selected record was
+    # not returned by the latest broad candidate search (parents and included
+    # family members are common examples). Retrieve every such MMS ID exactly
+    # rather than silently omitting it from the export.
+    missing_print_requested = sorted(print_requested - set(print_records))
+    for record in fetch_parents(missing_print_requested, args.cache_dir, args.timeout):
+        print_records[record["mms_id"]] = record
+    unresolved_print_requested = sorted(print_requested - set(print_records))
+    if unresolved_print_requested:
+        raise ValueError(
+            "selected print MMS IDs were not found: "
+            + ", ".join(unresolved_print_requested)
+        )
     print_parent_ids = {
         parent_id
         for record in print_records.values()

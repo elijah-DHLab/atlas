@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>19369nam a2200697 i 4500</leader>
+          <controlfield tag="001">990019352220205171</controlfield>
+          <controlfield tag="005">20260803075807.0</controlfield>
+          <controlfield tag="008">050527m18531877gw            000 0 heb d</controlfield>
+          <datafield ind1="7" ind2=" " tag="024">
+            <subfield code="a">135876</subfield>
+            <subfield code="2">bhb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(IsJJNL)001935222NNL01-Aleph</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)233245324</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="b">heb</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">heb</subfield>
+            <subfield code="a">ger</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM 510.B45 1853</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="090">
+            <subfield code="a">35 V 4112=8=R</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="091">
+            <subfield code="a">RAB 990</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">13692=R</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">13695=R</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="095">
+            <subfield code="a">245=R</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="245">
+            <subfield code="a">בית המדרש :</subfield>
+            <subfield code="b">בו ... מדרשים קטנים ישנים ומאמרים שונים /</subfield>
+            <subfield code="c">... מבוא שמתי בראשם אני ... אהרן יעללינעק ...</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="246">
+            <subfield code="i">Added t.p:</subfield>
+            <subfield code="a">Bet ha-Midrasch Sammlung :</subfield>
+            <subfield code="b">kleiner Midraschim und vermischter Abhandlungen aus der ältern jüdischen Literatur /</subfield>
+            <subfield code="g">nach Handschriften und Druckwerken gesammelt und nebst Einleitungen herausgegeben von Dr. Ad. Jellinek.</subfield>
+          </datafield>
+          <datafield ind1="3" ind2="3" tag="246">
+            <subfield code="a">Bet ha-midrash</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">לפסיא :</subfield>
+            <subfield code="b">ניעס,</subfield>
+            <subfield code="c">[תרי"ג] 1853-תרל"ח [1877].</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">6 כרכים ;</subfield>
+            <subfield code="c">20 ס"מ.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">קובץ מדרשים, כעין-מדרשים, חיבורים קבליים ומעשיות, מספרות חז"ל ועד ספרות ימי הביניים.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">חדרים ה-ו יצאו בוינה, בהוצאת ווינטער.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">Th. 3-4 published by Vollhart, Leipzig; Th. 5-6 by Winter, Wien.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">חדר א. מדרש אבא גוריון; מגלת אסתר; מעשה אברהם (אבינו ... ממה שאירע לו עם נמרוד); מדרש ויושע; מעין חכמה; מדרש עשרת הדברות; מדרש פטירת אהרן; מדרש יונה; מדרש תמורה; מדרש פטירת משה רבינו; מעשה יהודית; מדרשים לחנוכה; מגלת אנטיוכס; מסכת גיהנם; מסכת חבוט הקבר; סדר יצירת הולד. לפסיא, דפוס פריעדריך ניעס, שנת ב'י'ת' ה'מדר'ש א' [תרי"ג]. [1], 30, 158, [1] ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">חדר ב. דברי הימים של משה רבינו עליו השלום; מעשה יהודית; מדרש כונן; מסכת היכלות; מעשה דר' יהושע בן לוי; סדר גן עדן, [א]; ספר זרובבל; אותות המשיח; מדרש אלה אזכרה (הוא "מעשה עשרה הרוגי מלכות"); מדרש ברכת יעקב אבינו עליו השלום; דמות כסא של שלמה המלך; מעשה בשלמה המלך; מסכת כלים; מדרש מעשה תורה; ספר אלדד הדני [נוסחא א]; ספר חנוך; מעשה אברהם; מרגניתא דבי רב. לפסיא, דפוס פריעדריך ניעס, שנת ב'י'ת' המדר'ש של א'הרן [תרי"ג]. [1], 36, 122 ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">חדר ג. מדרש ויסעו; ספר אלדד הדני, נוסחא ב; מדרש אלפא ביתא דרבי עקיבא, נוסחא א ונוסחא ב; ספר אליהו; פרקי משיח; נסתרות ר' שמעון בן יוחי; היכלות רבתי; מדרש לעולם; מדרש גדול וגדולה; סדר גן עדן, ב; אגדת משיח; ברייתא דמלאכת המשכן; ספר נח; פרק מפרקי היכלות; מדרש תדשא. לפסיא, דפוס ק. וו. פולראט, שנת ב'י'ת' המדר'ש ג' [תרט"ו]. [2], 48, 198 ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">חדר ד. מדרש אגדת בראשית; תפלת ר' שמעון בן יוחאי; שמחזאי ועזאל; חיי חנוך; מדרש עשר גליות [נוסחא א]; מדרש ביום השמיני; מדרש גולית הפלישתי; מעשיות; משלים של שלמה המלך. לפסיא, דפוס ק. וו. פולראט, שנת ב'י'ת' ה'מד'רש [תרי"ז]. [2], 15, 152 ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">חדר ה. תפלת מרדכי ואסתר בלשון ארם ועבר; חלום מרדכי והוספות למגלת אסתר (תורגם מלאטינית על ידי ר' מרדכי ב"ר מכיר); ספר אלדד הדני, נוסחא ג; מעשה הנמלה; מדרש קרי ולא כתיב וכתיב ולא קרי; מדרש ר' עקיבה בן יוסף על הזיינין; כסא ואיפודרומין של שלמה המלך; מדרש דאברהם אבינו; גן עדן וגיהנם; מדרש על הפסוק והוא עבר לפניהם; אגדת תכלת י"ח; אגדת עולם קטן; אגדתא דשמעון כיפא [נוסחא א]; מדרש ה' בחכמה יסד ארץ; מדרש שוחר טוב למזמורי תהלים סח-עח, צו-צט, קיט; מדרש הלל (הנקרא ספר המעשים); ענין חירם מלך צר; מדרש עשר גליות, נוסחא ב; מעשה דניאל; מעשיות; לקוטי מדרשים; הגדת שמע ישראל; הוספות להיכלות רבתי; ספר היכלות ונקרא גם כן ספר חנוך (נוסחא אחרת); לקח טוב (לר' טוביה בר אליעזר) על ברכת יעקב אבינו. ווינא, הוצאת האחים ווינטער, תרל"ג 1873. [3], 40, 208 ע'.</subfield>
+          </datafield>
+          <datafield ind1="8" ind2=" " tag="505">
+            <subfield code="a">חדר ו. מדרש לחנוכה נוסחא ג; מגלת אנטיוכס בלשון ארם; אגדתא דשמעון כיפא, נוסחא ב וג'; אגדתא דבני משה; מעשה עשרה הרוגי מלכות, נוסחא ב וג'; פסיקתא חדתא; מדרש פטירת משה, נוסחא ב; קונדריס אחרון ממדרש ילמדנו (לר' שמעון הדרשן בעל הילקוט); פרשיות ממדרש תנחומא כ"י; מדרש אל יתהלל; סדרי דשמושא רבא וסדרי היכלות; פרק ר' יאשיהו; מלחמות מלך המשיח; מעשיות; שאלות ר' אליעזר (בתחית המתים); סעודת לויתן, סדר גן עדן ויום הדין. ווינא, הוצאת האחים ווינטער, (דפוס (Ad. della Torre &gt;A. Dorfmeister&lt;, תרל"ח 1877. [3], 156 ע'.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">המבואות בגרמנית.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">הס</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="596">
+            <subfield code="a">ז. קבצים של ספרות ההיכלות</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="562">
+            <subfield code="a">עותק 245: סדר גן עדן בלבד</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">LCC imported from: BGU-001358048</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Complete in 6 v.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Subjects imported from: TAU-001304579</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Cataloging project Judaica</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor 2454</subfield>
+            <subfield code="b">-7 (V.5)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="541">
+            <subfield code="a">Donor RAB</subfield>
+            <subfield code="b">-8(v. 3-4, R)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="590">
+            <subfield code="a">Book suggested to Google; rejected</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="7" tag="650">
+            <subfield code="a">Midrash</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="2">nli</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">ילינק, אהרן בן יצחק יהודה,</subfield>
+            <subfield code="d">1820-1893</subfield>
+            <subfield code="9">heb</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Leipzig (Germany)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="751">
+            <subfield code="a">Vienna (Austria)</subfield>
+            <subfield code="9">lat</subfield>
+            <subfield code="e">place of publication</subfield>
+            <subfield code="8">PreferredLanguageHeading</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="903">
+            <subfield code="a">No restrictions;</subfield>
+            <subfield code="b">000000001</subfield>
+            <subfield code="c">Public domain</subfield>
+            <subfield code="d">Over 140 years from publishing date</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">GEN</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">SCH</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">HFREE</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="921">
+            <subfield code="a">XNS</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">HYL 201201</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">lre 201312</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="933">
+            <subfield code="a">HSQ 202102</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="934">
+            <subfield code="a">LSK 201105</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="939">
+            <subfield code="a">public domain free use</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="953">
+            <subfield code="a">GSL-0019634</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="964">
+            <subfield code="b">חל</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="999">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019352220205171</subfield>
+            <subfield code="8">22189437250005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLR</subfield>
+            <subfield code="c">Rare Collection</subfield>
+            <subfield code="d">8= 35 V 4112</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">28</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1 until:6</subfield>
+            <subfield code="j">NLR</subfield>
+            <subfield code="k">2</subfield>
+            <subfield code="p">1</subfield>
+            <subfield code="q">Rare Collection</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVA">
+            <subfield code="0">990019352220205171</subfield>
+            <subfield code="8">22189436810005171</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">NLI</subfield>
+            <subfield code="c">Scholem Collection</subfield>
+            <subfield code="d">R 13695</subfield>
+            <subfield code="e">available</subfield>
+            <subfield code="f">6</subfield>
+            <subfield code="g">0</subfield>
+            <subfield code="v">from:1-2 until:6</subfield>
+            <subfield code="j">SCH</subfield>
+            <subfield code="k">8</subfield>
+            <subfield code="p">2</subfield>
+            <subfield code="q">NLI Library</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVD">
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="b">12534418770005171</subfield>
+            <subfield code="c">REPRESENTATION</subfield>
+            <subfield code="e">997012797657205171_FRONT</subfield>
+            <subfield code="g">71805261050005171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53389515160005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחדר ב בארכיון האינטרנט הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298911960005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחדר ד באתר היברו בוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298911980005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחדר ג באתר היברו בוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53490135990005171</subfield>
+            <subfield code="c">61489825250005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="l">NLI</subfield>
+            <subfield code="m">Otzar HaHochma</subfield>
+            <subfield code="n">לגרסא האלקטרונית באוסף "אוצר החכמה – בסיס" הקישו כאן</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298911940005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחדר ה באתר היברו בוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53389515140005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחדר א בארכיון האינטרנט הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53298911920005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="n">לחדר ו באתר היברו בוקס הקש כאן [חינם]</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">990019352220205171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>990019352220205171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:10:16+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

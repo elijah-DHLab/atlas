@@ -27,8 +27,47 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--print-matches", type=Path, required=True)
     parser.add_argument("--related-marc", type=Path, required=True)
     parser.add_argument("--print-decisions", type=Path, required=True)
-    parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--work-dir", type=Path, required=True)
+    parser.add_argument("--published-dir", type=Path, required=True)
     return parser.parse_args()
+
+
+def flat_marc_relationships(related: dict, decisions: dict[str, dict]) -> list[dict]:
+    """Flatten NLI family roles without collapsing distinct MARC records."""
+    print_sources: dict[str, list[str]] = {}
+    for print_id, decision in decisions.items():
+        if decision.get("review_status") != "resolved":
+            continue
+        selected = {
+            str(value) for value in [
+                decision.get("preferred_mms_id"), decision.get("parent_mms_id"),
+                *decision.get("volume_mms_ids", []), *decision.get("digital_mms_ids", []),
+                *(item.get("mms_id") for item in decision.get("candidate_decisions", []) if item.get("decision") == "include"),
+            ] if value
+        }
+        for mms_id in selected:
+            print_sources.setdefault(mms_id, []).append(print_id)
+
+    rows: list[dict] = []
+    for scope in ("manuscripts", "prints"):
+        section = related[scope]
+        role_map = section.get("record_roles", {})
+        for record in section.get("records", []):
+            mms_id = str(record["mms_id"])
+            roles = [str(role) for role in role_map.get(mms_id, ["related"])]
+            rows.append({
+                "scope": "manuscript" if scope == "manuscripts" else "print",
+                "mms_id": mms_id,
+                "roles": roles,
+                "is_requested": "requested" in roles,
+                "is_parent": "parent" in roles,
+                "is_sibling": "sibling" in roles,
+                "parent_mms_ids": record.get("parent_mms_ids", []),
+                "record_kind": record.get("record_kind"),
+                "title": (record.get("title") or [None])[0],
+                "source_print_ids": sorted(print_sources.get(mms_id, [])),
+            })
+    return sorted(rows, key=lambda row: (row["scope"], row["mms_id"]))
 
 
 def main() -> int:
@@ -58,7 +97,7 @@ def main() -> int:
             candidates[0].get("titles", [None])[0] if candidates else None
         )
         row["nli_top_candidate_score"] = candidates[0].get("score") if candidates else None
-        if match["status"] not in {"accepted", "duplicate"}:
+        if decision.get("review_status") != "resolved":
             review_queue.append({
                 "review_id": f"print-nli:{row['source_row']}",
                 "kind": "print_nli_match",
@@ -66,7 +105,7 @@ def main() -> int:
                 "source_sheet": row["source_sheet"],
                 "source_row": row["source_row"],
                 "status": "needs_review",
-                "reason": match["status"],
+                "reason": decision.get("review_status", match["status"]),
                 "evidence": row["citation"],
                 "candidate_work_uris": [],
                 "candidate_mms_ids": row["nli_candidate_mms_ids"],
@@ -85,6 +124,7 @@ def main() -> int:
     dataset["schema_version"] = "0.2.0"
     dataset["assembled_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     dataset["review_queue"] = review_queue
+    dataset["nli_marc_relationships"] = flat_marc_relationships(related, decisions)
     dataset["nli_coverage"] = {
         "print_search_candidates": len(print_search["candidate_marc_records"]),
         "automatically_accepted_print_rows": sum(row["automatic_nli_match_status"] == "accepted" for row in dataset["prints"]),
@@ -96,32 +136,40 @@ def main() -> int:
         "manuscript_family_marc_records": len(related["manuscripts"]["records"]),
         "resolved_print_family_marc_records": len(related["prints"]["records"]),
     }
-    args.output_dir.mkdir(parents=True, exist_ok=True)
-    (args.output_dir / "dataset_enriched.json").write_text(
+    args.work_dir.mkdir(parents=True, exist_ok=True)
+    args.published_dir.mkdir(parents=True, exist_ok=True)
+    (args.work_dir / "dataset_enriched.json").write_text(
         json.dumps(dataset, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    write_csv(args.output_dir / "prints_enriched.csv", dataset["prints"], [
-        "print_id", "source_row", "citation", "print_type", "source_work_label",
-        "work_label_he", "work_code", "work_uri", "work_match_method",
+    write_csv(args.published_dir / "prints.csv", dataset["prints"], [
+        "print_id", "source_row", "source_citation", "citation", "print_type",
+        "source_work_label", "work_label_for_matching", "work_label_he",
+        "work_code", "work_uri", "work_match_method",
         "automatic_work_match_method", "work_match_candidates",
         "work_nli_authority_ids", "work_decision_id", "work_decided_by",
-        "work_decided_at", "work_decision_note", "place", "year", "year_end",
+        "work_decided_at", "work_decision_note", "source_place", "place",
+        "source_year", "year", "year_end",
         "duplicate_of", "canonical_active", "source_correction_id",
         "source_correction_label", "source_correction_text",
-        "nli_mms_id", "nli_match_status", "nli_decided_by", "nli_reviewer_type",
+        "source_nli_mms_id", "nli_mms_id", "nli_match_status", "nli_decided_by", "nli_reviewer_type",
         "automatic_nli_mms_id", "automatic_nli_match_status", "nli_candidate_count",
-        "nli_candidate_mms_ids", "nli_top_candidate_title", "nli_top_candidate_score",
         "digital_editions", "nli_scanned_text", "sefaria_json_name", "sefaria_json_link",
     ])
-    write_csv(args.output_dir / "manuscripts_enriched.csv", dataset["manuscripts"], [
+    write_csv(args.published_dir / "manuscripts.csv", dataset["manuscripts"], [
         "source_id", "source_sheet", "source_row", "project_manuscript_id",
         "priority_group", "priority", "mms_id", "source_mms_value", "shelfmark_label",
         "source_work_labels", "source_work_notes", "nli_record_found", "nli_title",
         "parent_mms_ids", "work_assertion_count", "notes", "source_record_url",
+        "source_correction_id", "source_correction_label", "source_correction_evidence",
     ])
-    write_csv(args.output_dir / "review_queue_enriched.csv", review_queue, [
-        "review_id", "kind", "entity_id", "source_sheet", "source_row", "status",
-        "reason", "evidence", "candidate_work_uris", "candidate_mms_ids",
+    write_csv(args.published_dir / "manuscript_work_assertions.csv", dataset["manuscript_work_assertions"], [
+        "assertion_id", "manuscript_source_id", "mms_id", "work_label_he", "work_code",
+        "work_uri", "work_nli_authority_ids", "evidence", "matched_alias", "source_field",
+        "relation_status", "match_method",
+    ])
+    write_csv(args.published_dir / "marc_relationships.csv", dataset["nli_marc_relationships"], [
+        "scope", "mms_id", "roles", "is_requested", "is_parent", "is_sibling",
+        "parent_mms_ids", "record_kind", "title", "source_print_ids",
     ])
     summary = {
         **dataset["nli_coverage"],
@@ -131,7 +179,7 @@ def main() -> int:
         "manuscript_work_assertions": len(dataset["manuscript_work_assertions"]),
         "review_items": len(review_queue),
     }
-    (args.output_dir / "summary_enriched.json").write_text(
+    (args.published_dir / "summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(json.dumps(summary, ensure_ascii=False))

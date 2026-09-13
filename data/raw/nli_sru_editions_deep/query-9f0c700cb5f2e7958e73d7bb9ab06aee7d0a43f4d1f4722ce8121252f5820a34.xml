@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordSchema>marcxml</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>01622nam  22005054a 4500</leader>
+          <controlfield tag="001">997010705013505171</controlfield>
+          <controlfield tag="005">20251117083350.0</controlfield>
+          <controlfield tag="006">m     o  d |</controlfield>
+          <controlfield tag="007">cr#cn|||||||||</controlfield>
+          <controlfield tag="008">060518s2006    pau     ob    001 0 eng^^</controlfield>
+          <datafield ind1=" " ind2=" " tag="015">
+            <subfield code="a">GBA679261</subfield>
+            <subfield code="2">bnb</subfield>
+          </datafield>
+          <datafield ind1="7" ind2=" " tag="016">
+            <subfield code="z">013553228</subfield>
+            <subfield code="2">Uk</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="020">
+            <subfield code="a">0-8276-0994-9</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CKB)2520000000008256</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)690211911</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaPaEBR)ebrary10372118</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(SSID)ssj0000422990</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBManifestationID)11267327</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBTitleCode)TC0000422990</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKBWorkID)10432833</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(PQKB)10558071</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MdBmJHUP)muse12629</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(Au-PeEL)EBL3039318</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(CaPaEBR)ebr10372118</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(OCoLC)923703642</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(MiAaPQ)EBC3039318</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(BIP)30506121</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(BIP)13399767</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="035">
+            <subfield code="a">(EXLCZ)992520000000008256</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="040">
+            <subfield code="a">MiAaPQ</subfield>
+            <subfield code="b">eng</subfield>
+            <subfield code="e">rda</subfield>
+            <subfield code="e">pn</subfield>
+            <subfield code="c">MiAaPQ</subfield>
+            <subfield code="d">MiAaPQ</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="041">
+            <subfield code="a">eng</subfield>
+          </datafield>
+          <datafield ind1=" " ind2="4" tag="050">
+            <subfield code="a">BM517.M45</subfield>
+            <subfield code="b">E5 2006</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="082">
+            <subfield code="a">296.1/4</subfield>
+            <subfield code="2">22</subfield>
+          </datafield>
+          <datafield ind1="0" ind2=" " tag="130">
+            <subfield code="a">Mekhilta of Rabbi Simeon ben Yohai.</subfield>
+            <subfield code="l">English &amp; Hebrew.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2="0" tag="245">
+            <subfield code="a">Mekhilta de-Rabbi Shimon bar Yohai /</subfield>
+            <subfield code="c">translated into English, with critical introduction and annotation [by] W. David Nelson.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="250">
+            <subfield code="a">1st ed.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="260">
+            <subfield code="a">Philadelphia :</subfield>
+            <subfield code="b">Jewish Publication Society,</subfield>
+            <subfield code="c">2006.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="300">
+            <subfield code="a">1 online resource (811 p.)</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="336">
+            <subfield code="a">text</subfield>
+            <subfield code="b">txt</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="337">
+            <subfield code="a">computer</subfield>
+            <subfield code="b">c</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="338">
+            <subfield code="a">online resource</subfield>
+            <subfield code="b">cr</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="500">
+            <subfield code="a">"Edward E. Elson classic"--P. [ii].</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="504">
+            <subfield code="a">Includes bibliographical references and indexes.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="520">
+            <subfield code="a">A timeless collection of midrash never before available in English. "The Mekhilta de-Rabbi Shimon bar Yohai" is a collection of classical midrashic interpretation of the biblical Book of Exodus. Lost for centuries, the text was reconstructed and recovered in the 19th and 20th centuries by both German and Israeli scholars from a variety of source materials, including medieval manuscripts of the text and midrashic anthologies. As one of the first collections of rabbinic biblical interpretation, the Mekhilta de-Rabbi Shimon bar Yohai is an indispensable source for understanding the history, beliefs, and practices of the earliest rabbis. This edition, translated and explicated for the first time in English by W. David Nelson, is The Jewish Publication Society's latest contribution to making ancient Jewish literature accessible to modern readers. A critical introduction provides the reader with a firm grounding in the historical setting of the text, as well as its source material, reconstruction, subject matter, and significance for understanding the history of Judaism. Set in a modern, readable typeface, the Hebrew text faces the English translation with the author's annotation beneath. Indexes include scriptural verse citations and rabbinic sages named in the text.</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="546">
+            <subfield code="a">English</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="0" tag="630">
+            <subfield code="a">Bible.</subfield>
+            <subfield code="p">Exodus</subfield>
+            <subfield code="v">Commentaries.</subfield>
+          </datafield>
+          <datafield ind1="1" ind2=" " tag="700">
+            <subfield code="a">Nelson, W. David.</subfield>
+          </datafield>
+          <datafield ind1="0" ind2="8" tag="776">
+            <subfield code="z">0-8276-0799-7</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="906">
+            <subfield code="a">BOOK</subfield>
+          </datafield>
+          <datafield ind1=" " ind2=" " tag="AVE">
+            <subfield code="8">53445938710005171</subfield>
+            <subfield code="c">61444455460005171</subfield>
+            <subfield code="e">Available</subfield>
+            <subfield code="m">EBSCOhost Ebook Academic Collection - World Wide</subfield>
+            <subfield code="t">EBSCOhost</subfield>
+            <subfield code="a">972NNL_INST</subfield>
+            <subfield code="0">997010705013505171</subfield>
+          </datafield>
+        </record>
+      </recordData>
+      <recordIdentifier>997010705013505171</recordIdentifier>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+  <extraResponseData xmlns:xb="http://www.exlibris.com/repository/search/xmlbeans/">
+    <xb:exact>true</xb:exact>
+    <xb:responseDate>2026-09-13T17:10:06+0300</xb:responseDate>
+  </extraResponseData>
+</searchRetrieveResponse>

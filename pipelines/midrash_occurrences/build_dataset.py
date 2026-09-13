@@ -122,6 +122,21 @@ def load_print_corrections(path: Path | None) -> tuple[dict[int, dict], dict | N
     return corrections, document
 
 
+def load_manuscript_corrections(path: Path | None) -> tuple[dict[tuple[str, int], dict], dict | None]:
+    if path is None:
+        return {}, None
+    document = json.loads(path.read_text(encoding="utf-8"))
+    corrections: dict[tuple[str, int], dict] = {}
+    for correction in document.get("row_corrections", []):
+        if correction.get("status") != "applied":
+            continue
+        key = (str(correction["source_sheet"]), int(correction["source_row"]))
+        if key in corrections:
+            raise ValueError(f"duplicate applied manuscript correction for {key}")
+        corrections[key] = correction
+    return corrections, document
+
+
 def applied_print_decision(
     *,
     row_number: int,
@@ -166,10 +181,12 @@ def read_prints(
     label_decisions: dict[str, dict] | None = None,
     row_decisions: dict[int, dict] | None = None,
     corrections: dict[int, dict] | None = None,
+    added_prints: list[dict] | None = None,
 ) -> tuple[list[dict], list[dict]]:
     label_decisions = label_decisions or {}
     row_decisions = row_decisions or {}
     corrections = corrections or {}
+    added_prints = added_prints or []
     with Workbook(path) as workbook:
         rows = workbook.rows("רשימת דפוסים", max_columns=PRINT_COLUMNS)
     output: list[dict] = []
@@ -179,14 +196,18 @@ def read_prints(
             continue
         correction = corrections.get(row_number, {})
         updates = correction.get("updates", {})
-        citation = updates.get("citation", text(row[0]))
-        source_work_label = updates.get("source_work_label", text(row[2]))
+        source_citation = text(row[0])
+        source_work_label = text(row[2])
+        source_place = text(row[4])
+        source_year = year(row[5])
+        citation = updates.get("citation", source_citation)
+        work_label_for_matching = updates.get("source_work_label", source_work_label)
         automatic_work, automatic_method, candidates = choose_print_work(
-            authority, source_work_label, citation
+            authority, work_label_for_matching, citation
         )
         decision = applied_print_decision(
             row_number=row_number,
-            source_label=source_work_label,
+            source_label=work_label_for_matching,
             citation=citation,
             label_decisions=label_decisions,
             row_decisions=row_decisions,
@@ -199,9 +220,11 @@ def read_prints(
             "print_id": f"print:{row_number}",
             "source_sheet": "רשימת דפוסים",
             "source_row": row_number,
+            "source_citation": source_citation,
             "citation": citation,
             "print_type": text(row[1]),
             "source_work_label": source_work_label,
+            "work_label_for_matching": work_label_for_matching,
             **canonical(work),
             "work_match_method": method,
             "automatic_work_match_method": automatic_method,
@@ -210,8 +233,10 @@ def read_prints(
             "work_decided_by": decision.get("decided_by") if decision else None,
             "work_decided_at": decision.get("decided_at") if decision else None,
             "work_decision_note": decision.get("note") if decision else None,
-            "place": updates.get("place", text(row[4])),
-            "year": updates.get("year", year(row[5])),
+            "source_place": source_place,
+            "place": updates.get("place", source_place),
+            "source_year": source_year,
+            "year": updates.get("year", source_year),
             "year_end": updates.get("year_end"),
             "duplicate_of": f"print:{correction['duplicate_of']}" if correction.get("duplicate_of") else None,
             "canonical_active": not bool(correction.get("duplicate_of")),
@@ -219,6 +244,7 @@ def read_prints(
             "source_correction_label": correction.get("source_label"),
             "source_correction_text": correction.get("source_text"),
             "digital_editions": text(row[6]),
+            "source_nli_mms_id": identifier(row[7]),
             "nli_mms_id": identifier(row[7]),
             "nli_scanned_text": text(row[8]),
             "sefaria_json_name": text(row[9]),
@@ -236,10 +262,66 @@ def read_prints(
                     "source_row": row_number,
                     "status": "needs_review",
                     "reason": method,
-                    "evidence": source_work_label or citation,
+                    "evidence": work_label_for_matching or citation,
                     "candidate_work_uris": candidates or ([work.uri] if work else []),
                 }
             )
+    for addition in added_prints:
+        if addition.get("status") != "applied":
+            continue
+        source_work_label = str(addition.get("source_work_label") or "").strip() or None
+        citation = str(addition.get("citation") or "").strip() or None
+        added_mms_id = str(addition.get("nli_mms_id") or "").strip()
+        added_mms_id = added_mms_id if added_mms_id.isdigit() else None
+        work, method, candidates = choose_print_work(authority, source_work_label, citation)
+        record = {
+            "print_id": addition["print_id"],
+            "source_sheet": addition.get("source_label", "Print additions"),
+            "source_row": None,
+            "source_citation": citation,
+            "citation": citation,
+            "print_type": str(addition.get("print_type") or "").strip() or None,
+            "source_work_label": source_work_label,
+            "work_label_for_matching": source_work_label,
+            **(canonical(work) if work else {"work_uri": None, "work_code": None, "work_label_he": None, "work_nli_authority_ids": []}),
+            "work_match_method": method,
+            "automatic_work_match_method": method,
+            "work_match_candidates": candidates,
+            "work_decision_id": None,
+            "work_decided_by": None,
+            "work_decided_at": None,
+            "work_decision_note": None,
+            "source_place": str(addition.get("place") or "").strip() or None,
+            "place": str(addition.get("place") or "").strip() or None,
+            "source_year": int(addition["year"]) if addition.get("year") is not None else None,
+            "year": int(addition["year"]) if addition.get("year") is not None else None,
+            "year_end": int(addition["year_end"]) if addition.get("year_end") is not None else None,
+            "duplicate_of": None,
+            "canonical_active": True,
+            "source_correction_id": addition.get("print_id"),
+            "source_correction_label": addition.get("source_label"),
+            "source_correction_text": addition.get("source_text"),
+            "digital_editions": str(addition.get("digital_editions") or "").strip() or None,
+            "source_nli_mms_id": added_mms_id,
+            "nli_mms_id": added_mms_id,
+            "nli_scanned_text": str(addition.get("nli_scanned_text") or "").strip() or None,
+            "sefaria_json_name": str(addition.get("sefaria_json_name") or "").strip() or None,
+            "sefaria_json_link": str(addition.get("sefaria_json_link") or "").strip() or None,
+            "nli_match_status": "provided" if added_mms_id else "pending_search",
+        }
+        output.append(record)
+        if not work:
+            reviews.append({
+                "review_id": f"print-work:{addition['print_id']}",
+                "kind": "print_work_match",
+                "entity_id": addition["print_id"],
+                "source_sheet": record["source_sheet"],
+                "source_row": None,
+                "status": "needs_review",
+                "reason": method,
+                "evidence": citation or source_work_label,
+                "candidate_work_uris": record["work_match_candidates"],
+            })
     return output, reviews
 
 
@@ -248,8 +330,9 @@ def evidence_segments(value: str) -> list[str]:
 
 
 def read_manuscripts(
-    path: Path, authority: Authority
+    path: Path, authority: Authority, corrections: dict[tuple[str, int], dict] | None = None
 ) -> tuple[list[dict], list[dict], list[dict]]:
+    corrections = corrections or {}
     manuscripts: list[dict] = []
     assertions: list[dict] = []
     reviews: list[dict] = []
@@ -261,10 +344,17 @@ def read_manuscripts(
         }
     for sheet_name, rows in sheets.items():
         for row_number, row in enumerate(rows[1:], start=2):
-            if not any(cell.value not in (None, "") for cell in row):
+            # Sequence/category-only lines are spreadsheet placeholders, not
+            # manuscript occurrences. Preserve the rule in the correction
+            # manifest rather than emitting false missing-ID records.
+            if not any(cell.value not in (None, "") for cell in row[3:]):
                 continue
             source_id = f"manuscript-row:{sheet_name}:{row_number}"
-            mms_id = identifier(row[3])
+            correction = corrections.get((sheet_name, row_number), {})
+            updates = correction.get("updates", {})
+            corrected_mms_id = str(updates.get("mms_id") or "").strip()
+            corrected_mms_id = corrected_mms_id if corrected_mms_id.isdigit() else None
+            mms_id = corrected_mms_id or identifier(row[3])
             raw_primary = text(row[6])
             raw_notes = text(row[7])
             # Column G is the source list of works. Column H contains research
@@ -284,6 +374,9 @@ def read_manuscripts(
                 "source_work_notes": raw_notes,
                 "notes": text(row[8]),
                 "source_record_url": text(row[13]),
+                "source_correction_id": correction.get("correction_id"),
+                "source_correction_label": correction.get("source_label", "Dataset catalogue reconciliation") if correction else None,
+                "source_correction_evidence": correction.get("evidence"),
             }
             manuscripts.append(manuscript)
             if not mms_id:
@@ -398,6 +491,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--manuscripts-xlsx", type=Path, required=True)
     parser.add_argument("--print-work-decisions", type=Path)
     parser.add_argument("--print-corrections", type=Path)
+    parser.add_argument("--manuscript-corrections", type=Path)
     parser.add_argument("--output-dir", type=Path, required=True)
     return parser.parse_args()
 
@@ -409,11 +503,13 @@ def main() -> int:
         args.print_work_decisions, authority
     )
     corrections, correction_document = load_print_corrections(args.print_corrections)
+    manuscript_corrections, manuscript_correction_document = load_manuscript_corrections(args.manuscript_corrections)
     prints, print_reviews = read_prints(
-        args.prints_xlsx, authority, label_decisions, row_decisions, corrections
+        args.prints_xlsx, authority, label_decisions, row_decisions, corrections,
+        correction_document.get("added_prints", []) if correction_document else [],
     )
     manuscripts, assertions, manuscript_reviews = read_manuscripts(
-        args.manuscripts_xlsx, authority
+        args.manuscripts_xlsx, authority, manuscript_corrections
     )
     reviews = print_reviews + manuscript_reviews
     output = args.output_dir
@@ -440,9 +536,11 @@ def main() -> int:
                 else []
             ),
             *([{"role": "print_source_corrections", "name": args.print_corrections.name, "sha256": checksum(args.print_corrections)}] if args.print_corrections else []),
+            *([{"role": "manuscript_source_corrections", "name": args.manuscript_corrections.name, "sha256": checksum(args.manuscript_corrections)}] if args.manuscript_corrections else []),
         ],
         "print_work_decisions": decision_document,
         "print_source_corrections": correction_document,
+        "manuscript_source_corrections": manuscript_correction_document,
         "works": [work.as_dict() for work in authority.works],
         "prints": prints,
         "manuscripts": manuscripts,
@@ -452,40 +550,16 @@ def main() -> int:
     (output / "dataset.json").write_text(
         json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    write_csv(output / "prints.csv", prints, [
-        "print_id", "source_row", "citation", "print_type", "source_work_label",
-        "work_label_he", "work_code", "work_uri", "work_match_method",
-        "automatic_work_match_method", "work_match_candidates",
-        "work_nli_authority_ids", "work_decision_id", "work_decided_by",
-        "work_decided_at", "work_decision_note", "place", "year", "year_end",
-        "duplicate_of", "canonical_active", "source_correction_id",
-        "source_correction_label", "source_correction_text",
-        "nli_mms_id", "nli_match_status", "digital_editions", "nli_scanned_text",
-        "sefaria_json_name", "sefaria_json_link",
-    ])
+    # This compact file is the only stage-one CSV: it feeds exact MMS-ID MARC
+    # retrieval. Reader-facing print/manuscript/assertion tables are published
+    # only after final assembly, so the repository does not carry parallel
+    # "base" and "enriched" versions of the same result.
     write_csv(output / "manuscripts.csv", manuscripts, [
         "source_id", "source_sheet", "source_row", "project_manuscript_id",
         "priority_group", "priority", "mms_id", "source_mms_value", "shelfmark_label",
         "source_work_labels", "source_work_notes", "notes", "source_record_url",
+        "source_correction_id", "source_correction_label", "source_correction_evidence",
     ])
-    write_csv(output / "manuscript_work_assertions.csv", assertions, [
-        "assertion_id", "manuscript_source_id", "mms_id", "work_label_he", "work_code",
-        "work_uri", "work_nli_authority_ids", "evidence", "matched_alias", "source_field",
-        "relation_status", "match_method",
-    ])
-    write_csv(output / "review_queue.csv", reviews, [
-        "review_id", "kind", "entity_id", "source_sheet", "source_row", "status",
-        "reason", "evidence", "candidate_work_uris",
-    ])
-    if correction_document:
-        write_csv(output / "print_corrections.csv", correction_document.get("row_corrections", []), [
-            "correction_id", "source_row", "status", "duplicate_of", "updates",
-            "source_label", "source_text",
-        ])
-        write_csv(output / "print_correction_questions.csv", correction_document.get("open_questions", []), [
-            "question_id", "source_rows", "topic", "owner", "source_label",
-            "source_text", "note",
-        ])
     summary = {
         "works": len(authority.works),
         "prints": len(prints),
@@ -497,11 +571,9 @@ def main() -> int:
         "review_items": len(reviews),
         "applied_print_corrections": len(corrections),
         "inactive_duplicate_prints": sum(not row["canonical_active"] for row in prints),
-        "open_print_correction_questions": len(correction_document.get("open_questions", [])) if correction_document else 0,
+        "open_print_correction_questions": sum(question.get("status", "open") == "open" for question in correction_document.get("open_questions", [])) if correction_document else 0,
+        "applied_manuscript_corrections": len(manuscript_corrections),
     }
-    (output / "summary.json").write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
     print(json.dumps(summary, ensure_ascii=False))
     return 0
 
