@@ -167,23 +167,27 @@ async function main() {
   summary.getRange("A1:D1").format.font = { bold: true, color: "#FFFFFF", size: 16 };
   summary.getRange("A3:B3").values = [["Metric", "Value"]];
   headerStyle(summary.getRange("A3:B3"));
-  summary.getRange("A4:B13").values = [
+  const correctionDoc = dataset.print_source_corrections || { row_corrections: [], open_questions: [] };
+  summary.getRange("A4:B16").values = [
     ["RDF works", dataset.works.length],
     ["Print rows", dataset.prints.length],
+    ["Active canonical prints", dataset.prints.filter((row) => row.canonical_active !== false).length],
+    ["Inactive duplicate rows", dataset.prints.filter((row) => row.canonical_active === false).length],
     ["Prints with RDF work", dataset.prints.filter((row) => row.work_uri).length],
-    ["Open work mappings", dataset.prints.filter((row) => !row.work_uri).length],
-    ["NLI accepted automatically", dataset.prints.filter((row) => row.nli_match_status === "accepted").length],
-    ["NLI needs review", dataset.prints.filter((row) => row.nli_match_status === "needs_review").length],
-    ["NLI not found", dataset.prints.filter((row) => row.nli_match_status === "not_found").length],
+    ["Open active work mappings", dataset.prints.filter((row) => row.canonical_active !== false && !row.work_uri).length],
+    ["NLI accepted automatically", dataset.prints.filter((row) => row.automatic_nli_match_status === "accepted").length],
+    ["NLI needs review automatically", dataset.prints.filter((row) => row.automatic_nli_match_status === "needs_review").length],
+    ["NLI not found automatically", dataset.prints.filter((row) => row.automatic_nli_match_status === "not_found").length],
     ["Candidate associations", review.print_candidates.filter((row) => row.candidate_mms_id).length],
     ["Manuscript source rows", dataset.manuscripts.length],
     ["All review-queue items", dataset.review_queue.length],
+    ["Open Daniel correction questions", correctionDoc.open_questions.length],
   ];
-  summary.getRange("A15:B15").values = [["Review completion", "Live value"]];
-  headerStyle(summary.getRange("A15:B15"));
-  summary.getRange("A16:A19").values = [["Resolved prints"], ["In-progress prints"], ["Needs research"], ["Unreviewed prints"]];
+  summary.getRange("A18:B18").values = [["Review completion", "Live value"]];
+  headerStyle(summary.getRange("A18:B18"));
+  summary.getRange("A19:A22").values = [["Resolved prints"], ["In-progress prints"], ["Needs research"], ["Unreviewed prints"]];
   const reviewLastRow = review.print_review.length + 1;
-  summary.getRange("A3:B19").format.borders = { preset: "all", style: "thin", color: "#D9E2F3" };
+  summary.getRange("A3:B22").format.borders = { preset: "all", style: "thin", color: "#D9E2F3" };
   summary.getRange("A:A").format.columnWidth = 34;
   summary.getRange("B:B").format.columnWidth = 18;
 
@@ -215,7 +219,7 @@ async function main() {
     rule: { type: "list", values: Object.keys(review.review_status_values) },
   };
   addStatusFormatting(printReview.sheet.getRange(`${printReviewColumn("review_status")}2:${printReviewColumn("review_status")}${printReview.lastRow}`));
-  summary.getRange("B16:B19").formulas = [
+  summary.getRange("B19:B22").formulas = [
     [`=COUNTIF('Print Review'!${printReviewColumn("review_status")}2:${printReviewColumn("review_status")}${reviewLastRow},"resolved")`],
     [`=COUNTIF('Print Review'!${printReviewColumn("review_status")}2:${printReviewColumn("review_status")}${reviewLastRow},"in_progress")`],
     [`=COUNTIF('Print Review'!${printReviewColumn("review_status")}2:${printReviewColumn("review_status")}${reviewLastRow},"needs_research")`],
@@ -247,15 +251,27 @@ async function main() {
   const printFields = [
     "print_id", "source_row", "citation", "source_work_label", "work_label_he", "work_code",
     "work_uri", "work_match_method", "automatic_work_match_method", "work_decision_id", "place",
-    "year", "digital_editions", "nli_mms_id", "nli_match_status", "nli_candidate_count",
+    "year", "year_end", "duplicate_of", "canonical_active", "source_correction_id",
+    "source_correction_label", "source_correction_text", "digital_editions", "nli_mms_id", "nli_match_status", "nli_candidate_count",
     "nli_candidate_mms_ids", "nli_top_candidate_title", "nli_top_candidate_score",
   ];
   addDataSheet(workbook, "Prints", printFields, dataset.prints, {
     freezeColumns: 2,
     widths: { citation: 56, source_work_label: 24, work_label_he: 24, work_uri: 34, work_match_method: 28, automatic_work_match_method: 28, work_decision_id: 34, digital_editions: 34, nli_candidate_mms_ids: 42, nli_top_candidate_title: 48 },
-    wrapFields: ["citation", "digital_editions", "nli_candidate_mms_ids", "nli_top_candidate_title"],
+    wrapFields: ["citation", "source_correction_text", "digital_editions", "nli_candidate_mms_ids", "nli_top_candidate_title"],
     textFields: ["nli_mms_id", "nli_candidate_mms_ids"],
     identifierFormulaFields: ["nli_mms_id", "nli_candidate_mms_ids"],
+  });
+
+  addDataSheet(workbook, "Print Corrections", ["correction_id", "source_row", "status", "duplicate_of", "updates", "source_label", "source_text"], correctionDoc.row_corrections.map((row) => ({ ...row, updates: JSON.stringify(row.updates || {}) })), {
+    freezeColumns: 2,
+    widths: { correction_id: 30, source_row: 10, status: 12, duplicate_of: 12, updates: 40, source_label: 24, source_text: 80 },
+    wrapFields: ["updates", "source_text"],
+  });
+  addDataSheet(workbook, "Open Questions", ["question_id", "source_rows", "topic", "owner", "source_label", "source_text", "note"], correctionDoc.open_questions, {
+    freezeColumns: 2,
+    widths: { question_id: 30, source_rows: 18, topic: 28, owner: 20, source_label: 24, source_text: 90, note: 50 },
+    wrapFields: ["source_text", "note"],
   });
 
   const manuscriptFields = [
@@ -313,11 +329,13 @@ async function main() {
   await fs.mkdir(path.dirname(outputPath), { recursive: true });
   await fs.mkdir(previewDir, { recursive: true });
   const previews = [
-    ["Guide", "A1:E18", "guide.png"],
-    ["Summary", "A1:B19", "summary.png"],
+    ["Guide", "A1:E20", "guide.png"],
+    ["Summary", "A1:B22", "summary.png"],
     ["Print Review", "A1:Z18", "print-review.png"],
     ["Print Candidates", "A1:S18", "print-candidates.png"],
     ["Prints", "A1:S18", "prints.png"],
+    ["Print Corrections", "A1:G18", "print-corrections.png"],
+    ["Open Questions", "A1:G10", "open-questions.png"],
     ["Manuscripts", "A1:Q18", "manuscripts.png"],
     ["Work Assertions", "A1:J18", "work-assertions.png"],
     ["Review Queue", "A1:I18", "review-queue.png"],

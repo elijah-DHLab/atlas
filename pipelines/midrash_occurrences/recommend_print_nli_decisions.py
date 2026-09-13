@@ -86,6 +86,13 @@ def decision_for(
         "review_method": "codex_catalog_review_v1", "reviewed_at": REVIEW_DATE,
         "ai_provenance": provenance,
     }
+    if match.get("status") == "duplicate":
+        return {
+            **base, "preferred_mms_id": "", "preferred_record_level": "unknown",
+            "parent_mms_id": "", "volume_mms_ids": [], "digital_mms_ids": [],
+            "selection_reason": f"Duplicate source row; canonical occurrence is {row.get('duplicate_of')}.",
+            "review_status": "resolved", "candidate_decisions": [],
+        }
     if not candidates:
         return {
             **base, "preferred_mms_id": "", "preferred_record_level": "unknown",

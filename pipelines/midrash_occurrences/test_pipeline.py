@@ -6,13 +6,25 @@ import unittest
 import zipfile
 from pathlib import Path
 
-from .build_dataset import applied_print_decision, load_print_work_decisions
+from .build_dataset import applied_print_decision, load_print_corrections, load_print_work_decisions
 from .nli_print_search import candidate_score
 from .rdf_authority import Authority, Work, normalize_label
 from .xlsx_source import Workbook, formula_fallback
 
 
 class PipelineUnitTests(unittest.TestCase):
+    def test_print_corrections_load_only_applied_rows(self) -> None:
+        document = {"row_corrections": [
+            {"source_row": 24, "status": "applied", "updates": {"year": 1894}},
+            {"source_row": 280, "status": "open", "updates": {"year": 1813}},
+        ]}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "corrections.json"
+            path.write_text(json.dumps(document), encoding="utf-8")
+            corrections, loaded = load_print_corrections(path)
+        self.assertEqual(corrections[24]["updates"]["year"], 1894)
+        self.assertNotIn(280, corrections)
+        self.assertEqual(loaded, document)
     def test_human_print_work_decisions_are_validated_and_applied(self) -> None:
         work = Work(
             uri="mdr:Hibbur_DeuteronomyZuta",

@@ -26,6 +26,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--dataset", type=Path, required=True)
     parser.add_argument("--print-matches", type=Path, required=True)
     parser.add_argument("--related-marc", type=Path, required=True)
+    parser.add_argument("--print-decisions", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     return parser.parse_args()
 
@@ -35,22 +36,29 @@ def main() -> int:
     dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
     print_search = json.loads(args.print_matches.read_text(encoding="utf-8"))
     related = json.loads(args.related_marc.read_text(encoding="utf-8"))
+    decisions_doc = json.loads(args.print_decisions.read_text(encoding="utf-8"))
+    decisions = {decision["print_id"]: decision for decision in decisions_doc["decisions"]}
     match_by_print = {match["print_id"]: match for match in print_search["matches"]}
     manuscript_marc = {record["mms_id"]: record for record in related["manuscripts"]["records"]}
 
     review_queue = list(dataset["review_queue"])
     for row in dataset["prints"]:
         match = match_by_print[row["print_id"]]
+        decision = decisions.get(row["print_id"], {})
         candidates = match.get("candidates", [])
-        row["nli_match_status"] = match["status"]
-        row["nli_mms_id"] = match.get("accepted_mms_id")
+        row["automatic_nli_match_status"] = match["status"]
+        row["automatic_nli_mms_id"] = match.get("accepted_mms_id")
+        row["nli_match_status"] = decision.get("review_status", match["status"])
+        row["nli_mms_id"] = decision.get("preferred_mms_id") or None
+        row["nli_decided_by"] = decision.get("reviewer")
+        row["nli_reviewer_type"] = decision.get("reviewer_type")
         row["nli_candidate_count"] = len(candidates)
         row["nli_candidate_mms_ids"] = [candidate["mms_id"] for candidate in candidates]
         row["nli_top_candidate_title"] = (
             candidates[0].get("titles", [None])[0] if candidates else None
         )
         row["nli_top_candidate_score"] = candidates[0].get("score") if candidates else None
-        if match["status"] != "accepted":
+        if match["status"] not in {"accepted", "duplicate"}:
             review_queue.append({
                 "review_id": f"print-nli:{row['source_row']}",
                 "kind": "print_nli_match",
@@ -79,12 +87,14 @@ def main() -> int:
     dataset["review_queue"] = review_queue
     dataset["nli_coverage"] = {
         "print_search_candidates": len(print_search["candidate_marc_records"]),
-        "accepted_print_rows": sum(row["nli_match_status"] == "accepted" for row in dataset["prints"]),
-        "accepted_unique_print_mms_ids": len({row["nli_mms_id"] for row in dataset["prints"] if row["nli_mms_id"]}),
+        "automatically_accepted_print_rows": sum(row["automatic_nli_match_status"] == "accepted" for row in dataset["prints"]),
+        "resolved_print_rows": sum(row["nli_match_status"] == "resolved" for row in dataset["prints"]),
+        "resolved_print_rows_with_mms_id": sum(row["nli_match_status"] == "resolved" and bool(row["nli_mms_id"]) for row in dataset["prints"]),
+        "resolved_unique_print_mms_ids": len({row["nli_mms_id"] for row in dataset["prints"] if row["nli_mms_id"]}),
         "manuscript_requested_mms_ids": len(related["manuscripts"]["requested_mms_ids"]),
         "manuscript_parent_mms_ids": len(related["manuscripts"]["parent_mms_ids"]),
         "manuscript_family_marc_records": len(related["manuscripts"]["records"]),
-        "accepted_print_family_marc_records": len(related["prints"]["records"]),
+        "resolved_print_family_marc_records": len(related["prints"]["records"]),
     }
     args.output_dir.mkdir(parents=True, exist_ok=True)
     (args.output_dir / "dataset_enriched.json").write_text(
@@ -95,8 +105,11 @@ def main() -> int:
         "work_label_he", "work_code", "work_uri", "work_match_method",
         "automatic_work_match_method", "work_match_candidates",
         "work_nli_authority_ids", "work_decision_id", "work_decided_by",
-        "work_decided_at", "work_decision_note", "place", "year",
-        "nli_mms_id", "nli_match_status", "nli_candidate_count",
+        "work_decided_at", "work_decision_note", "place", "year", "year_end",
+        "duplicate_of", "canonical_active", "source_correction_id",
+        "source_correction_label", "source_correction_text",
+        "nli_mms_id", "nli_match_status", "nli_decided_by", "nli_reviewer_type",
+        "automatic_nli_mms_id", "automatic_nli_match_status", "nli_candidate_count",
         "nli_candidate_mms_ids", "nli_top_candidate_title", "nli_top_candidate_score",
         "digital_editions", "nli_scanned_text", "sefaria_json_name", "sefaria_json_link",
     ])

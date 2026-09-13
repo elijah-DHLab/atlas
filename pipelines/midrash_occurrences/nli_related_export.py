@@ -72,6 +72,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manuscript-marc", type=Path, required=True)
     parser.add_argument("--print-matches", type=Path, required=True)
+    parser.add_argument("--print-decisions", type=Path, required=True)
     parser.add_argument("--cache-dir", type=Path, default=Path("data/raw/nli_sru"))
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=6)
@@ -96,8 +97,18 @@ def main() -> int:
         manuscript_records.setdefault(record["mms_id"], record)
 
     print_document = json.loads(args.print_matches.read_text(encoding="utf-8"))
-    accepted_matches = [match for match in print_document["matches"] if match["status"] == "accepted"]
-    print_requested = {str(match["accepted_mms_id"]) for match in accepted_matches}
+    decision_document = json.loads(args.print_decisions.read_text(encoding="utf-8"))
+    resolved = [decision for decision in decision_document["decisions"] if decision.get("review_status") == "resolved"]
+    print_requested = {
+        str(mms_id)
+        for decision in resolved
+        for mms_id in [
+            decision.get("preferred_mms_id"), decision.get("parent_mms_id"),
+            *decision.get("volume_mms_ids", []), *decision.get("digital_mms_ids", []),
+            *(item.get("mms_id") for item in decision.get("candidate_decisions", []) if item.get("decision") == "include"),
+        ]
+        if mms_id
+    }
     candidate_by_id = {
         str(record["mms_id"]): record for record in print_document["candidate_marc_records"]
     }

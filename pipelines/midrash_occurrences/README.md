@@ -28,8 +28,16 @@ python3 pipelines/midrash_occurrences/build_dataset.py \
   --prints-xlsx /path/to/mayim_all_categories.xlsx \
   --manuscripts-xlsx /path/to/רישום\ מדרשים.xlsx \
   --print-work-decisions data/source/print_work_decisions.json \
+  --print-corrections data/source/print_source_corrections.json \
   --output-dir data/derived/occurrences
 ```
+
+`print_source_corrections.json` preserves Daniel Caine's correction text and
+applies only definite changes. Duplicates remain as source evidence with
+`duplicate_of` and `canonical_active=false`; unresolved scholarly and policy
+questions are exported separately. The manifest points to
+`data/source/daniel_caine_corrections_email.md`, which preserves the complete
+original email verbatim under the source label `Daniel Caine Corrections`.
 
 The importer uses only the Python standard library. It can read the Google
 Sheets fallbacks embedded in the print workbook, so the broken Excel
@@ -74,6 +82,7 @@ parent and sibling MARC families:
 python3 pipelines/midrash_occurrences/nli_related_export.py \
   --manuscript-marc data/derived/occurrences/nli_manuscript_marc.json \
   --print-matches data/derived/occurrences/nli_print_matches.json \
+  --print-decisions data/source/print_nli_decisions.json \
   --output data/derived/occurrences/nli_related_marc.json
 ```
 
@@ -85,6 +94,7 @@ python3 pipelines/midrash_occurrences/assemble_dataset.py \
   --dataset data/derived/occurrences/dataset.json \
   --print-matches data/derived/occurrences/nli_print_matches.json \
   --related-marc data/derived/occurrences/nli_related_marc.json \
+  --print-decisions data/source/print_nli_decisions.json \
   --output-dir data/derived/occurrences
 ```
 

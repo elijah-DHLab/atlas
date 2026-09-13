@@ -5,7 +5,8 @@
 This document describes the production-oriented data build created from Noam
 Kashi's RDF, the print-edition spreadsheet, and the manuscript-registration
 spreadsheet. The current build was regenerated on 13 September 2026 after the
-first three human print-work decisions were recorded.
+first three human print-work decisions and Daniel Caine's print-list
+corrections were recorded.
 
 The result is a deterministic ingestion, matching, MARC-retrieval, and review
 pipeline. It is not yet the completed scholarly dataset. The pipeline accepts
@@ -18,19 +19,24 @@ Current overall results:
 | --- | ---: |
 | RDF `mdr:Hibbur` works loaded | 159 |
 | Print source rows | 317 |
+| Active canonical print occurrences | 307 |
+| Preserved duplicate source rows | 10 |
 | Prints assigned an RDF work | 244 |
-| Prints without an RDF work assignment | 73 |
-| Automatically accepted print-to-NLI rows | 28 |
-| Print rows whose NLI candidates require review | 254 |
+| Active prints without an RDF work assignment | 68 |
+| Automatically accepted print-to-NLI rows | 27 |
+| Print rows whose NLI candidates require review | 245 |
 | Print rows with no NLI candidate | 35 |
-| Unique print candidate MARC records retained | 926 |
+| Preserved duplicate rows skipped by NLI search | 10 |
+| Unique print candidate MARC records retained | 867 |
+| Reviewed/resolved print rows | 148 |
+| Reviewed rows still needing research | 169 |
 | Manuscript source rows | 399 |
 | Unique valid manuscript MMS IDs | 372 |
 | Manuscript rows with a retrieved NLI record | 395 |
 | RDF-linked manuscript/work assertions | 464 |
-| Total review items | 509 |
+| Total review items | 495 |
 | Manuscript-family MARC records | 1,515 |
-| Accepted-print-family MARC records | 74 |
+| Reviewed print-family MARC records | 168 |
 
 The immediate next phase is print review: resolve the incomplete RDF work
 assignments, define the preferred NLI record level, and review the unresolved
@@ -60,6 +66,7 @@ schema.
 | Print occurrences | `mayim_all_categories.xlsx`, sheet `רשימת דפוסים` | `9adb8f3a42e1976cd8ce8fd4a6910891e5cda25bebe0c800d9af7ce192c59913` |
 | Manuscript occurrences | `רישום מדרשים.xlsx`, sheets `Midrash Mss` and `Minor Mss` | `9fd8392007d8c9a24028aedc94bdf377588d898b4bc2d11db1ff563ca4a992d0` |
 | Human print-work decisions | `data/source/print_work_decisions.json` | `231463237e668452b90d5e2ed17c5eaf4a1260211f390ac4036813323ddbc14b` |
+| Print corrections | `data/source/print_source_corrections.json` and `data/source/daniel_caine_corrections_email.md` | Recorded as `Daniel Caine Corrections`; complete original email preserved verbatim |
 | MARC metadata | NLI Alma SRU, MARCXML | Raw responses cached locally |
 
 The RDF source URL is
@@ -177,7 +184,27 @@ source values, and assigns RDF work data where the matching rules permit it.
 Every row also receives a generated `print_id` such as `print:14` and retains
 its original Excel row number in `source_row`.
 
-### 7.2 Print work-selection algorithm
+### 7.2 Daniel Caine correction layer
+
+The original workbook is not overwritten. Before RDF matching and NLI search,
+the importer applies only entries whose status is `applied` in
+`data/source/print_source_corrections.json`. Each affected row retains
+`source_correction_id`, `source_correction_label`, and
+`source_correction_text`. The source label is exactly
+`Daniel Caine Corrections`, and the complete email is preserved verbatim in
+`data/source/daniel_caine_corrections_email.md`.
+
+This pass applies 27 structured row corrections: definite year/place/work-label
+or citation fixes, plus 10 explicit duplicate links. A duplicate remains in the
+dataset with `duplicate_of=<canonical source row>` and
+`canonical_active=false`; it is not searched again or counted as an unresolved
+canonical occurrence. Eight unresolved question groups are exported to
+`print_correction_questions.csv` and the workbook's `Open Questions` sheet.
+They do not silently change data. For example, the proposed 1813 correction for
+row 280 was not applied because the cited Hebrew year תרנ"ג corresponds to
+1893; the contradiction is preserved for review.
+
+### 7.3 Print work-selection algorithm
 
 `choose_print_work()` first computes the automatic result:
 
@@ -205,7 +232,7 @@ erase the earlier automatic evidence.
 the canonical `rdfs:label`. Once selected, the output uses the work's canonical
 Hebrew label and RDF code.
 
-### 7.3 Print RDF results
+### 7.4 Print RDF results
 
 | Match method | Rows | Result |
 | --- | ---: | --- |
@@ -383,12 +410,13 @@ Statuses are:
 
 | Status | Meaning | Rows |
 | --- | --- | ---: |
-| `accepted` | All automatic acceptance gates passed | 28 |
-| `needs_review` | Candidates exist, but one or more gates failed | 254 |
+| `accepted` | All automatic acceptance gates passed | 27 |
+| `needs_review` | Candidates exist, but one or more gates failed | 245 |
 | `not_found` | Neither the primary nor fallback query returned a candidate | 35 |
+| `duplicate` | Source row is preserved but points to another canonical source row | 10 |
 | `search_error` | Query failed; supported by the code but absent from this run | 0 |
 
-There are 23 unique accepted MMS IDs among the 28 accepted rows. `accepted`
+There are 23 unique accepted MMS IDs among the 27 accepted rows. `accepted`
 means that the automated bibliographic rule passed, not that a scholar has
 confirmed the preferred record level.
 
@@ -438,9 +466,11 @@ only candidate. Weak evidence, ties, and no-result searches are recorded as
 `needs_research`; they are reviewed but deliberately do not receive a
 preferred MMS ID.
 
-The resulting review counts are 143 `resolved`, 174 `needs_research`, and zero
-`unreviewed`. Reviewer provenance is one human decision by Mia and 316
-AI-assisted decisions by Codex.
+The resulting review counts are 148 `resolved`, 169 `needs_research`, and zero
+`unreviewed`. The 148 resolved rows include 10 preserved duplicates, which do
+not receive an MMS ID; 138 resolved rows do have a selected MMS ID. Reviewer
+provenance is one human decision by Mia and 316 AI-assisted decisions by
+Codex.
 
 ### 8.6 Example: automatically accepted
 
@@ -703,11 +733,12 @@ sum to the number of unique records.
 | Dataset | Unique records | Requested-role labels | Parent-role labels | Sibling-role labels | Related-role labels | Errors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Manuscripts | 1,515 | 372 | 88 | 1,067 | 6 | 0 |
-| Accepted prints | 74 | 23 | 1 | 50 | 0 | 0 |
+| Reviewed print selections | 168 | 118 | 8 | 50 | 0 | 0 |
 
-For prints, family expansion currently covers only the 23 unique MMS IDs that
-passed automatic acceptance. It does not complete the original requirement to
-export the MARC families of all 317 print rows.
+For prints, family expansion covers 118 explicitly selected MMS IDs from the
+reviewed decision layer, including parent, volume, digital, and included
+candidate records. It does not fabricate record selections for the 169 rows
+that remain `needs_research`.
 
 The relation structure is stored in `nli_related_marc.json` as:
 
@@ -762,12 +793,12 @@ manuscript review items remain present.
 
 | Review kind | Count | Details |
 | --- | ---: | --- |
-| `print_nli_match` | 289 | 254 `needs_review`; 35 `not_found` |
+| `print_nli_match` | 280 | 245 `needs_review`; 35 `not_found`; duplicate rows are excluded |
 | `manuscript_work_match` | 132 | 70 unmatched segments; 62 missing descriptions |
-| `print_work_match` | 73 | 60 unmatched; 13 ambiguous; confirmed human decisions are excluded |
+| `print_work_match` | 68 | 55 unmatched; 13 ambiguous; inactive duplicates and confirmed human decisions are excluded |
 | `manuscript_work_assertion` | 11 | Matched assertion contains a mechanical uncertainty marker |
 | `manuscript_identifier` | 4 | Missing or invalid MMS ID |
-| **Total** | **509** | |
+| **Total** | **495** | |
 
 A source row can produce more than one review item because work identity,
 bibliographic identity, and relationship certainty are separate questions.
@@ -797,7 +828,9 @@ bibliographic identity, and relationship certainty are separate questions.
 | `review_queue.csv` | Review items created during source/RDF ingestion |
 | `review_queue_enriched.csv` | Combined RDF, manuscript, and print-NLI review queue |
 | `print_nli_review.csv` | One row per print with automatic evidence and editable final NLI policy fields |
-| `print_nli_candidates.csv` | One row per print/candidate pair: 2,967 candidate associations plus 35 no-result placeholders |
+| `print_nli_candidates.csv` | One row per print/candidate pair: 2,830 candidate associations plus no-result/duplicate placeholders |
+| `print_corrections.csv` | Applied row-level corrections with provenance and Daniel's source wording |
+| `print_correction_questions.csv` | Eight unresolved scholarly/policy question groups |
 | `print_nli_review.json` | Workbook-ready form of both review tables and their controlled vocabularies |
 
 CSV files are written as UTF-8 with BOM for spreadsheet compatibility. List
@@ -808,8 +841,8 @@ values are serialized with ` | ` separators.
 | File | Records and role |
 | --- | --- |
 | `nli_manuscript_marc.json` | 372 requested manuscript IDs plus discovered parents; 451 normalized records with complete MARC |
-| `nli_print_matches.json` | 317 row-level match results and 926 unique candidate print MARC records |
-| `nli_related_marc.json` | 1,515 manuscript-family records and 74 accepted-print-family records, with role mappings |
+| `nli_print_matches.json` | 317 row-level match results and 867 unique candidate print MARC records |
+| `nli_related_marc.json` | 1,515 manuscript-family records and 168 reviewed-print-family records, with role mappings |
 
 Raw SRU XML is cached under:
 
@@ -827,8 +860,10 @@ have dropdown validation. It contains:
 | `Guide` | Review procedure, field definitions, record-level meanings, and multivolume policy |
 | `Summary` | Dataset counts and live completion counts derived from `Print Review` |
 | `Print Review` | 317 print-level rows; selected MMS family, rationale, status, reviewer type/method, and date |
-| `Print Candidates` | 3,002 rows; candidate disposition, note, reviewer type, and date |
+| `Print Candidates` | 2,875 rows; candidate disposition, note, reviewer type, and date |
 | `Prints` | Generated source/RDF/NLI evidence, including automatic and human work-match methods |
+| `Print Corrections` | Structured applied corrections with row number, duplicate link, source label, and Daniel's wording |
+| `Open Questions` | Eight unresolved scholarly/policy question groups retaining Daniel's wording and proposed owner |
 | `Manuscripts` | Source manuscript rows plus NLI coverage, title, parents, and assertion count |
 | `Work Assertions` | Manuscript-to-RDF-work assertions and evidence |
 | `Review Queue` | All unresolved or uncertain items |
@@ -852,6 +887,7 @@ python3 pipelines/midrash_occurrences/build_dataset.py \
   --prints-xlsx /path/to/mayim_all_categories.xlsx \
   --manuscripts-xlsx /path/to/רישום\ מדרשים.xlsx \
   --print-work-decisions data/source/print_work_decisions.json \
+  --print-corrections data/source/print_source_corrections.json \
   --output-dir data/derived/occurrences
 ```
 
@@ -879,6 +915,7 @@ python3 tools/nli/nli_sru.py \
 python3 pipelines/midrash_occurrences/nli_related_export.py \
   --manuscript-marc data/derived/occurrences/nli_manuscript_marc.json \
   --print-matches data/derived/occurrences/nli_print_matches.json \
+  --print-decisions data/source/print_nli_decisions.json \
   --output data/derived/occurrences/nli_related_marc.json
 ```
 
@@ -889,6 +926,7 @@ python3 pipelines/midrash_occurrences/assemble_dataset.py \
   --dataset data/derived/occurrences/dataset.json \
   --print-matches data/derived/occurrences/nli_print_matches.json \
   --related-marc data/derived/occurrences/nli_related_marc.json \
+  --print-decisions data/source/print_nli_decisions.json \
   --output-dir data/derived/occurrences
 ```
 
@@ -943,13 +981,15 @@ loss of digits.
    inferences and the `ספרי זוטא דברים` mapping are already confirmed.
 2. Decide how the halakhic-midrash source labels should be represented when the
    authoritative RDF has no corresponding `mdr:Hibbur` entry.
-3. Review 254 print candidate sets and investigate 35 no-result searches.
+3. Resolve the remaining 169 reviewed print rows marked `needs_research`,
+   including the 35 no-result searches.
 4. Apply the documented preferred-record and multivolume policy in the new
    review interface.
 5. Protect future manually verified source NLI IDs from automatic overwrite.
 6. Preserve the original source work-code column separately from the RDF code.
-7. After review, export parent and sibling MARC families for the complete print
-   list rather than only the 23 automatically accepted unique IDs.
+7. After the remaining decisions, rerun the parent/sibling MARC export; the
+   current export already contains the families of all 118 explicitly selected
+   MMS IDs.
 
 ### 16.2 Manuscripts and assertions
 

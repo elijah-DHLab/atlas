@@ -30,6 +30,8 @@ def cql_quote(value: str) -> str:
 
 
 def query_for(row: dict[str, object], *, include_year: bool = True) -> str | None:
+    if row.get("canonical_active") is False:
+        return None
     label = row.get("work_label_he") or row.get("source_work_label")
     if not label:
         citation = str(row.get("citation") or "").strip()
@@ -203,6 +205,12 @@ def main() -> int:
     matches: list[dict[str, object]] = []
     marc_records: dict[str, dict[str, object]] = {}
     for row in rows:
+        if row.get("canonical_active") is False:
+            matches.append({
+                "print_id": row["print_id"], "query": None, "status": "duplicate",
+                "accepted_mms_id": None, "candidates": [],
+            })
+            continue
         query = query_for(row)
         raw_candidates = results.get(query, []) if query else []
         fallback_query = query_for(row, include_year=False)
