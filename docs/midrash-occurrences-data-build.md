@@ -9,7 +9,8 @@ in printed editions and manuscripts.
 
 The current phase has four requirements:
 
-1. Use [Midrashic Compositions RDF Dataset](https://kashi-noam.github.io/midrash-rdf-v5/) as the authority for work identity, canonical Hebrew
+1. Use [Midrashic Compositions RDF Dataset](https://kashi-noam.github.io/midrash-rdf-v5/) as the authority for work
+   identity, canonical Hebrew
    names, work codes, aliases, and NLI authority identifiers.
 2. Reconcile the print list and manuscript register against that authority
    without erasing the wording of either source.
@@ -18,7 +19,7 @@ The current phase has four requirements:
 4. Preserve uncertain or competing claims for review.
 
 Full text of the manuscripts and prints, when available, remains a later enhancement.
-The current dataset integrates bibliographic metadata and stable identifiers. 
+The current dataset integrates bibliographic metadata and stable identifiers.
 Some records contain links to external digitized material, but page images and full text have not been ingested.
 
 ## 2. Deliverables
@@ -51,7 +52,9 @@ It is built on demand from the same data and remains under the ignored
 | Daniel Caine corrections document                         | Curated corrections and additions by Daniel Caine                          | Applied after automatic matching; each decision records provenance                                 | [link](https://docs.google.com/document/d/1HGllJf8yuc-v4CkF1j4SxrCavSxtrF82/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true)     |
 | Human and LLM decision manifests                          | Curated corrections and selections compiled during the work on the dataset | Applied after automatic matching; each decision records provenance                                 |                                                                                                                                                 |
 
-The older Google Sheet [רשימת חיבורים מדרשיים](https://docs.google.com/spreadsheets/d/1ojqpf2AoMeF8eVE-XQCzVjIlbPUA-go-M3rgjeWe7Oc/edit?usp=sharing) is not used for work metadata.
+The older Google
+Sheet [רשימת חיבורים מדרשיים](https://docs.google.com/spreadsheets/d/1ojqpf2AoMeF8eVE-XQCzVjIlbPUA-go-M3rgjeWe7Oc/edit?usp=sharing)
+is not used for work metadata.
 
 The source/decision manifests are:
 
@@ -344,7 +347,7 @@ separate boolean flags rather than forcing one role.
 ## 9. Decisions requested from Eliezer
 
 Eliezer can answer the tables below directly, no need to inspect the
-pipeline CSVs. 
+pipeline CSVs.
 
 ### 9.1 Seven halakhic-midrash labels absent from this RDF
 
