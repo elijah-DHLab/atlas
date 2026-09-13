@@ -9,18 +9,17 @@ in printed editions and manuscripts.
 
 The current phase has four requirements:
 
-1. Use Noam Kashi's RDF as the authority for work identity, canonical Hebrew
+1. Use [Midrashic Compositions RDF Dataset](https://kashi-noam.github.io/midrash-rdf-v5/) as the authority for work identity, canonical Hebrew
    names, work codes, aliases, and NLI authority identifiers.
 2. Reconcile the print list and manuscript register against that authority
    without erasing the wording of either source.
-3. Identify the relevant NLI bibliographic or manuscript records and export
+3. Identify the relevant NLI bibliographic records and export
    their complete MARC, including parents and siblings.
-4. Preserve uncertain or competing claims for review instead of converting
-   them into one unsupported truth.
+4. Preserve uncertain or competing claims for review.
 
-Full text remains a later enhancement. The current data sources provide stable
-metadata identifiers and, in some cases, page images; they do not provide a
-uniform version-level path to reusable full text.
+Full text of the manuscripts and prints, when available, remains a later enhancement.
+The current dataset integrates bibliographic metadata and stable identifiers. 
+Some records contain links to external digitized material, but page images and full text have not been ingested.
 
 ## 2. Deliverables
 
@@ -28,14 +27,14 @@ The repository publishes four CSVs and one complete MARC JSON document. These
 are the project results; candidate-search files and workbook-building files are
 reproducible working data and are not committed as parallel deliverables.
 
-| Result | Contents | Current size |
-| --- | --- | ---: |
-| [prints.csv](../data/derived/occurrences/prints.csv) | One row per imported or added print occurrence, including original values, corrections, RDF assignment, duplicate status, and reviewed NLI result | 318 rows |
-| [manuscripts.csv](../data/derived/occurrences/manuscripts.csv) | One row per retained manuscript source row, with validated MMS ID and normalized NLI metadata | 396 rows |
-| [manuscript_work_assertions.csv](../data/derived/occurrences/manuscript_work_assertions.csv) | One row per recognized manuscript-to-RDF-work claim | 464 rows |
-| [marc_relationships.csv](../data/derived/occurrences/marc_relationships.csv) | Flat index of requested, parent, sibling, and other related MARC records | 1,920 rows |
-| [marc_records.json](../data/derived/occurrences/marc_records.json) | Complete normalized MARC and role mappings for manuscript and resolved-print families | 1,515 manuscript-family and 405 print-family records |
-| [summary.json](../data/derived/occurrences/summary.json) | Machine-readable counts for automated checks and downstream consumers | 12 current build metrics |
+| Result                                                                                       | Contents                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                         Current size |
+|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------:|
+| [prints.csv](../data/derived/occurrences/prints.csv)                                         | One row per print occurrence; 317 rows from the [original print spreadsheet](https://docs.google.com/spreadsheets/d/1ku78J63okYlM-oqTgFjjLCyPj-3R4ePg/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true) and one added in [Daniel Caine correction document](https://docs.google.com/document/d/1HGllJf8yuc-v4CkF1j4SxrCavSxtrF82/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true). Each row preserves the original source values alongside documented amendments, its RDF work assignment, duplicate status, and reviewed NLI record selection. |                                             318 rows |
+| [manuscripts.csv](../data/derived/occurrences/manuscripts.csv)                               | One row per retained manuscript source row, with validated MMS ID and normalized NLI metadata                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                             396 rows |
+| [manuscript_work_assertions.csv](../data/derived/occurrences/manuscript_work_assertions.csv) | One row per recognized manuscript-to-RDF-work claim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                             464 rows |
+| [marc_relationships.csv](../data/derived/occurrences/marc_relationships.csv)                 | Flat index of requested, parent, sibling, and related MARC records                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                           1,920 rows |
+| [marc_records.json](../data/derived/occurrences/marc_records.json)                           | Complete normalized MARC and role mappings for manuscript and print families; missing some of the print MARCs (see below)                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 1,515 manuscript-family and 405 print-family records |
+| [summary.json](../data/derived/occurrences/summary.json)                                     | Machine-readable counts for automated checks and downstream consumers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |                             12 current build metrics |
 
 The generated review workbook is an interface, not an additional authority.
 It is built on demand from the same data and remains under the ignored
@@ -43,27 +42,27 @@ It is built on demand from the same data and remains under the ignored
 
 ## 3. Sources and authority order
 
-| Source | Role | Authority rule |
-| --- | --- | --- |
-| Noam Kashi RDF v5 | Work identity and work metadata | Authoritative for `mdr:Hibbur`, canonical labels, codes, aliases, and work-level NLI authority IDs |
-| `mayim_all_categories.xlsx`, sheet `רשימת דפוסים` | Print-occurrence evidence | Authoritative for the original row wording; corrections are stored separately and never erase it |
-| `רישום מדרשים.xlsx`, sheets `Midrash Mss` and `Minor Mss` | Manuscript-occurrence and claimed-work evidence | Authoritative for the original manuscript rows and relationship wording |
-| NLI Alma SRU | Bibliographic/manuscript records and MARC relationships | Authoritative for MMS IDs, titles, MARC fields, parent links, and sibling discovery |
-| Human and Codex decision manifests | Curated corrections and selections | Applied after automatic matching; each decision records provenance |
+| Source                                                    | Role                                                                       | Authority rule                                                                                     | Link                                                                                                                                            |
+|-----------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Midrashic Compositions RDF Dataset                        | Work identity and work metadata                                            | Authoritative for `mdr:Hibbur`, canonical labels, codes, aliases, and work-level NLI authority IDs | [link](https://kashi-noam.github.io/midrash-rdf-v5/)                                                                                            |
+| `mayim_all_categories.xlsx`, sheet `רשימת דפוסים`         | Print-occurrence evidence                                                  | Authoritative for the original row wording; corrections are stored separately and never erase it   | [link](https://docs.google.com/spreadsheets/d/1ku78J63okYlM-oqTgFjjLCyPj-3R4ePg/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true) |                                                                                                                                                                                                                                                       
+| `רישום מדרשים.xlsx`, sheets `Midrash Mss` and `Minor Mss` | Manuscript-occurrence and claimed-work evidence                            | Authoritative for the original manuscript rows and relationship wording                            | [link](https://docs.google.com/spreadsheets/d/1lf-vO76S_I_crnAsOVsWaIDKDswVVzzPJmZ-qBBd8z8/edit?usp=sharing)                                    |
+| NLI Alma SRU                                              | Bibliographic records and MARC relationships                               | Authoritative for MMS IDs, titles, MARC fields, parent links, and sibling discovery                |                                                                                                                                                 |
+| Daniel Caine corrections document                         | Curated corrections and additions by Daniel Caine                          | Applied after automatic matching; each decision records provenance                                 | [link](https://docs.google.com/document/d/1HGllJf8yuc-v4CkF1j4SxrCavSxtrF82/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true)     |
+| Human and LLM decision manifests                          | Curated corrections and selections compiled during the work on the dataset | Applied after automatic matching; each decision records provenance                                 |                                                                                                                                                 |
 
-The older Google Sheet “רשימת חיבורים מדרשיים” is not used for work metadata.
-Corrections made to the RDF must not be overwritten by that sheet.
+The older Google Sheet [רשימת חיבורים מדרשיים](https://docs.google.com/spreadsheets/d/1ojqpf2AoMeF8eVE-XQCzVjIlbPUA-go-M3rgjeWe7Oc/edit?usp=sharing) is not used for work metadata.
 
 The source/decision manifests are:
 
-| File | Purpose |
-| --- | --- |
-| `data/source/print_work_decisions.json` | Mia's confirmed print-to-RDF mappings |
-| `data/source/print_source_corrections.json` | Applied print corrections and the six remaining decision groups |
-| `data/source/daniel_caine_corrections_email.md` | Daniel Caine's complete original message, unchanged |
-| `data/source/print_nli_catalogue_verifications.json` | Explicit Codex catalogue verifications after direct record inspection |
-| `data/source/print_nli_decisions.json` | Current preferred NLI records, family inclusions, status, reviewer, and audit history |
-| `data/source/manuscript_source_corrections.json` | One MMS repair and three documented placeholder exclusions |
+| File                                                 | Purpose                                                                               |
+|------------------------------------------------------|---------------------------------------------------------------------------------------|
+| `data/source/print_work_decisions.json`              | Mia's confirmed print-to-RDF mappings                                                 |
+| `data/source/print_source_corrections.json`          | Applied print corrections and the six remaining decision groups                       |
+| `data/source/daniel_caine_corrections_email.md`      | Daniel Caine's complete dicument, unchanged                                           |
+| `data/source/print_nli_catalogue_verifications.json` | Explicit Codex catalogue verifications after direct record inspection                 |
+| `data/source/print_nli_decisions.json`               | Current preferred NLI records, family inclusions, status, reviewer, and audit history |
+| `data/source/manuscript_source_corrections.json`     | One MMS repair and three documented placeholder exclusions                            |
 
 ## 4. Design
 
@@ -83,13 +82,13 @@ both `source_work_label` and `work_label_for_matching`.
 
 ### 4.2 Stable entities
 
-| Entity | Stable key | Meaning |
-| --- | --- | --- |
-| RDF work | `work_uri` | A canonical `mdr:Hibbur` from the RDF |
-| Print source occurrence | `print_id` | An imported row such as `print:44`, or a documented addition |
-| Manuscript source occurrence | `source_id` | A sheet-and-row key such as `manuscript-row:Midrash Mss:49` |
-| Manuscript/work claim | `assertion_id` | A recognized claim that one source row contains one RDF work |
-| NLI record | `mms_id` | A particular bibliographic, manuscript, parent, volume, or analytic record |
+| Entity                       | Stable key     | Meaning                                                                    |
+|------------------------------|----------------|----------------------------------------------------------------------------|
+| RDF work                     | `work_uri`     | A canonical `mdr:Hibbur` from the RDF                                      |
+| Print source occurrence      | `print_id`     | An imported row such as `print:44`, or a documented addition               |
+| Manuscript source occurrence | `source_id`    | A sheet-and-row key such as `manuscript-row:Midrash Mss:49`                |
+| Manuscript/work claim        | `assertion_id` | A recognized claim that one source row contains one RDF work               |
+| NLI record                   | `mms_id`       | A particular bibliographic, manuscript, parent, volume, or analytic record |
 
 A printed edition can relate to several NLI records, and a manuscript can
 contain several works. The implementation therefore does not put all
@@ -111,17 +110,17 @@ This is why `prints.csv` contains the preferred MMS ID while
 
 ## 5. Pipeline
 
-| Stage | Implementation | Output or decision |
-| --- | --- | --- |
-| RDF projection | `rdf_authority.py` | 159 matchable `mdr:Hibbur` dictionaries |
-| Source ingestion | `build_dataset.py` | Source-preserving print/manuscript rows and manuscript assertions |
-| Print catalogue search | `nli_print_search.py` | Conservative title/year candidates from NLI |
-| Deeper unresolved search | `nli_print_deep_search.py` | Bounded creator/citation evidence plus exact retrieval of every selected or explicitly verified MMS ID |
-| NLI review | `recommend_print_nli_decisions.py` plus decision manifests | Preferred records, included family members, or `needs_research` |
-| Exact manuscript retrieval | `tools/nli/nli_sru.py` | Complete MARC for supplied MMS IDs and parents |
-| Family expansion | `nli_related_export.py` | Parents and verified siblings for manuscripts and resolved prints |
-| Publication | `assemble_dataset.py` | The four result CSVs, summary, and working review dataset |
-| Review interface | `build_print_review.py` and `build_review_workbook.mjs` | Generated Excel workbook under `outputs/` |
+| Stage                      | Implementation                                             | Output or decision                                                                                     |
+|----------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| RDF projection             | `rdf_authority.py`                                         | 159 matchable `mdr:Hibbur` dictionaries                                                                |
+| Source ingestion           | `build_dataset.py`                                         | Source-preserving print/manuscript rows and manuscript assertions                                      |
+| Print catalogue search     | `nli_print_search.py`                                      | Conservative title/year candidates from NLI                                                            |
+| Deeper unresolved search   | `nli_print_deep_search.py`                                 | Bounded creator/citation evidence plus exact retrieval of every selected or explicitly verified MMS ID |
+| NLI review                 | `recommend_print_nli_decisions.py` plus decision manifests | Preferred records, included family members, or `needs_research`                                        |
+| Exact manuscript retrieval | `tools/nli/nli_sru.py`                                     | Complete MARC for supplied MMS IDs and parents                                                         |
+| Family expansion           | `nli_related_export.py`                                    | Parents and verified siblings for manuscripts and resolved prints                                      |
+| Publication                | `assemble_dataset.py`                                      | The four result CSVs, summary, and working review dataset                                              |
+| Review interface           | `build_print_review.py` and `build_review_workbook.mjs`    | Generated Excel workbook under `outputs/`                                                              |
 
 Network responses are cached under `data/raw`. The large joined candidate file
 and workbook intermediates are written under the ignored
@@ -132,21 +131,21 @@ project deliverables.
 
 ### 6.1 Source-column mapping
 
-| Original column | Heading | Final field | Handling |
-| --- | --- | --- | --- |
-| A | `דפוס` | `source_citation` | Preserved exactly after formula-fallback recovery and trimming |
-| A plus corrections | — | `citation` | Effective citation used by the pipeline |
-| B | `סוג דפוס` | `print_type` | Preserved source classification |
-| C | `יצירה` | `source_work_label` | Original work name, preserved |
-| C plus corrections | — | `work_label_for_matching` | Effective name used for RDF lookup |
-| D | `קוד יצירה` | — | Not used as authority; the RDF value is exported as `work_code` |
-| E | `place` | `source_place`, `place` | Original and effective values |
-| F | `year` | `source_year`, `year`, `year_end` | Original start year plus corrected/range values |
-| G | `digital editions` | `digital_editions` | Preserved text |
-| H | `NLI-ID` | `source_nli_mms_id` | Preserved source value; used only when it is a valid digit-only MMS ID |
-| I | `NLI-Scanned text` | `nli_scanned_text` | Preserved text |
-| J | `Sefaria JSON Name` | `sefaria_json_name` | Preserved text |
-| K | `Sefaria JSON - LINK` | `sefaria_json_link` | Preserved text |
+| Original column    | Heading               | Final field                       | Handling                                                               |
+|--------------------|-----------------------|-----------------------------------|------------------------------------------------------------------------|
+| A                  | `דפוס`                | `source_citation`                 | Preserved exactly after formula-fallback recovery and trimming         |
+| A plus corrections | —                     | `citation`                        | Effective citation used by the pipeline                                |
+| B                  | `סוג דפוס`            | `print_type`                      | Preserved source classification                                        |
+| C                  | `יצירה`               | `source_work_label`               | Original work name, preserved                                          |
+| C plus corrections | —                     | `work_label_for_matching`         | Effective name used for RDF lookup                                     |
+| D                  | `קוד יצירה`           | —                                 | Not used as authority; the RDF value is exported as `work_code`        |
+| E                  | `place`               | `source_place`, `place`           | Original and effective values                                          |
+| F                  | `year`                | `source_year`, `year`, `year_end` | Original start year plus corrected/range values                        |
+| G                  | `digital editions`    | `digital_editions`                | Preserved text                                                         |
+| H                  | `NLI-ID`              | `source_nli_mms_id`               | Preserved source value; used only when it is a valid digit-only MMS ID |
+| I                  | `NLI-Scanned text`    | `nli_scanned_text`                | Preserved text                                                         |
+| J                  | `Sefaria JSON Name`   | `sefaria_json_name`               | Preserved text                                                         |
+| K                  | `Sefaria JSON - LINK` | `sefaria_json_link`               | Preserved text                                                         |
 
 The final canonical RDF fields are `work_label_he`, `work_code`, `work_uri`,
 and `work_nli_authority_ids`. Thus `source_work_label` answers “what the print
@@ -178,11 +177,11 @@ The matching sequence is:
 
 Current work assignment:
 
-| Population | Rows | RDF work assigned | Unresolved |
-| --- | ---: | ---: | ---: |
-| All preserved print rows | 318 | 245 | 73 |
-| Active canonical occurrences | 273 | 206 | 67 |
-| Inactive duplicate evidence rows | 45 | 39 | 6 |
+| Population                       | Rows | RDF work assigned | Unresolved |
+|----------------------------------|-----:|------------------:|-----------:|
+| All preserved print rows         |  318 |               245 |         73 |
+| Active canonical occurrences     |  273 |               206 |         67 |
+| Inactive duplicate evidence rows |   45 |                39 |          6 |
 
 The 206 active assignments comprise 203 exact RDF-alias matches, two
 Mia-confirmed citation inferences, and one active row covered by the confirmed
@@ -214,12 +213,12 @@ MMS ID is queried exactly.
 
 Candidate scoring is:
 
-| Evidence | Contribution |
-| --- | ---: |
-| Whole-title similarity or work-token overlap | up to 0.45 |
-| Exact four-digit year in publication fields or MARC `008` | 0.35 |
-| Citation-token overlap with title/publication/creators | up to 0.18 |
-| Digital service present | 0.02 |
+| Evidence                                                  | Contribution |
+|-----------------------------------------------------------|-------------:|
+| Whole-title similarity or work-token overlap              |   up to 0.45 |
+| Exact four-digit year in publication fields or MARC `008` |         0.35 |
+| Citation-token overlap with title/publication/creators    |   up to 0.18 |
+| Digital service present                                   |         0.02 |
 
 Automatic acceptance requires score ≥ 0.85, a lead ≥ 0.12 over the next
 candidate, and both title and year evidence. A work phrase buried in an
@@ -241,12 +240,12 @@ preferred, included, and still-open choices.
 
 Current NLI outcome:
 
-| Status | Rows | Meaning |
-| --- | ---: | --- |
-| Resolved with preferred MMS ID | 170 | A record family is selected |
-| Resolved duplicate | 45 | Preserved evidence row; canonical occurrence carries the NLI decision |
-| Needs research | 103 | No preferred MMS ID is asserted |
-| **Total** | **318** | |
+| Status                         |    Rows | Meaning                                                               |
+|--------------------------------|--------:|-----------------------------------------------------------------------|
+| Resolved with preferred MMS ID |     170 | A record family is selected                                           |
+| Resolved duplicate             |      45 | Preserved evidence row; canonical occurrence carries the NLI decision |
+| Needs research                 |     103 | No preferred MMS ID is asserted                                       |
+| **Total**                      | **318** |                                                                       |
 
 Reviewer provenance is one decision by Mia and 317 reviewed rows by Codex.
 `Codex` is explicitly marked as `reviewer_type=ai`.
@@ -255,17 +254,17 @@ Reviewer provenance is one decision by Mia and 317 reviewed rows by Codex.
 
 ### 7.1 Source-column mapping
 
-| Original column | Meaning | Final field |
-| --- | --- | --- |
-| A | Project manuscript ID | `project_manuscript_id` |
-| B | Priority group | `priority_group` |
-| C | Priority | `priority` |
-| D | NLI MMS ID | `source_mms_value`, validated into `mms_id` |
-| F | Shelfmark/display label | `shelfmark_label` |
-| G | Temporary work list | `source_work_labels` |
-| H | Notes about those relationships | `source_work_notes` |
-| I | General notes | `notes` |
-| N | Source record link | `source_record_url` |
+| Original column | Meaning                         | Final field                                 |
+|-----------------|---------------------------------|---------------------------------------------|
+| A               | Project manuscript ID           | `project_manuscript_id`                     |
+| B               | Priority group                  | `priority_group`                            |
+| C               | Priority                        | `priority`                                  |
+| D               | NLI MMS ID                      | `source_mms_value`, validated into `mms_id` |
+| F               | Shelfmark/display label         | `shelfmark_label`                           |
+| G               | Temporary work list             | `source_work_labels`                        |
+| H               | Notes about those relationships | `source_work_notes`                         |
+| I               | General notes                   | `notes`                                     |
+| N               | Source record link              | `source_record_url`                         |
 
 The importer reads 347 source rows from `Midrash Mss` and 54 from `Minor Mss`.
 Three sequence/category-only placeholders are excluded, and two source rows can
@@ -289,13 +288,13 @@ For each source row, the pipeline:
 
 Current assertion outcome:
 
-| Result | Count |
-| --- | ---: |
-| RDF-linked assertions | 464 |
-| Source claims without an uncertainty marker | 453 |
-| Mechanically uncertain assertions | 11 |
-| Unmatched source segments | 70 across 61 manuscript rows |
-| Manuscript rows with no work description | 59 |
+| Result                                      |                        Count |
+|---------------------------------------------|-----------------------------:|
+| RDF-linked assertions                       |                          464 |
+| Source claims without an uncertainty marker |                          453 |
+| Mechanically uncertain assertions           |                           11 |
+| Unmatched source segments                   | 70 across 61 manuscript rows |
+| Manuscript rows with no work description    |                           59 |
 
 The uncertainty keywords are a triage rule, not a scholarly determination.
 Avi still needs to describe the nature of the relationship, after which the
@@ -306,10 +305,10 @@ to Eliezer as concrete accept/reject questions.
 
 The four former invalid-ID cases are closed:
 
-| Source row | Resolution |
-| ---: | --- |
-| `Midrash Mss` 53, 87, 92 | Excluded as spreadsheet-only placeholders with no substantive manuscript fields |
-| `Midrash Mss` 306 | Repaired to MMS `990000726390205171` from the duplicate shelfmark `Cod. Parm. 2269` in `Minor Mss` row 24 |
+|               Source row | Resolution                                                                                                |
+|-------------------------:|-----------------------------------------------------------------------------------------------------------|
+| `Midrash Mss` 53, 87, 92 | Excluded as spreadsheet-only placeholders with no substantive manuscript fields                           |
+|        `Midrash Mss` 306 | Repaired to MMS `990000726390205171` from the duplicate shelfmark `Cod. Parm. 2269` in `Minor Mss` row 24 |
 
 The malformed original row-306 value remains in `source_mms_value`; the repair
 has correction ID, label, and evidence. Every retained manuscript row now has
@@ -326,17 +325,17 @@ For every discovered parent, sibling search uses
 only if its own `773 $w` explicitly points to that parent; this prevents other
 identifiers indexed in the same search field from creating false siblings.
 
-| Role | Meaning |
-| --- | --- |
+| Role        | Meaning                                                             |
+|-------------|---------------------------------------------------------------------|
 | `requested` | Directly supplied manuscript MMS ID or selected print-family record |
-| `parent` | Record referenced by a requested record's `773 $w` |
-| `sibling` | Non-requested record whose `773 $w` points to a discovered parent |
-| `related` | Another retained record in the retrieved hierarchy |
+| `parent`    | Record referenced by a requested record's `773 $w`                  |
+| `sibling`   | Non-requested record whose `773 $w` points to a discovered parent   |
+| `related`   | Another retained record in the retrieved hierarchy                  |
 
-| Scope | Family records | Requested | Parents | Siblings | Other related | Errors |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Manuscripts | 1,515 | 372 | 88 | 1,067 | 6 | 0 |
-| Resolved prints | 405 | 168 selected family IDs | 16 | 234 | 0 | 0 |
+| Scope           | Family records |               Requested | Parents | Siblings | Other related | Errors |
+|-----------------|---------------:|------------------------:|--------:|---------:|--------------:|-------:|
+| Manuscripts     |          1,515 |                     372 |      88 |    1,067 |             6 |      0 |
+| Resolved prints |            405 | 168 selected family IDs |      16 |      234 |             0 |      0 |
 
 Role counts can overlap because one MARC record can be both requested and a
 parent. The flat relationship CSV therefore stores the full role list and
@@ -344,8 +343,8 @@ separate boolean flags rather than forcing one role.
 
 ## 9. Decisions requested from Eliezer
 
-Eliezer can answer the tables below directly; he does not need to inspect the
-pipeline CSVs. Suggested response format is `question/row – option – note`.
+Eliezer can answer the tables below directly, no need to inspect the
+pipeline CSVs. 
 
 ### 9.1 Seven halakhic-midrash labels absent from this RDF
 
@@ -357,15 +356,15 @@ halakhic-midrash names. For each label, choose:
 - **C:** map it to another/broader RDF entity; provide the URI.
 - **D:** it is intentionally outside this dataset; leave it unresolved.
 
-| Source label | Active rows | Eliezer answer: A–D | URI or replacement canonical name |
-| --- | ---: | --- | --- |
-| `מכילתא דרבי ישמעאל` | 12 |  |  |
-| `מכילתא דרבי שמעון בר יוחאי` | 4 |  |  |
-| `מכילתא דברים` | 2 |  |  |
-| `ספרא - תורת כהנים` | 10 |  |  |
-| `ספרי במדבר` | 10 |  |  |
-| `ספרי דברים` | 11 |  |  |
-| `ספרי זוטא במדבר` | 5 |  |  |
+| Source label                 | Active rows | Eliezer answer: A–D | URI or replacement canonical name |
+|------------------------------|------------:|---------------------|-----------------------------------|
+| `מכילתא דרבי ישמעאל`         |          12 |                     |                                   |
+| `מכילתא דרבי שמעון בר יוחאי` |           4 |                     |                                   |
+| `מכילתא דברים`               |           2 |                     |                                   |
+| `ספרא - תורת כהנים`          |          10 |                     |                                   |
+| `ספרי במדבר`                 |          10 |                     |                                   |
+| `ספרי דברים`                 |          11 |                     |                                   |
+| `ספרי זוטא במדבר`            |           5 |                     |                                   |
 
 One answer applies to all active rows carrying that label.
 
@@ -378,50 +377,50 @@ For each row choose:
 - **C:** create a separate collection work using the cited title.
 - **D:** treat it only as a bibliographic container; do not assign one RDF work.
 
-| Row | Citation | Working recommendation | Eliezer answer: A–D |
-| ---: | --- | --- | --- |
-| 218 | א' ילינק, בית המדרש א–ו, לייפציג תרי"ג–תרל"ח | C |  |
-| 219 | ח"מ הורוויץ, אגדת אגדות, ברלין תרמ"א | C |  |
-| 220 | ח"מ הורוויץ, בית עקד האגדות, פרנקפורט תרמ"א–תרמ"ב | C |  |
-| 221 | ח"מ הורוויץ, ספר תוספתא עתיקתא, פרנקפורט תר"ן | C |  |
-| 223 | ש"א ורטהימר, ספר לקט מדרשים, ירושלים תרס"ג | C |  |
-| 224 | ש"א ורטהימר, ספר אוצר מדרשים כתבי יד, ירושלים (?) תרע"ג | C |  |
-| 225 | ש"א ורטהימר, ספר מדרשים כתבי יד, ירושלים תרפ"ג | C |  |
-| 226 | א' גרינהוט, ספר הלקוטים, ירושלים תרנ"ח–תרס"ד | C |  |
-| 227 | י"ד אייזנשטיין, אוצר מדרשים, ניו יורק תרע"ה | A |  |
-| 228 | ל' גינצבורג, גנזי שכטר א, ניו יורק תרפ"ח | C |  |
-| 229 | ע' דשא־הלוי, ספר ילקוט מדרשים, צפת תשס"ג–תשס"ז | C |  |
-| 230 | Mann, *The Bible as Read and Preached in the Old Synagogue*, 1940–1966 | D |  |
+| Row | Citation                                                               | Working recommendation | Eliezer answer: A–D |
+|----:|------------------------------------------------------------------------|------------------------|---------------------|
+| 218 | א' ילינק, בית המדרש א–ו, לייפציג תרי"ג–תרל"ח                           | C                      |                     |
+| 219 | ח"מ הורוויץ, אגדת אגדות, ברלין תרמ"א                                   | C                      |                     |
+| 220 | ח"מ הורוויץ, בית עקד האגדות, פרנקפורט תרמ"א–תרמ"ב                      | C                      |                     |
+| 221 | ח"מ הורוויץ, ספר תוספתא עתיקתא, פרנקפורט תר"ן                          | C                      |                     |
+| 223 | ש"א ורטהימר, ספר לקט מדרשים, ירושלים תרס"ג                             | C                      |                     |
+| 224 | ש"א ורטהימר, ספר אוצר מדרשים כתבי יד, ירושלים (?) תרע"ג                | C                      |                     |
+| 225 | ש"א ורטהימר, ספר מדרשים כתבי יד, ירושלים תרפ"ג                         | C                      |                     |
+| 226 | א' גרינהוט, ספר הלקוטים, ירושלים תרנ"ח–תרס"ד                           | C                      |                     |
+| 227 | י"ד אייזנשטיין, אוצר מדרשים, ניו יורק תרע"ה                            | A                      |                     |
+| 228 | ל' גינצבורג, גנזי שכטר א, ניו יורק תרפ"ח                               | C                      |                     |
+| 229 | ע' דשא־הלוי, ספר ילקוט מדרשים, צפת תשס"ג–תשס"ז                         | C                      |                     |
+| 230 | Mann, *The Bible as Read and Preached in the Old Synagogue*, 1940–1966 | D                      |                     |
 
 Row 317 is closed as a duplicate of row 227. Row 222 is already confirmed as
 `בתי מדרשות` and is not part of this question.
 
 ### 9.3 Specific bibliographic/work questions
 
-| Question | Options | Working recommendation | Eliezer answer |
-| --- | --- | --- | --- |
-| Rebecca Ulmer, Atlanta 1997 (row 18): which work? | A `פסיקתא רבתי`; B keep `תנחומא - ילמדנו`; C other URI; D unresolved | A |  |
-| Do the Atzmon dissertation rows 35–36 and Atzmon–Tabory synopsis row 190 each cover both parts of Esther Rabbah? | A all cover both; B retain part-specific mapping; C dissertation part-specific/synopsis both; D provide mapping | C |  |
-| Primary place when publication and printing places differ | A publication place, retain printing place separately; B reverse; C no primary, retain both | A |  |
-| Prefix `דפוס ראשון:` in rows 113, 126, 143, 176, 191, 197, 233, 297 | A remove from source and normalized citation; B retain in both; C preserve source citation but omit from normalized citation | C |  |
+| Question                                                                                                         | Options                                                                                                                      | Working recommendation | Eliezer answer |
+|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|------------------------|----------------|
+| Rebecca Ulmer, Atlanta 1997 (row 18): which work?                                                                | A `פסיקתא רבתי`; B keep `תנחומא - ילמדנו`; C other URI; D unresolved                                                         | A                      |                |
+| Do the Atzmon dissertation rows 35–36 and Atzmon–Tabory synopsis row 190 each cover both parts of Esther Rabbah? | A all cover both; B retain part-specific mapping; C dissertation part-specific/synopsis both; D provide mapping              | C                      |                |
+| Primary place when publication and printing places differ                                                        | A publication place, retain printing place separately; B reverse; C no primary, retain both                                  | A                      |                |
+| Prefix `דפוס ראשון:` in rows 113, 126, 143, 176, 191, 197, 233, 297                                              | A remove from source and normalized citation; B retain in both; C preserve source citation but omit from normalized citation | C                      |                |
 
 For the four *Deuteronomy Zuta* rows, please answer each line:
 
-| Row | Exact decision requested | Options | Answer |
-| ---: | --- | --- | --- |
-| 43 and 144 | Are these one Buber 1885 edition? | A yes, keep row 144 as canonical; B yes, keep row 43; C no, explain distinction |  |
-| 152 | Is the Vienna 1865 entry erroneous? | A merge into the Buber 1885 edition; B keep as a separate `תנחומא - ילמדנו` occurrence; C exclude it |  |
-| 206 | The cell contains Buber 1885 and Amos Geula's 2007 dissertation | A split and keep both; B keep only Buber; C keep only Geula; D exclude both |  |
+|        Row | Exact decision requested                                        | Options                                                                                              | Answer |
+|-----------:|-----------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------|
+| 43 and 144 | Are these one Buber 1885 edition?                               | A yes, keep row 144 as canonical; B yes, keep row 43; C no, explain distinction                      |        |
+|        152 | Is the Vienna 1865 entry erroneous?                             | A merge into the Buber 1885 edition; B keep as a separate `תנחומא - ילמדנו` occurrence; C exclude it |        |
+|        206 | The cell contains Buber 1885 and Amos Geula's 2007 dissertation | A split and keep both; B keep only Buber; C keep only Geula; D exclude both                          |        |
 
 For edition inclusion, please choose the requested code:
 
-| Row(s) | Resource | Options | Working recommendation | Answer |
-| ---: | --- | --- | --- | --- |
-| 81 | אוצר עדי הנוסח לספרות התנאית | A edition of Mekhilta only; B resource for all covered Tannaitic works; C exclude from print occurrences | C |  |
-| 87 | חומש תורה שלמה | A edition of Mekhilta de-Rabbi Shimon only; B resource for every embedded work; C exclude from print occurrences | C |  |
-| 92 | Malbim, התורה והמצוה | A edition of Sifra only; B resource for every embedded work; C exclude from print occurrences | C |  |
-| 153 | Buber's Tanhuma, Vilna 1883 | A classify as critical edition; B retain without that classification | A |  |
-| 41 and 205 | Kadari thesis and later article on מדרש תשובת יונה | A keep both occurrences; B keep article only; C keep thesis only | B |  |
+|     Row(s) | Resource                                           | Options                                                                                                          | Working recommendation | Answer |
+|-----------:|----------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------|--------|
+|         81 | אוצר עדי הנוסח לספרות התנאית                       | A edition of Mekhilta only; B resource for all covered Tannaitic works; C exclude from print occurrences         | C                      |        |
+|         87 | חומש תורה שלמה                                     | A edition of Mekhilta de-Rabbi Shimon only; B resource for every embedded work; C exclude from print occurrences | C                      |        |
+|         92 | Malbim, התורה והמצוה                               | A edition of Sifra only; B resource for every embedded work; C exclude from print occurrences                    | C                      |        |
+|        153 | Buber's Tanhuma, Vilna 1883                        | A classify as critical edition; B retain without that classification                                             | A                      |        |
+| 41 and 205 | Kadari thesis and later article on מדרש תשובת יונה | A keep both occurrences; B keep article only; C keep thesis only                                                 | B                      |        |
 
 Row 95 is not open: Daniel's explicit classification as a critical edition is
 already applied. The 1893 year correction and the Milikowsky addition are also
@@ -429,14 +428,14 @@ closed and therefore do not appear above.
 
 ## 10. Work remaining after Eliezer
 
-| Owner | Work | Current population |
-| --- | --- | ---: |
-| Eliezer | Answer the print-work and policy tables above | 7 label rules, 12 collection rows, 10 specific decisions |
-| Mia/Codex | Apply those answers and rerun print-to-NLI search where the canonical work changes | Depends on answers |
-| Catalogue review | Resolve remaining print NLI families | 103 rows |
-| Avi | Describe the relationship type for manuscript claims before scholarly adjudication | 70 unmatched segments and 11 uncertain assertions |
-| Mia/Avi | Supply work descriptions where column G is empty | 59 manuscript rows |
-| Eliezer | Review concrete manuscript relationships after Avi's annotation | Not yet ready as an answerable batch |
+| Owner              | Work                                                                                                                                                                  |                                       Current population |
+|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------:|
+| Eliezer            | Answer the print-work and policy tables above                                                                                                                         | 7 label rules, 12 collection rows, 10 specific decisions |
+| Mia/Codex          | Apply those answers and rerun print-to-NLI search where the canonical work changes                                                                                    |                                       Depends on answers |
+| Catalogue review   | Resolve remaining print NLI families                                                                                                                                  |                                                 103 rows |
+| Eliezer/Avi (?)    | Classify the nature and certainty of each manuscript–work claim (for example, full identification, probable identification, excerpt, related material, or unresolved) |        70 unmatched segments and 11 uncertain assertions |
+| Eliezer/Avi (?)    | Supply work descriptions where column G is empty                                                                                                                      |                                       59 manuscript rows |
+| Eliezer/others (?) | Review all relationships once the work is done                                                                                                                        |                     Not yet ready as an answerable batch |
 
 ## 11. Reproduction
 
