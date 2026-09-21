@@ -56,12 +56,28 @@ class Authority:
         self.aliases = aliases
 
     @classmethod
-    def load(cls, path: Path) -> "Authority":
+    def load(
+        cls, path: Path, excluded_work_uris: set[str] | None = None
+    ) -> "Authority":
         document = json.loads(path.read_text(encoding="utf-8"))
         nodes = {node["@id"]: node for node in document["@graph"]}
+        excluded_work_uris = excluded_work_uris or set()
+        available_work_uris = {
+            str(node["@id"])
+            for node in document["@graph"]
+            if node.get("@type") == "mdr:Hibbur"
+        }
+        unknown_exclusions = excluded_work_uris - available_work_uris
+        if unknown_exclusions:
+            raise ValueError(
+                "unknown RDF work exclusions: "
+                + ", ".join(sorted(unknown_exclusions))
+            )
         works: list[Work] = []
         for node in document["@graph"]:
             if node.get("@type") != "mdr:Hibbur":
+                continue
+            if node.get("@id") in excluded_work_uris:
                 continue
             labels = values(node.get("rdfs:label"))
             hebrew = [

@@ -49,6 +49,12 @@ class PipelineUnitTests(unittest.TestCase):
                     "work_uri": work.uri,
                     "match_method": "human_confirmed_inferred_mapping",
                 },
+                {
+                    "decision_id": "outside-scope-decision",
+                    "target": {"source_work_label": "ספרי דברים"},
+                    "disposition": "outside_scope",
+                    "match_method": "human_confirmed_outside_scope",
+                },
             ]
         }
         with tempfile.TemporaryDirectory() as directory:
@@ -75,6 +81,39 @@ class PipelineUnitTests(unittest.TestCase):
             )["decision_id"],
             "row-decision",
         )
+        self.assertEqual(
+            applied_print_decision(
+                row_number=8,
+                source_label="ספרי דברים",
+                citation="anything",
+                label_decisions=labels,
+                row_decisions=rows,
+            )["disposition"],
+            "outside_scope",
+        )
+
+    def test_rdf_projection_can_exclude_collection_pseudo_works(self) -> None:
+        document = {
+            "@graph": [
+                {
+                    "@id": "mdr:Hibbur_Keep",
+                    "@type": "mdr:Hibbur",
+                    "dcterms:identifier": "1",
+                    "rdfs:label": {"@language": "he", "@value": "מדרש"},
+                },
+                {
+                    "@id": "mdr:Hibbur_Collection",
+                    "@type": "mdr:Hibbur",
+                    "dcterms:identifier": "2",
+                    "rdfs:label": {"@language": "he", "@value": "אסופה"},
+                },
+            ]
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "rdf.jsonld"
+            path.write_text(json.dumps(document), encoding="utf-8")
+            authority = Authority.load(path, {"mdr:Hibbur_Collection"})
+        self.assertEqual([work.uri for work in authority.works], ["mdr:Hibbur_Keep"])
 
     def test_formula_fallback_preserves_excel_quotes(self) -> None:
         formula = '=IFERROR(__xludf.DUMMYFUNCTION("x"),"י""ב לויטרבך")'

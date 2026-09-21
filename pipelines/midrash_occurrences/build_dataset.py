@@ -84,10 +84,18 @@ def load_print_work_decisions(
     row_decisions: dict[int, dict] = {}
     for decision in document.get("decisions", []):
         work_uri = decision.get("work_uri")
-        if work_uri not in authority.by_uri:
+        disposition = decision.get("disposition")
+        if work_uri and work_uri not in authority.by_uri:
             raise ValueError(
                 f"print work decision {decision.get('decision_id')} references "
                 f"unknown RDF work: {work_uri}"
+            )
+        if not work_uri and disposition not in {
+            "outside_scope", "bibliographic_container"
+        }:
+            raise ValueError(
+                f"print work decision {decision.get('decision_id')} must provide "
+                "a known work_uri or a supported non-work disposition"
             )
         target = decision.get("target", {})
         if target.get("source_work_label"):
@@ -212,7 +220,11 @@ def read_prints(
             label_decisions=label_decisions,
             row_decisions=row_decisions,
         )
-        work = authority.by_uri[str(decision["work_uri"])] if decision else automatic_work
+        work = (
+            authority.by_uri[str(decision["work_uri"])]
+            if decision and decision.get("work_uri")
+            else None if decision else automatic_work
+        )
         method = str(decision["match_method"]) if decision else automatic_method
         if decision:
             candidates = []
@@ -233,6 +245,7 @@ def read_prints(
             "work_decided_by": decision.get("decided_by") if decision else None,
             "work_decided_at": decision.get("decided_at") if decision else None,
             "work_decision_note": decision.get("note") if decision else None,
+            "work_disposition": decision.get("disposition") if decision else None,
             "source_place": source_place,
             "place": updates.get("place", source_place),
             "source_year": source_year,
@@ -252,7 +265,9 @@ def read_prints(
             "nli_match_status": "provided" if identifier(row[7]) else "pending_search",
         }
         output.append(record)
-        if record["canonical_active"] and (not work or (method != "exact_rdf_alias" and not decision)):
+        if record["canonical_active"] and not decision and (
+            not work or method != "exact_rdf_alias"
+        ):
             reviews.append(
                 {
                     "review_id": f"print-work:{row_number}",
@@ -291,6 +306,7 @@ def read_prints(
             "work_decided_by": None,
             "work_decided_at": None,
             "work_decision_note": None,
+            "work_disposition": None,
             "source_place": str(addition.get("place") or "").strip() or None,
             "place": str(addition.get("place") or "").strip() or None,
             "source_year": int(addition["year"]) if addition.get("year") is not None else None,
@@ -487,6 +503,7 @@ def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rdf", type=Path, required=True)
+    parser.add_argument("--rdf-work-exclusions", type=Path)
     parser.add_argument("--prints-xlsx", type=Path, required=True)
     parser.add_argument("--manuscripts-xlsx", type=Path, required=True)
     parser.add_argument("--print-work-decisions", type=Path)
@@ -498,7 +515,17 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    authority = Authority.load(args.rdf)
+    exclusion_document = (
+        json.loads(args.rdf_work_exclusions.read_text(encoding="utf-8"))
+        if args.rdf_work_exclusions
+        else None
+    )
+    excluded_work_uris = {
+        str(item["work_uri"])
+        for item in (exclusion_document or {}).get("exclusions", [])
+        if item.get("status") == "applied"
+    }
+    authority = Authority.load(args.rdf, excluded_work_uris)
     label_decisions, row_decisions, decision_document = load_print_work_decisions(
         args.print_work_decisions, authority
     )
@@ -535,10 +562,20 @@ def main() -> int:
                 if args.print_work_decisions
                 else []
             ),
+            *(
+                [{
+                    "role": "rdf_work_exclusions",
+                    "name": args.rdf_work_exclusions.name,
+                    "sha256": checksum(args.rdf_work_exclusions),
+                }]
+                if args.rdf_work_exclusions
+                else []
+            ),
             *([{"role": "print_source_corrections", "name": args.print_corrections.name, "sha256": checksum(args.print_corrections)}] if args.print_corrections else []),
             *([{"role": "manuscript_source_corrections", "name": args.manuscript_corrections.name, "sha256": checksum(args.manuscript_corrections)}] if args.manuscript_corrections else []),
         ],
         "print_work_decisions": decision_document,
+        "rdf_work_exclusions": exclusion_document,
         "print_source_corrections": correction_document,
         "manuscript_source_corrections": manuscript_correction_document,
         "works": [work.as_dict() for work in authority.works],

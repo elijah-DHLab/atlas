@@ -5,8 +5,8 @@ manuscript occurrences of midrashic works. The map/API under `apps/`,
 `packages/atlas`, and `data/generated/atlas` is the earlier geographic proof of
 concept and is not an input to this pipeline.
 
-For objectives, design decisions, field maps, result counts, and the questions
-prepared for Eliezer, see
+For objectives, design decisions, field maps, result counts, and the scholarly
+question handoffs, see
 [`docs/midrash-occurrences-data-build.md`](../../docs/midrash-occurrences-data-build.md).
 
 ## Published results
@@ -31,6 +31,9 @@ directory; neither is a parallel source of truth.
 
 - Noam Kashi's RDF v5 is authoritative for work identity, Hebrew labels,
   aliases, codes, and work-level NLI authority identifiers.
+- Curated exclusions remove entities that have been determined to be
+  bibliographic collections rather than works from the effective projection;
+  the imported RDF remains preserved as evidence.
 - The two source workbooks remain evidence: corrections create effective
   values without overwriting the original cell values.
 - Automatic work matching is accepted only for one unambiguous normalized RDF
@@ -47,6 +50,7 @@ of the project inputs.
 ```bash
 python3 pipelines/midrash_occurrences/build_dataset.py \
   --rdf data/source/midrash-v5.jsonld \
+  --rdf-work-exclusions data/source/rdf_work_exclusions.json \
   --prints-xlsx /path/to/mayim_all_categories.xlsx \
   --manuscripts-xlsx /path/to/רישום\ מדרשים.xlsx \
   --print-work-decisions data/source/print_work_decisions.json \

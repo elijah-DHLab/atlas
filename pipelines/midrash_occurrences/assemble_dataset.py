@@ -85,7 +85,9 @@ def main() -> int:
         match = match_by_print[row["print_id"]]
         decision = decisions.get(row["print_id"], {})
         candidates = match.get("candidates", [])
-        row["automatic_nli_match_status"] = match["status"]
+        row["automatic_nli_match_status"] = (
+            "duplicate" if row.get("canonical_active") is False else match["status"]
+        )
         row["automatic_nli_mms_id"] = match.get("accepted_mms_id")
         row["nli_match_status"] = decision.get("review_status", match["status"])
         row["nli_mms_id"] = decision.get("preferred_mms_id") or None
@@ -147,7 +149,8 @@ def main() -> int:
         "work_code", "work_uri", "work_match_method",
         "automatic_work_match_method", "work_match_candidates",
         "work_nli_authority_ids", "work_decision_id", "work_decided_by",
-        "work_decided_at", "work_decision_note", "source_place", "place",
+        "work_decided_at", "work_decision_note", "work_disposition",
+        "source_place", "place",
         "source_year", "year", "year_end",
         "duplicate_of", "canonical_active", "source_correction_id",
         "source_correction_label", "source_correction_text",

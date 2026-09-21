@@ -8912,33 +8912,18 @@
     },
     {
       "print_id": "print:317",
-      "reviewer": "Codex",
-      "reviewer_type": "ai",
-      "review_method": "codex_catalog_review_v1",
-      "reviewed_at": "2026-09-13",
-      "ai_provenance": {
-        "provider": "OpenAI",
-        "model": "Codex (GPT-5)",
-        "generated_at": "2026-09-13T09:54:21+00:00",
-        "purpose": "Review saved NLI print candidates and recommend record-family decisions.",
-        "prompt_hash": "b5533b03cd1ab2e0aef4c3ba708ef0342a43242badb309add518a7c5833a0fde"
-      },
-      "preferred_mms_id": "990012052500205171",
-      "preferred_record_level": "edition",
+      "reviewer": "Eliezer",
+      "reviewer_type": "human",
+      "review_method": "human_duplicate_decision",
+      "reviewed_at": "2026-09-21",
+      "preferred_mms_id": "",
+      "preferred_record_level": "unknown",
       "parent_mms_id": "",
       "volume_mms_ids": [],
-      "digital_mms_ids": [
-        "990012052500205171"
-      ],
-      "selection_reason": "Codex review selected this record using citation-to-record overlap and a unique leading candidate. Related MARC children/parents are retained separately rather than collapsed.",
+      "digital_mms_ids": [],
+      "selection_reason": "Duplicate source row; canonical bibliographic-container occurrence is print:227.",
       "review_status": "resolved",
-      "candidate_decisions": [
-        {
-          "mms_id": "990012052500205171",
-          "decision": "preferred",
-          "note": "Highest-supported candidate in the Codex catalogue review."
-        }
-      ]
+      "candidate_decisions": []
     },
     {
       "print_id": "print:318",

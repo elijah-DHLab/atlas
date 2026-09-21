@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "description": "Human-reviewed print-to-RDF work decisions applied after automatic matching.",
+  "description": "Human-reviewed print work assignments and non-work dispositions applied after automatic matching.",
   "decisions": [
     {
       "decision_id": "print-work-label:sifrei-zuta-deuteronomy",
@@ -26,16 +26,76 @@
       "note": "Confirmed the work inferred from the print citation."
     },
     {
-      "decision_id": "print-work-row:222",
-      "target": {
-        "source_row": 222,
-        "expected_citation": "ש\"א ורטהימר, בתי מדרשות, ירושלים תרנ\"ג-תרנ\"ז."
-      },
-      "work_uri": "mdr:Hibbur_BateiMidrashot",
-      "match_method": "human_confirmed_inferred_mapping",
-      "decided_by": "Mia",
-      "decided_at": "2026-09-13",
-      "note": "Confirmed the work inferred from the print citation."
+      "decision_id": "print-work-label:mekhilta-rabbi-ishmael-outside-scope",
+      "target": {"source_work_label": "מכילתא דרבי ישמעאל"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:mekhilta-rabbi-shimon-outside-scope",
+      "target": {"source_work_label": "מכילתא דרבי שמעון בר יוחאי"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:mekhilta-deuteronomy-outside-scope",
+      "target": {"source_work_label": "מכילתא דברים"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:sifra-outside-scope",
+      "target": {"source_work_label": "ספרא - תורת כהנים"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:sifrei-numbers-outside-scope",
+      "target": {"source_work_label": "ספרי במדבר"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:sifrei-deuteronomy-outside-scope",
+      "target": {"source_work_label": "ספרי דברים"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:sifrei-zuta-numbers-outside-scope",
+      "target": {"source_work_label": "ספרי זוטא במדבר"},
+      "disposition": "outside_scope",
+      "match_method": "human_confirmed_outside_scope",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "Halakhic midrash; intentionally outside the aggadic RDF scope."
+    },
+    {
+      "decision_id": "print-work-label:midrash-anthologies-container",
+      "target": {"source_work_label": "ספרי אסופות של מדרשים"},
+      "disposition": "bibliographic_container",
+      "match_method": "human_confirmed_bibliographic_container",
+      "decided_by": "Eliezer",
+      "decided_at": "2026-09-21",
+      "note": "These modern anthologies contain multiple distinct works and must not be represented as one RDF work. Assertions may later be made for their individual contents."
     }
   ]
 }
