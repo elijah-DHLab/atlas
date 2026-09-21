@@ -406,6 +406,18 @@ def normalize_record(record: MarcRecord) -> dict[str, object]:
     }
 
 
+def normalize_mms_id(value: str) -> str | None:
+    """Accept canonical digits and spreadsheet-safe NNL_ALEPH identifiers."""
+    value = value.strip()
+    if value.startswith("NNL_ALEPH"):
+        value = value.removeprefix("NNL_ALEPH")
+    elif value.startswith('="') and value.endswith('"'):
+        value = value[2:-1]
+    elif value.startswith("'"):
+        value = value[1:]
+    return value if value.isdigit() else None
+
+
 def ids_from_csv(path: Path, column: str) -> list[str]:
     with path.open(encoding="utf-8-sig", newline="") as handle:
         rows = csv.DictReader(handle)
@@ -413,8 +425,8 @@ def ids_from_csv(path: Path, column: str) -> list[str]:
             raise ValueError(f"CSV column not found: {column}")
         identifiers = []
         for row in rows:
-            value = (row.get(column) or "").strip()
-            if value.isdigit():
+            value = normalize_mms_id(row.get(column) or "")
+            if value:
                 identifiers.append(value)
         return list(dict.fromkeys(identifiers))
 
@@ -461,7 +473,11 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    identifiers = list(args.mms_ids)
+    identifiers = [
+        normalized
+        for value in args.mms_ids
+        if (normalized := normalize_mms_id(value))
+    ]
     if args.csv:
         identifiers.extend(ids_from_csv(args.csv, args.csv_column))
     identifiers = list(dict.fromkeys(identifiers))

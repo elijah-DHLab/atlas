@@ -157,6 +157,13 @@ spreadsheet said,” while `work_label_he` answers “which canonical RDF work w
 selected.” Likewise, `source_nli_mms_id` preserves column H and `nli_mms_id`
 holds the reviewed preferred NLI record.
 
+In JSON and internal pipeline data, NLI identifiers remain canonical digit-only
+values. Published CSVs and the generated review workbook prefix them with
+`NNL_ALEPH` (for example, `NNL_ALEPH990001929610205171`). This is the standard
+catalogue-facing form and prevents Excel and similar software from coercing an
+18-digit identifier to an imprecise number. The NLI retrieval tool accepts both
+forms.
+
 ### 6.2 Name normalization and RDF matching
 
 Normalization is deliberately restrictive:
@@ -556,7 +563,8 @@ correction loading, and application of human work decisions.
 The published build is checked for:
 
 - exact row-count agreement between JSON and CSV outputs;
-- valid 18-digit identifiers without numeric truncation;
+- spreadsheet-safe `NNL_ALEPH` identifiers in published CSVs, with the
+  underlying 18 digits preserved exactly;
 - zero missing MMS IDs among retained manuscript rows;
 - zero NLI retrieval/family-expansion errors;
 - complete preferred-ID references to candidate evidence;

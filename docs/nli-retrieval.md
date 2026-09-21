@@ -27,6 +27,9 @@ clients during the probe. SRU was not blocked.
 ## Identifier layers
 
 - The spreadsheet's 18-digit `מספר מערכת` is an Alma MMS ID.
+- Published project CSVs render NLI identifiers as `NNL_ALEPH{MMS_ID}` so
+  spreadsheet software treats them as text rather than an imprecise number.
+  Retrieval commands accept either the prefixed form or the underlying digits.
 - The public record URL is
   `https://www.nli.org.il/en/manuscripts/NNL_ALEPH{MMS_ID}/NLI`.
 - Primo's `sourceRecord` display takes another `NNL_ALEPH...` identifier. It is

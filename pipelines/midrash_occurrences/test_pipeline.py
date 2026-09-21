@@ -6,13 +6,23 @@ import unittest
 import zipfile
 from pathlib import Path
 
+from .assemble_dataset import spreadsheet_nli_identifier
 from .build_dataset import applied_print_decision, load_print_corrections, load_print_work_decisions
 from .nli_print_search import candidate_score
 from .rdf_authority import Authority, Work, normalize_label
 from .xlsx_source import Workbook, formula_fallback
+from tools.nli.nli_sru import normalize_mms_id
 
 
 class PipelineUnitTests(unittest.TestCase):
+    def test_spreadsheet_nli_identifiers_round_trip_without_numeric_coercion(self) -> None:
+        digits = "990001929610205171"
+        safe = spreadsheet_nli_identifier(digits)
+        self.assertEqual(safe, f"NNL_ALEPH{digits}")
+        self.assertEqual(normalize_mms_id(str(safe)), digits)
+        self.assertEqual(normalize_mms_id(f'="{digits}"'), digits)
+        self.assertEqual(normalize_mms_id(f"'{digits}"), digits)
+
     def test_print_corrections_load_only_applied_rows(self) -> None:
         document = {"row_corrections": [
             {"source_row": 24, "status": "applied", "updates": {"year": 1894}},

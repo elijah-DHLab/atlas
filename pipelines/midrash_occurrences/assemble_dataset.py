@@ -10,15 +10,41 @@ import json
 from pathlib import Path
 
 
-def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
+NLI_CATALOGUE_PREFIX = "NNL_ALEPH"
+
+
+def spreadsheet_nli_identifier(value: object) -> object:
+    """Prefix NLI identifiers so spreadsheet software cannot coerce them to numbers."""
+    if isinstance(value, list):
+        return [spreadsheet_nli_identifier(item) for item in value]
+    if value is None or value == "":
+        return value
+    text = str(value)
+    if text.startswith(NLI_CATALOGUE_PREFIX):
+        return text
+    return f"{NLI_CATALOGUE_PREFIX}{text}" if text.isdigit() else text
+
+
+def write_csv(
+    path: Path,
+    rows: list[dict],
+    fields: list[str],
+    nli_identifier_fields: set[str] | None = None,
+) -> None:
+    nli_identifier_fields = nli_identifier_fields or set()
+
+    def cell_value(key: str, value: object) -> object:
+        if key in nli_identifier_fields:
+            value = spreadsheet_nli_identifier(value)
+        if isinstance(value, list):
+            return " | ".join(str(item) for item in value)
+        return value
+
     with path.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
         for row in rows:
-            writer.writerow({
-                key: " | ".join(str(item) for item in value) if isinstance(value, list) else value
-                for key, value in row.items()
-            })
+            writer.writerow({key: cell_value(key, value) for key, value in row.items()})
 
 
 def parse_args() -> argparse.Namespace:
@@ -157,23 +183,26 @@ def main() -> int:
         "source_nli_mms_id", "nli_mms_id", "nli_match_status", "nli_decided_by", "nli_reviewer_type",
         "automatic_nli_mms_id", "automatic_nli_match_status", "nli_candidate_count",
         "digital_editions", "nli_scanned_text", "sefaria_json_name", "sefaria_json_link",
-    ])
+    ], {
+        "work_nli_authority_ids", "source_nli_mms_id", "nli_mms_id",
+        "automatic_nli_mms_id",
+    })
     write_csv(args.published_dir / "manuscripts.csv", dataset["manuscripts"], [
         "source_id", "source_sheet", "source_row", "project_manuscript_id",
         "priority_group", "priority", "mms_id", "source_mms_value", "shelfmark_label",
         "source_work_labels", "source_work_notes", "nli_record_found", "nli_title",
         "parent_mms_ids", "work_assertion_count", "notes", "source_record_url",
         "source_correction_id", "source_correction_label", "source_correction_evidence",
-    ])
+    ], {"mms_id", "source_mms_value", "parent_mms_ids"})
     write_csv(args.published_dir / "manuscript_work_assertions.csv", dataset["manuscript_work_assertions"], [
         "assertion_id", "manuscript_source_id", "mms_id", "work_label_he", "work_code",
         "work_uri", "work_nli_authority_ids", "evidence", "matched_alias", "source_field",
         "relation_status", "match_method",
-    ])
+    ], {"mms_id", "work_nli_authority_ids"})
     write_csv(args.published_dir / "marc_relationships.csv", dataset["nli_marc_relationships"], [
         "scope", "mms_id", "roles", "is_requested", "is_parent", "is_sibling",
         "parent_mms_ids", "record_kind", "title", "source_print_ids",
-    ])
+    ], {"mms_id", "parent_mms_ids"})
     summary = {
         **dataset["nli_coverage"],
         "prints": len(dataset["prints"]),

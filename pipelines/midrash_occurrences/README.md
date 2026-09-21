@@ -39,6 +39,9 @@ directory; neither is a parallel source of truth.
 - Automatic work matching is accepted only for one unambiguous normalized RDF
   label or alias. Human-confirmed mappings live in decision manifests.
 - NLI parent, volume, analytic-child, and digital records remain distinct.
+- Published CSVs and the review workbook use the `NNL_ALEPH` prefix on NLI
+  identifiers so Excel cannot truncate their 18-digit values. Internal JSON
+  retains digit-only MMS IDs, and the retrieval CLI accepts either form.
 - Uncertain or competing assertions remain reviewable rather than being
   collapsed into one unsupported truth.
 

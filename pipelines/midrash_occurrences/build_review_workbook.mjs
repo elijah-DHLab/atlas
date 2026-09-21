@@ -15,10 +15,21 @@ function columnName(index) {
   return result;
 }
 
-function flat(value) {
-  if (Array.isArray(value)) return value.join(" | ");
+function spreadsheetNliIdentifier(value) {
+  if (value === undefined || value === null || value === "") return value;
+  const text = String(value);
+  if (text.startsWith("NNL_ALEPH")) return text;
+  return /^\d+$/.test(text) ? `NNL_ALEPH${text}` : text;
+}
+
+function flat(value, prefixNliIdentifier = false) {
+  if (Array.isArray(value)) {
+    return value
+      .map((item) => prefixNliIdentifier ? spreadsheetNliIdentifier(item) : item)
+      .join(" | ");
+  }
   if (value === undefined || value === null) return "";
-  return value;
+  return prefixNliIdentifier ? spreadsheetNliIdentifier(value) : value;
 }
 
 function headerStyle(range) {
@@ -34,7 +45,11 @@ function addDataSheet(workbook, name, fields, rows, options = {}) {
   sheet.showGridLines = false;
   sheet.freezePanes.freezeRows(1);
   if (options.freezeColumns) sheet.freezePanes.freezeColumns(options.freezeColumns);
-  const matrix = [fields, ...rows.map((row) => fields.map((field) => flat(row[field])))];
+  const nliIdentifierFields = new Set(options.nliIdentifierFields || []);
+  const matrix = [
+    fields,
+    ...rows.map((row) => fields.map((field) => flat(row[field], nliIdentifierFields.has(field)))),
+  ];
   const lastColumn = columnName(fields.length - 1);
   const lastRow = matrix.length;
   sheet.getRange(`A1:${lastColumn}${lastRow}`).values = matrix;
@@ -63,7 +78,7 @@ function addDataSheet(workbook, name, fields, rows, options = {}) {
     const index = fields.indexOf(field);
     if (index < 0) continue;
     const formulas = rows.map((row) => {
-      const value = flat(row[field]);
+      const value = flat(row[field], nliIdentifierFields.has(field));
       return [value === "" ? "" : `="${String(value).replaceAll('"', '""')}"`];
     });
     sheet.getRange(`${columnName(index)}2:${columnName(index)}${lastRow}`).formulas = formulas;
@@ -131,7 +146,7 @@ async function main() {
   guide.getRange("D3:E3").values = [["Field", "Meaning"]];
   headerStyle(guide.getRange("D3:E3"));
   guide.getRange("D4:E14").values = [
-    ["preferred_mms_id", "Principal NLI record chosen for the print edition."],
+    ["preferred_mms_id", "Principal NLI record chosen for the print edition. NLI identifiers use the NNL_ALEPH prefix so Excel preserves every digit."],
     ["preferred_record_level", "Structural level of the preferred record; use the definitions at left."],
     ["parent_mms_id", "Host/parent record, when the preferred record is a child or volume."],
     ["volume_mms_ids", "All volume records belonging to the edition, separated by |."],
@@ -206,6 +221,7 @@ async function main() {
     wrapFields: ["citation", "top_candidate_title", "selection_reason"],
     textFields: ["automatic_mms_id", "top_candidate_mms_id", "preferred_mms_id", "parent_mms_id", "volume_mms_ids", "digital_mms_ids"],
     identifierFormulaFields: ["automatic_mms_id", "top_candidate_mms_id"],
+    nliIdentifierFields: ["automatic_mms_id", "top_candidate_mms_id", "preferred_mms_id", "parent_mms_id", "volume_mms_ids", "digital_mms_ids"],
   });
   colorInputColumns(printReview.sheet, review.print_review_fields, printReview.lastRow, [
     "preferred_mms_id", "preferred_record_level", "parent_mms_id", "volume_mms_ids",
@@ -239,6 +255,7 @@ async function main() {
     wrapFields: ["citation", "candidate_title", "candidate_publication", "candidate_creators", "score_reasons", "candidate_note"],
     textFields: ["candidate_mms_id", "candidate_parent_mms_ids"],
     identifierFormulaFields: ["candidate_mms_id", "candidate_parent_mms_ids"],
+    nliIdentifierFields: ["candidate_mms_id", "candidate_parent_mms_ids"],
   });
   colorInputColumns(candidates.sheet, review.candidate_review_fields, candidates.lastRow, [
     "candidate_decision", "candidate_note", "reviewer", "reviewer_type", "reviewed_at",
@@ -262,6 +279,7 @@ async function main() {
     wrapFields: ["citation", "source_correction_text", "digital_editions", "nli_candidate_mms_ids", "nli_top_candidate_title"],
     textFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
     identifierFormulaFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
+    nliIdentifierFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
   });
 
   addDataSheet(workbook, "Print Corrections", ["correction_id", "source_row", "status", "duplicate_of", "updates", "source_label", "source_text"], correctionDoc.row_corrections.map((row) => ({ ...row, updates: JSON.stringify(row.updates || {}) })), {
@@ -291,6 +309,7 @@ async function main() {
     wrapFields: ["shelfmark_label", "source_work_labels", "source_work_notes", "notes", "nli_title"],
     textFields: ["mms_id", "source_mms_value", "parent_mms_ids"],
     identifierFormulaFields: ["mms_id", "source_mms_value", "parent_mms_ids"],
+    nliIdentifierFields: ["mms_id", "source_mms_value", "parent_mms_ids"],
   });
 
   const marcRelationshipFields = [
@@ -303,6 +322,7 @@ async function main() {
     wrapFields: ["title", "source_print_ids"],
     textFields: ["mms_id", "parent_mms_ids"],
     identifierFormulaFields: ["mms_id", "parent_mms_ids"],
+    nliIdentifierFields: ["mms_id", "parent_mms_ids"],
   });
 
   const assertionFields = [
@@ -315,6 +335,7 @@ async function main() {
     wrapFields: ["evidence"],
     textFields: ["mms_id"],
     identifierFormulaFields: ["mms_id"],
+    nliIdentifierFields: ["mms_id"],
   });
 
   const queueFields = [
@@ -333,6 +354,7 @@ async function main() {
     wrapFields: ["aliases_he", "label_en"],
     textFields: ["nli_authority_ids"],
     identifierFormulaFields: ["nli_authority_ids"],
+    nliIdentifierFields: ["nli_authority_ids"],
   });
 
   const sourceFields = ["role", "name", "sha256", "url"];
