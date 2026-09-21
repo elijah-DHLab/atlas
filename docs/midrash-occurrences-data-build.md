@@ -371,6 +371,13 @@ halakhic-midrash names. For each label, choose:
 
 One answer applies to all active rows carrying that label.
 
+**Eliezer Answer:**
+
+> All seven labels refer to halakhic midrashim, whereas the RDF is scoped to aggadic midrashim. They are therefore intentionally outside the scope of the dataset.
+> 
+> **Decision:** Select **D** for all seven labels. Leave them unresolved and do not link them to any RDF entity.
+
+
 ### 9.2 Twelve collection rows
 
 For each row choose:
@@ -397,6 +404,19 @@ For each row choose:
 
 Row 317 is closed as a duplicate of row 227. Row 222 is already confirmed as
 `בתי מדרשות` and is not part of this question.
+
+**Eliezer Answer:**
+
+> All of these rows refer to modern anthologies or collections containing multiple distinct works, often several dozen or more. Many of the works they contain are minor works. These collections should therefore be treated as bibliographic containers rather than as individual RDF works.
+>
+> **Decision:** Select **D** for all rows. Do not assign a single RDF work to any of these citations. The relevant assertions should eventually be assigned to the individual works contained within each collection. We do not currently have RDF entities for all of these individual works, particularly the minor works, so these mappings will need to be added later.
+>
+> This also affects rows 222 and 227:
+>
+> * **Row 222** should not be mapped to `mdr:Hibbur_BateiMidrashot`, since *Batei Midrashot* is itself a collection of multiple works rather than a single work.
+> * **Row 227** should likewise not be mapped to `mdr:Hibbur_OtzarHamidrashim`, for the same reason.
+>
+> More generally, `mdr:Hibbur_BateiMidrashot` and `mdr:Hibbur_OtzarHamidrashim` should be removed from the RDF as works, since they represent collections of multiple works rather than individual works.
 
 ### 9.3 Specific bibliographic/work questions
 
@@ -428,6 +448,11 @@ For edition inclusion, please choose the requested code:
 Row 95 is not open: Daniel's explicit classification as a critical edition is
 already applied. The 1893 year correction and the Milikowsky addition are also
 closed and therefore do not appear above.
+
+**Eliezer Answer:**
+
+> These questions should be referred to Daniel Caine, who is the expert on these editions and can provide the appropriate bibliographic and work-level decisions.
+
 
 ## 10. Work remaining after Eliezer
 
