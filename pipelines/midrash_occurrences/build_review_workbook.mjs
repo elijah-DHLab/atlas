@@ -183,13 +183,14 @@ async function main() {
   summary.getRange("A3:B3").values = [["Metric", "Value"]];
   headerStyle(summary.getRange("A3:B3"));
   const correctionDoc = dataset.print_source_corrections || { row_corrections: [], open_questions: [] };
+  const printAssertionIds = new Set((dataset.print_work_assertions || []).map((row) => row.print_id));
   summary.getRange("A4:B16").values = [
     ["RDF works", dataset.works.length],
     ["Print rows", dataset.prints.length],
-    ["Active canonical prints", dataset.prints.filter((row) => row.canonical_active !== false).length],
-    ["Inactive duplicate rows", dataset.prints.filter((row) => row.canonical_active === false).length],
-    ["Prints with RDF work", dataset.prints.filter((row) => row.work_uri).length],
-    ["Open active work mappings", dataset.prints.filter((row) => row.canonical_active !== false && !row.work_uri).length],
+    ["Active canonical prints", dataset.prints.filter((row) => !row.duplicate_of).length],
+    ["Inactive duplicate rows", dataset.prints.filter((row) => row.duplicate_of).length],
+    ["Prints with RDF work", printAssertionIds.size],
+    ["Open active work mappings", dataset.prints.filter((row) => !row.duplicate_of && !printAssertionIds.has(row.print_id)).length],
     ["NLI accepted automatically", dataset.prints.filter((row) => row.automatic_nli_match_status === "accepted").length],
     ["NLI needs review automatically", dataset.prints.filter((row) => row.automatic_nli_match_status === "needs_review").length],
     ["NLI not found automatically", dataset.prints.filter((row) => row.automatic_nli_match_status === "not_found").length],
@@ -266,20 +267,34 @@ async function main() {
   };
 
   const printFields = [
-    "print_id", "source_row", "source_citation", "citation", "source_work_label",
-    "work_label_for_matching", "work_label_he", "work_code",
-    "work_uri", "work_match_method", "automatic_work_match_method", "work_decision_id", "place",
-    "year", "year_end", "duplicate_of", "canonical_active", "source_correction_id",
+    "print_id", "source_row", "source_citation", "citation", "source_print_type", "source_work_label",
+    "work_label_for_matching", "work_mapping_status", "place",
+    "year", "year_end", "duplicate_of", "source_correction_id",
     "source_correction_label", "source_correction_text", "digital_editions", "source_nli_mms_id", "nli_mms_id", "nli_match_status", "nli_candidate_count",
     "nli_candidate_mms_ids", "nli_top_candidate_title", "nli_top_candidate_score",
   ];
   addDataSheet(workbook, "Prints", printFields, dataset.prints, {
     freezeColumns: 2,
-    widths: { citation: 56, source_work_label: 24, work_label_he: 24, work_uri: 34, work_match_method: 28, automatic_work_match_method: 28, work_decision_id: 34, digital_editions: 34, nli_candidate_mms_ids: 42, nli_top_candidate_title: 48 },
+    widths: { citation: 56, source_print_type: 20, source_work_label: 24, work_mapping_status: 20, digital_editions: 34, nli_candidate_mms_ids: 42, nli_top_candidate_title: 48 },
     wrapFields: ["citation", "source_correction_text", "digital_editions", "nli_candidate_mms_ids", "nli_top_candidate_title"],
     textFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
     identifierFormulaFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
     nliIdentifierFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
+  });
+
+  const printAssertionFields = [
+    "assertion_id", "print_id", "source_print_id", "work_label_he", "work_code",
+    "work_uri", "work_nli_authority_ids", "evidence", "matched_alias", "source_field",
+    "relation_status", "match_method", "automatic_match_method", "decision_id",
+    "decided_by", "decided_at", "decision_note",
+  ];
+  addDataSheet(workbook, "Print Work Assertions", printAssertionFields, dataset.print_work_assertions || [], {
+    freezeColumns: 3,
+    widths: { assertion_id: 34, print_id: 16, source_print_id: 16, work_label_he: 28, work_uri: 38, work_nli_authority_ids: 34, evidence: 48, matched_alias: 28, source_field: 20, relation_status: 18, match_method: 30, automatic_match_method: 28, decision_id: 34, decision_note: 48 },
+    wrapFields: ["evidence", "decision_note"],
+    textFields: ["work_nli_authority_ids"],
+    identifierFormulaFields: ["work_nli_authority_ids"],
+    nliIdentifierFields: ["work_nli_authority_ids"],
   });
 
   addDataSheet(workbook, "Print Corrections", ["correction_id", "source_row", "status", "duplicate_of", "updates", "source_label", "source_text"], correctionDoc.row_corrections.map((row) => ({ ...row, updates: JSON.stringify(row.updates || {}) })), {

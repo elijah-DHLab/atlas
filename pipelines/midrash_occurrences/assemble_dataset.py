@@ -53,9 +53,82 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--print-matches", type=Path, required=True)
     parser.add_argument("--related-marc", type=Path, required=True)
     parser.add_argument("--print-decisions", type=Path, required=True)
+    parser.add_argument("--print-corrections", type=Path)
     parser.add_argument("--work-dir", type=Path, required=True)
     parser.add_argument("--published-dir", type=Path, required=True)
     return parser.parse_args()
+
+
+PRINT_RELATION_FIELDS = {
+    "work_label_he", "work_code", "work_uri", "work_nli_authority_ids",
+    "work_match_method", "automatic_work_match_method", "work_match_candidates",
+    "work_decision_id", "work_decided_by", "work_decided_at",
+    "work_decision_note", "work_disposition",
+}
+
+
+def normalize_print_model(dataset: dict, correction_document: dict | None = None) -> None:
+    """Normalize legacy embedded work/duplicate fields into the v0.3 model."""
+    corrections = {
+        int(item["source_row"]): item
+        for item in (correction_document or {}).get("row_corrections", [])
+        if item.get("status") == "applied"
+    }
+    legacy_assertions: list[dict] = []
+    existing_assertions = dataset.get("print_work_assertions")
+    duplicate_targets: dict[str, str] = {}
+    for row in dataset["prints"]:
+        correction = corrections.get(row.get("source_row"))
+        if correction:
+            row["duplicate_of"] = (
+                f"print:{correction['duplicate_of']}"
+                if correction.get("duplicate_of") else None
+            )
+            row["source_correction_id"] = correction.get("correction_id")
+            row["source_correction_label"] = correction.get("source_label")
+            row["source_correction_text"] = correction.get("source_text")
+        row["source_print_type"] = row.pop("print_type", row.get("source_print_type"))
+        row.pop("canonical_active", None)
+        duplicate_targets[str(row["print_id"])] = str(row.get("duplicate_of") or row["print_id"])
+        if existing_assertions is None and row.get("work_uri"):
+            source_print_id = str(row["print_id"])
+            legacy_assertions.append({
+                "assertion_id": f"assertion:{source_print_id}:{str(row['work_code']).replace(':', '-')}",
+                "print_id": row.get("duplicate_of") or source_print_id,
+                "source_print_id": source_print_id,
+                "work_label_he": row.get("work_label_he"),
+                "work_code": row.get("work_code"),
+                "work_uri": row.get("work_uri"),
+                "work_nli_authority_ids": row.get("work_nli_authority_ids", []),
+                "evidence": row.get("work_label_for_matching") or row.get("citation"),
+                "matched_alias": (
+                    row.get("work_label_for_matching")
+                    if row.get("automatic_work_match_method") == "exact_rdf_alias" else None
+                ),
+                "source_field": "source_work_label" if row.get("source_work_label") else "citation",
+                "relation_status": "confirmed" if row.get("work_decision_id") else "source_claim",
+                "match_method": row.get("work_match_method"),
+                "automatic_match_method": row.get("automatic_work_match_method"),
+                "decision_id": row.get("work_decision_id"),
+                "decided_by": row.get("work_decided_by"),
+                "decided_at": row.get("work_decided_at"),
+                "decision_note": row.get("work_decision_note"),
+            })
+        if existing_assertions is None:
+            disposition = row.get("work_disposition")
+            has_work = bool(row.get("work_uri"))
+            row["work_mapping_status"] = (
+                "asserted" if has_work else
+                "outside_scope" if disposition == "outside_scope" else "unresolved"
+            )
+        for field in PRINT_RELATION_FIELDS:
+            row.pop(field, None)
+    if existing_assertions is None:
+        dataset["print_work_assertions"] = legacy_assertions
+    else:
+        for assertion in existing_assertions:
+            source_id = str(assertion.get("source_print_id") or assertion["print_id"])
+            assertion["print_id"] = duplicate_targets.get(source_id, source_id)
 
 
 def flat_marc_relationships(related: dict, decisions: dict[str, dict]) -> list[dict]:
@@ -102,6 +175,11 @@ def main() -> int:
     print_search = json.loads(args.print_matches.read_text(encoding="utf-8"))
     related = json.loads(args.related_marc.read_text(encoding="utf-8"))
     decisions_doc = json.loads(args.print_decisions.read_text(encoding="utf-8"))
+    correction_document = (
+        json.loads(args.print_corrections.read_text(encoding="utf-8"))
+        if args.print_corrections else None
+    )
+    normalize_print_model(dataset, correction_document)
     decisions = {decision["print_id"]: decision for decision in decisions_doc["decisions"]}
     match_by_print = {match["print_id"]: match for match in print_search["matches"]}
     manuscript_marc = {record["mms_id"]: record for record in related["manuscripts"]["records"]}
@@ -111,12 +189,10 @@ def main() -> int:
         match = match_by_print[row["print_id"]]
         decision = decisions.get(row["print_id"], {})
         candidates = match.get("candidates", [])
-        row["automatic_nli_match_status"] = (
-            "duplicate" if row.get("canonical_active") is False else match["status"]
-        )
+        row["automatic_nli_match_status"] = "duplicate" if row.get("duplicate_of") else match["status"]
         row["automatic_nli_mms_id"] = match.get("accepted_mms_id")
-        row["nli_match_status"] = decision.get("review_status", match["status"])
-        row["nli_mms_id"] = decision.get("preferred_mms_id") or None
+        row["nli_match_status"] = "resolved" if row.get("duplicate_of") else decision.get("review_status", match["status"])
+        row["nli_mms_id"] = None if row.get("duplicate_of") else decision.get("preferred_mms_id") or None
         row["nli_decided_by"] = decision.get("reviewer")
         row["nli_reviewer_type"] = decision.get("reviewer_type")
         row["nli_candidate_count"] = len(candidates)
@@ -149,7 +225,7 @@ def main() -> int:
         row["parent_mms_ids"] = marc.get("parent_mms_ids", []) if marc else []
         row["work_assertion_count"] = assertion_counts.get(row["source_id"], 0)
 
-    dataset["schema_version"] = "0.2.0"
+    dataset["schema_version"] = "0.3.0"
     dataset["assembled_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     dataset["review_queue"] = review_queue
     dataset["nli_marc_relationships"] = flat_marc_relationships(related, decisions)
@@ -170,23 +246,22 @@ def main() -> int:
         json.dumps(dataset, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     write_csv(args.published_dir / "prints.csv", dataset["prints"], [
-        "print_id", "source_row", "source_citation", "citation", "print_type",
-        "source_work_label", "work_label_for_matching", "work_label_he",
-        "work_code", "work_uri", "work_match_method",
-        "automatic_work_match_method", "work_match_candidates",
-        "work_nli_authority_ids", "work_decision_id", "work_decided_by",
-        "work_decided_at", "work_decision_note", "work_disposition",
+        "print_id", "source_row", "source_citation", "citation", "source_print_type",
+        "source_work_label", "work_label_for_matching", "work_mapping_status",
         "source_place", "place",
         "source_year", "year", "year_end",
-        "duplicate_of", "canonical_active", "source_correction_id",
+        "duplicate_of", "source_correction_id",
         "source_correction_label", "source_correction_text",
         "source_nli_mms_id", "nli_mms_id", "nli_match_status", "nli_decided_by", "nli_reviewer_type",
         "automatic_nli_mms_id", "automatic_nli_match_status", "nli_candidate_count",
         "digital_editions", "nli_scanned_text", "sefaria_json_name", "sefaria_json_link",
-    ], {
-        "work_nli_authority_ids", "source_nli_mms_id", "nli_mms_id",
-        "automatic_nli_mms_id",
-    })
+    ], {"source_nli_mms_id", "nli_mms_id", "automatic_nli_mms_id"})
+    write_csv(args.published_dir / "print_work_assertions.csv", dataset["print_work_assertions"], [
+        "assertion_id", "print_id", "source_print_id", "work_label_he", "work_code",
+        "work_uri", "work_nli_authority_ids", "evidence", "matched_alias", "source_field",
+        "relation_status", "match_method", "automatic_match_method", "decision_id",
+        "decided_by", "decided_at", "decision_note",
+    ], {"work_nli_authority_ids"})
     write_csv(args.published_dir / "manuscripts.csv", dataset["manuscripts"], [
         "source_id", "source_sheet", "source_row", "project_manuscript_id",
         "priority_group", "priority", "mms_id", "source_mms_value", "shelfmark_label",
@@ -206,7 +281,8 @@ def main() -> int:
     summary = {
         **dataset["nli_coverage"],
         "prints": len(dataset["prints"]),
-        "prints_with_rdf_work": sum(bool(row["work_uri"]) for row in dataset["prints"]),
+        "prints_with_rdf_work": len({row["print_id"] for row in dataset["print_work_assertions"]}),
+        "print_work_assertions": len(dataset["print_work_assertions"]),
         "manuscript_source_rows": len(dataset["manuscripts"]),
         "manuscript_work_assertions": len(dataset["manuscript_work_assertions"]),
         "review_items": len(review_queue),

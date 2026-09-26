@@ -24,18 +24,19 @@ Some records contain links to external digitized material, but page images and f
 
 ## 2. Deliverables
 
-The repository publishes four CSVs and one complete MARC JSON document. These
+The repository publishes five CSVs and one complete MARC JSON document. These
 are the project results; candidate-search files and workbook-building files are
 reproducible working data and are not committed as parallel deliverables.
 
 | Result                                                                                       | Contents                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                         Current size |
 |----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------:|
-| [prints.csv](../data/derived/occurrences/prints.csv)                                         | One row per print occurrence; 317 rows from the [original print spreadsheet](https://docs.google.com/spreadsheets/d/1ku78J63okYlM-oqTgFjjLCyPj-3R4ePg/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true) and one added in [Daniel Caine correction document](https://docs.google.com/document/d/1HGllJf8yuc-v4CkF1j4SxrCavSxtrF82/edit?usp=sharing&ouid=108686595960598491921&rtpof=true&sd=true). Each row preserves the original source values alongside documented amendments, its RDF work assignment, duplicate status, and reviewed NLI record selection. |                                             318 rows |
+| [prints.csv](../data/derived/occurrences/prints.csv)                                         | One row per print source occurrence; preserves source values, amendments, canonical duplicate links, and reviewed NLI selection | 318 rows |
+| [print_work_assertions.csv](../data/derived/occurrences/print_work_assertions.csv)             | One row per evidence-bearing print-to-RDF-work claim; several rows may target one canonical print | 244 rows |
 | [manuscripts.csv](../data/derived/occurrences/manuscripts.csv)                               | One row per retained manuscript source row, with validated MMS ID and normalized NLI metadata                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                             396 rows |
 | [manuscript_work_assertions.csv](../data/derived/occurrences/manuscript_work_assertions.csv) | One row per recognized manuscript-to-RDF-work claim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                             464 rows |
 | [marc_relationships.csv](../data/derived/occurrences/marc_relationships.csv)                 | Flat index of requested, parent, sibling, and related MARC records                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                           1,920 rows |
 | [marc_records.json](../data/derived/occurrences/marc_records.json)                           | Complete normalized MARC and role mappings for manuscript and print families; missing some of the print MARCs (see below)                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 1,515 manuscript-family and 405 print-family records |
-| [summary.json](../data/derived/occurrences/summary.json)                                     | Machine-readable counts for automated checks and downstream consumers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |                             12 current build metrics |
+| [summary.json](../data/derived/occurrences/summary.json)                                     | Machine-readable counts for automated checks and downstream consumers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |                             15 current build metrics |
 
 The generated review workbook is an interface, not an additional authority.
 It is built on demand from the same data and remains under the ignored
@@ -90,14 +91,16 @@ both `source_work_label` and `work_label_for_matching`.
 |------------------------------|----------------|----------------------------------------------------------------------------|
 | RDF work                     | `work_uri`     | A canonical `mdr:Hibbur` from the RDF                                      |
 | Print source occurrence      | `print_id`     | An imported row such as `print:44`, or a documented addition               |
+| Print/work claim             | `assertion_id` | A claim connecting one canonical print to one RDF work                     |
 | Manuscript source occurrence | `source_id`    | A sheet-and-row key such as `manuscript-row:Midrash Mss:49`                |
 | Manuscript/work claim        | `assertion_id` | A recognized claim that one source row contains one RDF work               |
 | NLI record                   | `mms_id`       | A particular bibliographic, manuscript, parent, volume, or analytic record |
 
-A printed edition can relate to several NLI records, and a manuscript can
-contain several works. The implementation therefore does not put all
-relationships into a single spreadsheet cell or collapse an NLI family into
-one MMS ID.
+A printed edition can contain several works, a manuscript can contain several
+works, and a printed edition can relate to several NLI records. Work links are
+therefore stored in assertion tables rather than embedded in occurrence rows.
+`print_work_assertions.print_id` identifies the canonical print, while
+`source_print_id` preserves which source row supplied the evidence.
 
 ### 4.3 NLI family policy
 
@@ -117,13 +120,13 @@ This is why `prints.csv` contains the preferred MMS ID while
 | Stage                      | Implementation                                             | Output or decision                                                                                     |
 |----------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
 | RDF projection             | `rdf_authority.py`                                         | 157 matchable `mdr:Hibbur` dictionaries after two curated collection exclusions                        |
-| Source ingestion           | `build_dataset.py`                                         | Source-preserving print/manuscript rows and manuscript assertions                                      |
+| Source ingestion           | `build_dataset.py`                                         | Source-preserving print/manuscript rows and work assertions                                             |
 | Print catalogue search     | `nli_print_search.py`                                      | Conservative title/year candidates from NLI                                                            |
 | Deeper unresolved search   | `nli_print_deep_search.py`                                 | Bounded creator/citation evidence plus exact retrieval of every selected or explicitly verified MMS ID |
 | NLI review                 | `recommend_print_nli_decisions.py` plus decision manifests | Preferred records, included family members, or `needs_research`                                        |
 | Exact manuscript retrieval | `tools/nli/nli_sru.py`                                     | Complete MARC for supplied MMS IDs and parents                                                         |
 | Family expansion           | `nli_related_export.py`                                    | Parents and verified siblings for manuscripts and resolved prints                                      |
-| Publication                | `assemble_dataset.py`                                      | The four result CSVs, summary, and working review dataset                                              |
+| Publication                | `assemble_dataset.py`                                      | The five result CSVs, summary, and working review dataset                                              |
 | Review interface           | `build_print_review.py` and `build_review_workbook.mjs`    | Generated Excel workbook under `outputs/`                                                              |
 
 Network responses are cached under `data/raw`. The large joined candidate file
@@ -139,7 +142,7 @@ project deliverables.
 |--------------------|-----------------------|-----------------------------------|------------------------------------------------------------------------|
 | A                  | `דפוס`                | `source_citation`                 | Preserved exactly after formula-fallback recovery and trimming         |
 | A plus corrections | —                     | `citation`                        | Effective citation used by the pipeline                                |
-| B                  | `סוג דפוס`            | `print_type`                      | Preserved source classification                                        |
+| B                  | `סוג דפוס`            | `source_print_type`               | Preserved source classification; never used as the duplicate relation  |
 | C                  | `יצירה`               | `source_work_label`               | Original work name, preserved                                          |
 | C plus corrections | —                     | `work_label_for_matching`         | Effective name used for RDF lookup                                     |
 | D                  | `קוד יצירה`           | —                                 | Not used as authority; the RDF value is exported as `work_code`        |
@@ -151,11 +154,12 @@ project deliverables.
 | J                  | `Sefaria JSON Name`   | `sefaria_json_name`               | Preserved text                                                         |
 | K                  | `Sefaria JSON - LINK` | `sefaria_json_link`               | Preserved text                                                         |
 
-The final canonical RDF fields are `work_label_he`, `work_code`, `work_uri`,
-and `work_nli_authority_ids`. Thus `source_work_label` answers “what the print
-spreadsheet said,” while `work_label_he` answers “which canonical RDF work was
-selected.” Likewise, `source_nli_mms_id` preserves column H and `nli_mms_id`
-holds the reviewed preferred NLI record.
+The canonical RDF fields `work_label_he`, `work_code`, `work_uri`, and
+`work_nli_authority_ids` are exported in `print_work_assertions.csv`, not in
+`prints.csv`. Thus `source_work_label` answers “what the print spreadsheet
+said,” while each assertion records one canonical RDF work selected from that
+evidence. `source_nli_mms_id` preserves column H and `nli_mms_id` holds the
+reviewed preferred NLI record.
 
 In JSON and internal pipeline data, NLI identifiers remain canonical digit-only
 values. Published CSVs and the generated review workbook prefix them with
@@ -189,13 +193,13 @@ The matching sequence is:
 
 Current work assignment:
 
-| Population                       | Rows | RDF work assigned | Unassigned |
-|----------------------------------|-----:|------------------:|-----------:|
-| All preserved print rows         |  318 |               244 |         74 |
-| Active canonical occurrences     |  272 |               205 |         67 |
-| Inactive duplicate evidence rows |   46 |                39 |          7 |
+| Population                       | Rows | Source rows with assertions | Without assertions |
+|----------------------------------|-----:|----------------------------:|-------------------:|
+| All preserved print rows         |  318 |                         244 |                 74 |
+| Canonical occurrences            |  271 |                         204 |                 67 |
+| Duplicate evidence rows          |   47 |                          40 |                  7 |
 
-The 205 active assignments comprise 203 exact RDF-alias matches, one
+The canonical assignments comprise 202 exact RDF-alias matches, one
 Mia-confirmed citation inference, and one active row covered by the confirmed
 `ספרי זוטא דברים` → `דברים זוטא` label rule. The 67 active rows without an RDF
 work are no longer unresolved: 54 have the explicit disposition
@@ -204,7 +208,7 @@ disposition `bibliographic_container` because they are multi-work anthologies.
 
 ### 6.3 Corrections and duplicates
 
-The current correction layer contains 72 applied row corrections. It covers:
+The current correction layer contains 74 applied row corrections. It covers:
 
 - Daniel Caine's definite year, place, citation, work-label, and duplicate
   corrections;
@@ -216,9 +220,16 @@ The current correction layer contains 72 applied row corrections. It covers:
 - duplicate links confirmed by the source's `כפולה` label and matching work,
   editor, year, and place.
 
-A duplicate remains in `prints.csv`, points to its canonical `print_id` through
-`duplicate_of`, and has `canonical_active=false`. It is not searched or counted
-as a second active occurrence.
+A duplicate remains in `prints.csv` and points to its canonical `print_id`
+through `duplicate_of`. This is the sole canonical duplicate signal; active
+rows are derived by testing that `duplicate_of` is empty. `source_print_type`
+preserves labels such as `כפולה` but is not interpreted downstream.
+
+The duplicate audit resolved the two formerly unmatched `כפולה` labels. Row
+143 is the same 1512 Constantinople *Midrash Rabbah* printing as row 126; its
+distinct Numbers Rabbah claim targets row 126 through
+`print_work_assertions.csv`. Row 217 is not a duplicate: it is the distinct
+2005 Mossad Bialik edition, whereas row 45 is Shapira-Lavi's 1997/1998 thesis.
 
 ### 6.4 NLI search and review
 
@@ -246,7 +257,8 @@ with score ≥ 0.55 and margin ≥ 0.07. Otherwise the row remains
 `needs_research` without an asserted MMS ID.
 
 The reproducible deep pass executes 739 unique bounded or exact queries across
-270 selected/open rows. Of those rows, 103 remain unresolved; the exact-query
+270 selected/open rows in the recorded search run. In the current normalized
+result, 102 remain unresolved; the exact-query
 part guarantees that every selected family member is present even when a broad
 title search does not return it. Direct inspection produced 36 explicit Codex
 catalogue verifications. Rejected search paths remain recoverable from cached
@@ -258,8 +270,8 @@ Current NLI outcome:
 | Status                         |    Rows | Meaning                                                               |
 |--------------------------------|--------:|-----------------------------------------------------------------------|
 | Resolved with preferred MMS ID |     169 | A record family is selected                                           |
-| Resolved duplicate             |      46 | Preserved evidence row; canonical occurrence carries the NLI decision |
-| Needs research                 |     103 | No preferred MMS ID is asserted                                       |
+| Resolved duplicate             |      47 | Preserved evidence row; canonical occurrence carries the NLI decision |
+| Needs research                 |     102 | No preferred MMS ID is asserted                                       |
 | **Total**                      | **318** |                                                                       |
 
 Reviewer provenance is one decision by Mia, one duplicate decision by Eliezer,
@@ -391,7 +403,7 @@ One answer applies to all active rows carrying that label.
 > 
 > **Decision:** Select **D** for all seven labels. Leave them unresolved and do not link them to any RDF entity.
 
-Applied as `work_disposition=outside_scope`. These rows are intentionally
+Exported as `work_mapping_status=outside_scope`. These rows are intentionally
 unlinked, not pending work-identification review.
 
 
@@ -435,8 +447,10 @@ earlier assignment of row 222 to `בתי מדרשות`.
 >
 > More generally, `mdr:Hibbur_BateiMidrashot` and `mdr:Hibbur_OtzarHamidrashim` should be removed from the RDF as works, since they represent collections of multiple works rather than individual works.
 
-Applied as `work_disposition=bibliographic_container` to every row carrying
-the source label `ספרי אסופות של מדרשים`, including row 222. The two collection
+These rows now have `work_mapping_status=unresolved`: they intentionally lack a
+single embedded work, and individual contained-work claims can be added to
+`print_work_assertions.csv`. This applies to every row carrying the source
+label `ספרי אסופות של מדרשים`, including row 222. The two collection
 URIs are excluded from the effective RDF projection by
 `data/source/rdf_work_exclusions.json`; the imported JSON-LD remains unchanged
 as source evidence.
@@ -541,6 +555,7 @@ python3 pipelines/midrash_occurrences/assemble_dataset.py \
   --print-matches data/derived/occurrences/_work/nli_print_matches.json \
   --related-marc data/derived/occurrences/marc_records.json \
   --print-decisions data/source/print_nli_decisions.json \
+  --print-corrections data/source/print_source_corrections.json \
   --work-dir data/derived/occurrences/_work \
   --published-dir data/derived/occurrences
 

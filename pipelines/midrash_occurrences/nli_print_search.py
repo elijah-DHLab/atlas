@@ -29,8 +29,21 @@ def cql_quote(value: str) -> str:
     return value.replace("\\", "\\\\").replace('"', '\\"')
 
 
+def attach_print_work_context(dataset: dict[str, object]) -> None:
+    """Attach one source-row work assertion for catalogue query compatibility."""
+    assertions_by_source: dict[str, list[dict[str, object]]] = {}
+    for assertion in dataset.get("print_work_assertions", []):
+        source_id = str(assertion.get("source_print_id") or assertion.get("print_id"))
+        assertions_by_source.setdefault(source_id, []).append(assertion)
+    for row in dataset.get("prints", []):
+        assertions = assertions_by_source.get(str(row["print_id"]), [])
+        if assertions:
+            row["work_label_he"] = assertions[0].get("work_label_he")
+            row["work_code"] = assertions[0].get("work_code")
+
+
 def query_for(row: dict[str, object], *, include_year: bool = True) -> str | None:
-    if row.get("canonical_active") is False:
+    if row.get("duplicate_of"):
         return None
     if row.get("nli_mms_id"):
         return f'alma.mms_id={row["nli_mms_id"]}'
@@ -160,6 +173,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
+    attach_print_work_context(dataset)
     rows = dataset["prints"]
     queries = sorted({query for row in rows if (query := query_for(row))})
     args.cache_dir.mkdir(parents=True, exist_ok=True)
@@ -207,7 +221,7 @@ def main() -> int:
     matches: list[dict[str, object]] = []
     marc_records: dict[str, dict[str, object]] = {}
     for row in rows:
-        if row.get("canonical_active") is False:
+        if row.get("duplicate_of"):
             matches.append({
                 "print_id": row["print_id"], "query": None, "status": "duplicate",
                 "accepted_mms_id": None, "candidates": [],

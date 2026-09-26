@@ -15,7 +15,8 @@ Only the following derived files are project deliverables:
 
 | File | Purpose |
 | --- | --- |
-| `prints.csv` | Source-preserving print rows, RDF work assignments, corrections, duplicate state, and reviewed NLI result |
+| `prints.csv` | Source-preserving print rows, corrections, canonical duplicate links, and reviewed NLI result |
+| `print_work_assertions.csv` | Evidence-preserving many-to-many print-to-RDF-work claims |
 | `manuscripts.csv` | Retained manuscript rows with validated MMS IDs and NLI metadata |
 | `manuscript_work_assertions.csv` | Recognized manuscript-to-RDF-work claims |
 | `marc_relationships.csv` | Flat requested/parent/sibling/related record index |
@@ -44,6 +45,10 @@ directory; neither is a parallel source of truth.
   retains digit-only MMS IDs, and the retrieval CLI accepts either form.
 - Uncertain or competing assertions remain reviewable rather than being
   collapsed into one unsupported truth.
+- `source_print_type` preserves the source classification but has no duplicate
+  semantics. `duplicate_of` is the sole canonical duplicate relationship.
+- Print/work relationships live only in `print_work_assertions.csv`; a print
+  may have zero, one, or several work assertions.
 
 ## Rebuild
 
@@ -95,6 +100,7 @@ python3 pipelines/midrash_occurrences/assemble_dataset.py \
   --print-matches data/derived/occurrences/_work/nli_print_matches.json \
   --related-marc data/derived/occurrences/marc_records.json \
   --print-decisions data/source/print_nli_decisions.json \
+  --print-corrections data/source/print_source_corrections.json \
   --work-dir data/derived/occurrences/_work \
   --published-dir data/derived/occurrences
 

@@ -83,14 +83,20 @@ def load_print_work_decisions(
     label_decisions: dict[str, dict] = {}
     row_decisions: dict[int, dict] = {}
     for decision in document.get("decisions", []):
-        work_uri = decision.get("work_uri")
+        work_uris = [
+            str(value) for value in (
+                decision.get("work_uris")
+                or ([decision["work_uri"]] if decision.get("work_uri") else [])
+            )
+        ]
         disposition = decision.get("disposition")
-        if work_uri and work_uri not in authority.by_uri:
+        unknown_work_uris = [uri for uri in work_uris if uri not in authority.by_uri]
+        if unknown_work_uris:
             raise ValueError(
                 f"print work decision {decision.get('decision_id')} references "
-                f"unknown RDF work: {work_uri}"
+                f"unknown RDF works: {unknown_work_uris}"
             )
-        if not work_uri and disposition not in {
+        if not work_uris and disposition not in {
             "outside_scope", "bibliographic_container"
         }:
             raise ValueError(
@@ -190,7 +196,7 @@ def read_prints(
     row_decisions: dict[int, dict] | None = None,
     corrections: dict[int, dict] | None = None,
     added_prints: list[dict] | None = None,
-) -> tuple[list[dict], list[dict]]:
+) -> tuple[list[dict], list[dict], list[dict]]:
     label_decisions = label_decisions or {}
     row_decisions = row_decisions or {}
     corrections = corrections or {}
@@ -198,7 +204,36 @@ def read_prints(
     with Workbook(path) as workbook:
         rows = workbook.rows("רשימת דפוסים", max_columns=PRINT_COLUMNS)
     output: list[dict] = []
+    assertions: list[dict] = []
     reviews: list[dict] = []
+
+    def add_assertions(
+        record: dict, works: list[Work], method: str, automatic_method: str,
+        decision: dict | None, evidence: str | None,
+    ) -> None:
+        source_print_id = str(record["print_id"])
+        canonical_print_id = str(record.get("duplicate_of") or source_print_id)
+        for work in works:
+            assertion_id = (
+                f"assertion:{source_print_id}:"
+                f"{normalize_label(work.code).replace(' ', '-')}"
+            )
+            assertions.append({
+                "assertion_id": assertion_id,
+                "print_id": canonical_print_id,
+                "source_print_id": source_print_id,
+                **canonical(work),
+                "evidence": evidence,
+                "matched_alias": evidence if automatic_method == "exact_rdf_alias" else None,
+                "source_field": "source_work_label" if record.get("source_work_label") else "citation",
+                "relation_status": "confirmed" if decision else "source_claim",
+                "match_method": method,
+                "automatic_match_method": automatic_method,
+                "decision_id": decision.get("decision_id") if decision else None,
+                "decided_by": decision.get("decided_by") if decision else None,
+                "decided_at": decision.get("decided_at") if decision else None,
+                "decision_note": decision.get("note") if decision else None,
+            })
     for row_number, row in enumerate(rows[1:], start=2):
         if not any(cell.value not in (None, "") for cell in row):
             continue
@@ -220,10 +255,13 @@ def read_prints(
             label_decisions=label_decisions,
             row_decisions=row_decisions,
         )
-        work = (
-            authority.by_uri[str(decision["work_uri"])]
-            if decision and decision.get("work_uri")
-            else None if decision else automatic_work
+        selected_work_uris = (
+            decision.get("work_uris")
+            or ([decision["work_uri"]] if decision and decision.get("work_uri") else [])
+        ) if decision else []
+        works = (
+            [authority.by_uri[str(uri)] for uri in selected_work_uris]
+            if decision else ([automatic_work] if automatic_work else [])
         )
         method = str(decision["match_method"]) if decision else automatic_method
         if decision:
@@ -234,25 +272,20 @@ def read_prints(
             "source_row": row_number,
             "source_citation": source_citation,
             "citation": citation,
-            "print_type": text(row[1]),
+            "source_print_type": text(row[1]),
             "source_work_label": source_work_label,
             "work_label_for_matching": work_label_for_matching,
-            **canonical(work),
-            "work_match_method": method,
-            "automatic_work_match_method": automatic_method,
-            "work_match_candidates": candidates,
-            "work_decision_id": decision.get("decision_id") if decision else None,
-            "work_decided_by": decision.get("decided_by") if decision else None,
-            "work_decided_at": decision.get("decided_at") if decision else None,
-            "work_decision_note": decision.get("note") if decision else None,
-            "work_disposition": decision.get("disposition") if decision else None,
+            "work_mapping_status": (
+                "asserted" if works else
+                "outside_scope" if decision and decision.get("disposition") == "outside_scope"
+                else "unresolved"
+            ),
             "source_place": source_place,
             "place": updates.get("place", source_place),
             "source_year": source_year,
             "year": updates.get("year", source_year),
             "year_end": updates.get("year_end"),
             "duplicate_of": f"print:{correction['duplicate_of']}" if correction.get("duplicate_of") else None,
-            "canonical_active": not bool(correction.get("duplicate_of")),
             "source_correction_id": correction.get("correction_id"),
             "source_correction_label": correction.get("source_label"),
             "source_correction_text": correction.get("source_text"),
@@ -265,8 +298,9 @@ def read_prints(
             "nli_match_status": "provided" if identifier(row[7]) else "pending_search",
         }
         output.append(record)
-        if record["canonical_active"] and not decision and (
-            not work or method != "exact_rdf_alias"
+        add_assertions(record, works, method, automatic_method, decision, work_label_for_matching or citation)
+        if not record["duplicate_of"] and not decision and (
+            not works or method != "exact_rdf_alias"
         ):
             reviews.append(
                 {
@@ -278,7 +312,7 @@ def read_prints(
                     "status": "needs_review",
                     "reason": method,
                     "evidence": work_label_for_matching or citation,
-                    "candidate_work_uris": candidates or ([work.uri] if work else []),
+                    "candidate_work_uris": candidates or ([work.uri for work in works]),
                 }
             )
     for addition in added_prints:
@@ -289,31 +323,25 @@ def read_prints(
         added_mms_id = str(addition.get("nli_mms_id") or "").strip()
         added_mms_id = added_mms_id if added_mms_id.isdigit() else None
         work, method, candidates = choose_print_work(authority, source_work_label, citation)
+        works = [work] if work else []
         record = {
             "print_id": addition["print_id"],
             "source_sheet": addition.get("source_label", "Print additions"),
             "source_row": None,
             "source_citation": citation,
             "citation": citation,
-            "print_type": str(addition.get("print_type") or "").strip() or None,
+            "source_print_type": str(
+                addition.get("source_print_type") or addition.get("print_type") or ""
+            ).strip() or None,
             "source_work_label": source_work_label,
             "work_label_for_matching": source_work_label,
-            **(canonical(work) if work else {"work_uri": None, "work_code": None, "work_label_he": None, "work_nli_authority_ids": []}),
-            "work_match_method": method,
-            "automatic_work_match_method": method,
-            "work_match_candidates": candidates,
-            "work_decision_id": None,
-            "work_decided_by": None,
-            "work_decided_at": None,
-            "work_decision_note": None,
-            "work_disposition": None,
+            "work_mapping_status": "asserted" if work else "unresolved",
             "source_place": str(addition.get("place") or "").strip() or None,
             "place": str(addition.get("place") or "").strip() or None,
             "source_year": int(addition["year"]) if addition.get("year") is not None else None,
             "year": int(addition["year"]) if addition.get("year") is not None else None,
             "year_end": int(addition["year_end"]) if addition.get("year_end") is not None else None,
             "duplicate_of": None,
-            "canonical_active": True,
             "source_correction_id": addition.get("print_id"),
             "source_correction_label": addition.get("source_label"),
             "source_correction_text": addition.get("source_text"),
@@ -326,6 +354,7 @@ def read_prints(
             "nli_match_status": "provided" if added_mms_id else "pending_search",
         }
         output.append(record)
+        add_assertions(record, works, method, method, None, source_work_label or citation)
         if not work:
             reviews.append({
                 "review_id": f"print-work:{addition['print_id']}",
@@ -336,9 +365,9 @@ def read_prints(
                 "status": "needs_review",
                 "reason": method,
                 "evidence": citation or source_work_label,
-                "candidate_work_uris": record["work_match_candidates"],
+                "candidate_work_uris": candidates,
             })
-    return output, reviews
+    return output, assertions, reviews
 
 
 def evidence_segments(value: str) -> list[str]:
@@ -531,7 +560,7 @@ def main() -> int:
     )
     corrections, correction_document = load_print_corrections(args.print_corrections)
     manuscript_corrections, manuscript_correction_document = load_manuscript_corrections(args.manuscript_corrections)
-    prints, print_reviews = read_prints(
+    prints, print_assertions, print_reviews = read_prints(
         args.prints_xlsx, authority, label_decisions, row_decisions, corrections,
         correction_document.get("added_prints", []) if correction_document else [],
     )
@@ -542,7 +571,7 @@ def main() -> int:
     output = args.output_dir
     output.mkdir(parents=True, exist_ok=True)
     document = {
-        "schema_version": "0.1.0",
+        "schema_version": "0.3.0",
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "sources": [
             {
@@ -580,6 +609,7 @@ def main() -> int:
         "manuscript_source_corrections": manuscript_correction_document,
         "works": [work.as_dict() for work in authority.works],
         "prints": prints,
+        "print_work_assertions": print_assertions,
         "manuscripts": manuscripts,
         "manuscript_work_assertions": assertions,
         "review_queue": reviews,
@@ -600,14 +630,15 @@ def main() -> int:
     summary = {
         "works": len(authority.works),
         "prints": len(prints),
-        "prints_with_rdf_work": sum(bool(row["work_uri"]) for row in prints),
+        "prints_with_rdf_work": len({row["print_id"] for row in print_assertions}),
+        "print_work_assertions": len(print_assertions),
         "prints_with_nli_mms_id": sum(bool(row["nli_mms_id"]) for row in prints),
         "manuscript_source_rows": len(manuscripts),
         "unique_manuscript_mms_ids": len({row["mms_id"] for row in manuscripts if row["mms_id"]}),
         "manuscript_work_assertions": len(assertions),
         "review_items": len(reviews),
         "applied_print_corrections": len(corrections),
-        "inactive_duplicate_prints": sum(not row["canonical_active"] for row in prints),
+        "inactive_duplicate_prints": sum(bool(row["duplicate_of"]) for row in prints),
         "open_print_correction_questions": sum(question.get("status", "open") == "open" for question in correction_document.get("open_questions", [])) if correction_document else 0,
         "applied_manuscript_corrections": len(manuscript_corrections),
     }

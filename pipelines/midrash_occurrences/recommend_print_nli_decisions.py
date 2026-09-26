@@ -11,8 +11,10 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 try:
+    from .nli_print_search import attach_print_work_context
     from .rdf_authority import normalize_label
 except ImportError:  # Direct script execution.
+    from nli_print_search import attach_print_work_context
     from rdf_authority import normalize_label
 
 
@@ -98,7 +100,7 @@ def decision_for(
         "reviewed_at": REVIEW_DATE,
         "ai_provenance": provenance,
     }
-    if row.get("canonical_active") is False or match.get("status") == "duplicate":
+    if row.get("duplicate_of") or match.get("status") == "duplicate":
         return {
             **base, "preferred_mms_id": "", "preferred_record_level": "unknown",
             "parent_mms_id": "", "volume_mms_ids": [], "digital_mms_ids": [],
@@ -195,6 +197,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
+    attach_print_work_context(dataset)
     matches_doc = json.loads(args.print_matches.read_text(encoding="utf-8"))
     existing_doc = json.loads(args.decisions.read_text(encoding="utf-8"))
     existing_resolved = {}
@@ -225,7 +228,7 @@ def main() -> int:
         # A newly identified duplicate or a new direct catalogue verification
         # supersedes an older AI recommendation. Other resolved reviews are
         # stable curation decisions and are carried forward unchanged.
-        is_duplicate = row.get("canonical_active") is False or match.get("status") == "duplicate"
+        is_duplicate = bool(row.get("duplicate_of")) or match.get("status") == "duplicate"
         if not is_duplicate and not verification and print_id in existing_resolved:
             decisions.append(existing_resolved[print_id])
         else:

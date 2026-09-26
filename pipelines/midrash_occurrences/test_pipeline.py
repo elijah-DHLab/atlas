@@ -6,7 +6,7 @@ import unittest
 import zipfile
 from pathlib import Path
 
-from .assemble_dataset import spreadsheet_nli_identifier
+from .assemble_dataset import normalize_print_model, spreadsheet_nli_identifier
 from .build_dataset import applied_print_decision, load_print_corrections, load_print_work_decisions
 from .nli_print_search import candidate_score
 from .rdf_authority import Authority, Work, normalize_label
@@ -15,6 +15,44 @@ from tools.nli.nli_sru import normalize_mms_id
 
 
 class PipelineUnitTests(unittest.TestCase):
+    def test_legacy_print_work_fields_are_normalized_into_assertions(self) -> None:
+        dataset = {"prints": [{
+            "print_id": "print:143", "source_row": 143, "print_type": "כפולה",
+            "source_work_label": "במדבר רבה", "work_label_for_matching": "במדבר רבה",
+            "work_label_he": "במדבר רבה", "work_code": "1.4:1", "work_uri": "mdr:Hibbur_NumbersRabbah",
+            "work_nli_authority_ids": [], "work_match_method": "exact_rdf_alias",
+            "automatic_work_match_method": "exact_rdf_alias", "canonical_active": True,
+        }]}
+        corrections = {"row_corrections": [{
+            "source_row": 143, "status": "applied", "duplicate_of": 126,
+            "correction_id": "duplicate-143", "source_label": "audit", "source_text": "same printing",
+        }]}
+        normalize_print_model(dataset, corrections)
+        row = dataset["prints"][0]
+        assertion = dataset["print_work_assertions"][0]
+        self.assertEqual(row["source_print_type"], "כפולה")
+        self.assertEqual(row["duplicate_of"], "print:126")
+        self.assertNotIn("canonical_active", row)
+        self.assertNotIn("work_uri", row)
+        self.assertEqual(assertion["print_id"], "print:126")
+        self.assertEqual(assertion["source_print_id"], "print:143")
+
+    def test_normalized_print_mapping_status_and_assertions_are_preserved(self) -> None:
+        dataset = {
+            "prints": [{
+                "print_id": "print:2", "source_row": 2,
+                "source_print_type": "מהדורה ביקורתית", "work_mapping_status": "asserted",
+                "duplicate_of": None,
+            }],
+            "print_work_assertions": [{
+                "assertion_id": "assertion:print:2:work", "print_id": "print:2",
+                "source_print_id": "print:2", "work_uri": "mdr:Hibbur_Work",
+            }],
+        }
+        normalize_print_model(dataset)
+        self.assertEqual(dataset["prints"][0]["work_mapping_status"], "asserted")
+        self.assertEqual(dataset["print_work_assertions"][0]["print_id"], "print:2")
+
     def test_spreadsheet_nli_identifiers_round_trip_without_numeric_coercion(self) -> None:
         digits = "990001929610205171"
         safe = spreadsheet_nli_identifier(digits)

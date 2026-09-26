@@ -32,13 +32,32 @@ def main() -> int:
         else {"decisions": []}
     )
     decisions = {decision["print_id"]: decision for decision in decision_document["decisions"]}
+    assertions_by_source: dict[str, list[dict]] = {}
+    for assertion in dataset.get("print_work_assertions", []):
+        source_id = str(assertion.get("source_print_id") or assertion.get("print_id"))
+        assertions_by_source.setdefault(source_id, []).append(assertion)
 
     review_rows: list[dict] = []
     candidate_rows: list[dict] = []
     for print_row in dataset["prints"]:
+        work_assertions = assertions_by_source.get(str(print_row["print_id"]), [])
+        work = work_assertions[0] if work_assertions else {}
         match = matches[print_row["print_id"]]
         candidates = match.get("candidates", [])
         decision = decisions.get(print_row["print_id"], {})
+        if print_row.get("duplicate_of"):
+            candidates = []
+            decision = {
+                **decision,
+                "preferred_mms_id": "",
+                "preferred_record_level": "unknown",
+                "parent_mms_id": "",
+                "volume_mms_ids": [],
+                "digital_mms_ids": [],
+                "selection_reason": f"Duplicate source row; canonical occurrence is {print_row['duplicate_of']}.",
+                "review_status": "resolved",
+                "candidate_decisions": [],
+            }
         candidate_decisions = {
             item["mms_id"]: item for item in decision.get("candidate_decisions", [])
         }
@@ -61,15 +80,15 @@ def main() -> int:
                 "source_row": print_row["source_row"],
                 "citation": print_row.get("citation"),
                 "source_work_label": print_row.get("source_work_label"),
-                "work_label_he": print_row.get("work_label_he"),
-                "work_code": print_row.get("work_code"),
-                "work_uri": print_row.get("work_uri"),
-                "work_match_method": print_row.get("work_match_method"),
-                "work_decision_id": print_row.get("work_decision_id"),
+                "work_label_he": work.get("work_label_he"),
+                "work_code": work.get("work_code"),
+                "work_uri": work.get("work_uri"),
+                "work_match_method": work.get("match_method"),
+                "work_decision_id": work.get("decision_id"),
                 "place": print_row.get("place"),
                 "year": print_row.get("year"),
-                "automatic_nli_status": match.get("status"),
-                "automatic_mms_id": match.get("accepted_mms_id"),
+                "automatic_nli_status": "duplicate" if print_row.get("duplicate_of") else match.get("status"),
+                "automatic_mms_id": None if print_row.get("duplicate_of") else match.get("accepted_mms_id"),
                 "candidate_count": len(candidates),
                 "top_candidate_mms_id": candidates[0].get("mms_id") if candidates else None,
                 "top_candidate_title": (candidates[0].get("titles") or [None])[0] if candidates else None,
@@ -96,8 +115,8 @@ def main() -> int:
                     "print_id": print_row["print_id"],
                     "source_row": print_row["source_row"],
                     "citation": print_row.get("citation"),
-                    "work_label_he": print_row.get("work_label_he"),
-                    "work_code": print_row.get("work_code"),
+                    "work_label_he": work.get("work_label_he"),
+                    "work_code": work.get("work_code"),
                     "candidate_rank": rank if candidates else None,
                     "candidate_mms_id": candidate.get("mms_id"),
                     "candidate_title": joined(candidate.get("titles", [])),

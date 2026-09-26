@@ -12,10 +12,10 @@ import sys
 from pathlib import Path
 
 try:
-    from .nli_print_search import cql_quote, candidate_score, fetch_query
+    from .nli_print_search import attach_print_work_context, cql_quote, candidate_score, fetch_query
     from .rdf_authority import normalize_label
 except ImportError:
-    from nli_print_search import cql_quote, candidate_score, fetch_query
+    from nli_print_search import attach_print_work_context, cql_quote, candidate_score, fetch_query
     from rdf_authority import normalize_label
 
 
@@ -90,6 +90,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
+    attach_print_work_context(dataset)
     matches_doc = json.loads(args.matches.read_text(encoding="utf-8"))
     decisions_doc = json.loads(args.decisions.read_text(encoding="utf-8"))
     verification_doc = (
@@ -101,6 +102,7 @@ def main() -> int:
     unresolved = {
         decision["print_id"] for decision in decisions_doc["decisions"]
         if decision.get("review_status") == "needs_research"
+        and not rows.get(decision["print_id"], {}).get("duplicate_of")
     }
     verified_ids = {
         item["print_id"]: str(item["preferred_mms_id"])
