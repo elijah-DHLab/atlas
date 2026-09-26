@@ -45,7 +45,8 @@ directory; neither is a parallel source of truth.
   retains digit-only MMS IDs, and the retrieval CLI accepts either form.
 - Uncertain or competing assertions remain reviewable rather than being
   collapsed into one unsupported truth.
-- `source_print_type` preserves the source classification but has no duplicate
+- `source_print_type` preserves the source classification; `print_type` is the
+  effective classification after curated corrections. Neither has duplicate
   semantics. `duplicate_of` is the sole canonical duplicate relationship.
 - Print/work relationships live only in `print_work_assertions.csv`; a print
   may have zero, one, or several work assertions.

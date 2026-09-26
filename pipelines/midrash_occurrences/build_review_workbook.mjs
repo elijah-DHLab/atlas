@@ -267,7 +267,7 @@ async function main() {
   };
 
   const printFields = [
-    "print_id", "source_row", "source_citation", "citation", "source_print_type", "source_work_label",
+    "print_id", "source_row", "source_citation", "citation", "source_print_type", "print_type", "source_work_label",
     "work_label_for_matching", "work_mapping_status", "place",
     "year", "year_end", "duplicate_of", "source_correction_id",
     "source_correction_label", "source_correction_text", "digital_editions", "source_nli_mms_id", "nli_mms_id", "nli_match_status", "nli_candidate_count",
@@ -275,7 +275,7 @@ async function main() {
   ];
   addDataSheet(workbook, "Prints", printFields, dataset.prints, {
     freezeColumns: 2,
-    widths: { citation: 56, source_print_type: 20, source_work_label: 24, work_mapping_status: 20, digital_editions: 34, nli_candidate_mms_ids: 42, nli_top_candidate_title: 48 },
+    widths: { citation: 56, source_print_type: 20, print_type: 20, source_work_label: 24, work_mapping_status: 20, digital_editions: 34, nli_candidate_mms_ids: 42, nli_top_candidate_title: 48 },
     wrapFields: ["citation", "source_correction_text", "digital_editions", "nli_candidate_mms_ids", "nli_top_candidate_title"],
     textFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],
     identifierFormulaFields: ["source_nli_mms_id", "nli_mms_id", "nli_candidate_mms_ids"],

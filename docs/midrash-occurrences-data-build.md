@@ -1,6 +1,6 @@
 # Midrash occurrence metadata dataset
 
-Current state: 21 September 2026
+Current state: 26 September 2026
 
 ## 1. Objective
 
@@ -30,8 +30,8 @@ reproducible working data and are not committed as parallel deliverables.
 
 | Result                                                                                       | Contents                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                         Current size |
 |----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------:|
-| [prints.csv](../data/derived/occurrences/prints.csv)                                         | One row per print source occurrence; preserves source values, amendments, canonical duplicate links, and reviewed NLI selection | 318 rows |
-| [print_work_assertions.csv](../data/derived/occurrences/print_work_assertions.csv)             | One row per evidence-bearing print-to-RDF-work claim; several rows may target one canonical print | 244 rows |
+| [prints.csv](../data/derived/occurrences/prints.csv)                                         | One row per retained print source occurrence; preserves source values, amendments, canonical duplicate links, and reviewed NLI selection | 316 rows |
+| [print_work_assertions.csv](../data/derived/occurrences/print_work_assertions.csv)             | One row per evidence-bearing print-to-RDF-work claim; several rows may target one canonical print | 243 rows |
 | [manuscripts.csv](../data/derived/occurrences/manuscripts.csv)                               | One row per retained manuscript source row, with validated MMS ID and normalized NLI metadata                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                             396 rows |
 | [manuscript_work_assertions.csv](../data/derived/occurrences/manuscript_work_assertions.csv) | One row per recognized manuscript-to-RDF-work claim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                             464 rows |
 | [marc_relationships.csv](../data/derived/occurrences/marc_relationships.csv)                 | Flat index of requested, parent, sibling, and related MARC records                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                           1,920 rows |
@@ -63,7 +63,7 @@ The source/decision manifests are:
 |------------------------------------------------------|---------------------------------------------------------------------------------------|
 | `data/source/print_work_decisions.json`              | Confirmed print-to-RDF mappings and explicit non-work dispositions                     |
 | `data/source/rdf_work_exclusions.json`               | Curated exclusions from the effective RDF work projection                             |
-| `data/source/print_source_corrections.json`          | Applied print corrections and the six question groups referred to Daniel Caine         |
+| `data/source/print_source_corrections.json`          | Applied print corrections and the two question groups still open for Daniel Caine      |
 | `data/source/daniel_caine_corrections_email.md`      | Daniel Caine's complete dicument, unchanged                                           |
 | `data/source/print_nli_catalogue_verifications.json` | Explicit Codex catalogue verifications after direct record inspection                 |
 | `data/source/print_nli_decisions.json`               | Current preferred NLI records, family inclusions, status, reviewer, and audit history |
@@ -84,6 +84,21 @@ The model distinguishes three layers:
 This distinction matters when a correction changes a year, place, citation, or
 work label. For example, `prints.csv` retains both `source_year` and `year`, and
 both `source_work_label` and `work_label_for_matching`.
+
+#### 4.2.1 Print-list inclusion and bibliographic normalization
+
+- Digital databases (`מאגרים דיגיטליים`) are outside the print-edition
+  occurrence list for the current phase. Their exclusion is recorded in the
+  correction manifest rather than erasing the source evidence.
+- When an edition records both an edition/publication place and a printer's
+  place, the edition/publication place is primary; the printing place remains
+  source evidence. This is the rule applied to Buber's *Liqutim mi-Midrash
+  Elleh ha-Devarim Zuta*.
+- The editorial prefix `דפוס ראשון:` is omitted from effective citations. The
+  original spreadsheet wording remains in `source_citation`.
+- Every edition by Shlomo Buber is classified effectively as
+  `מהדורה ביקורתית`; `source_print_type` continues to preserve the original
+  cell and `print_type` carries the effective classification.
 
 ### 4.2 Stable entities
 
@@ -142,7 +157,7 @@ project deliverables.
 |--------------------|-----------------------|-----------------------------------|------------------------------------------------------------------------|
 | A                  | `דפוס`                | `source_citation`                 | Preserved exactly after formula-fallback recovery and trimming         |
 | A plus corrections | —                     | `citation`                        | Effective citation used by the pipeline                                |
-| B                  | `סוג דפוס`            | `source_print_type`               | Preserved source classification; never used as the duplicate relation  |
+| B                  | `סוג דפוס`            | `source_print_type`, `print_type` | Original and effective classification; neither is the duplicate relation |
 | C                  | `יצירה`               | `source_work_label`               | Original work name, preserved                                          |
 | C plus corrections | —                     | `work_label_for_matching`         | Effective name used for RDF lookup                                     |
 | D                  | `קוד יצירה`           | —                                 | Not used as authority; the RDF value is exported as `work_code`        |
@@ -195,20 +210,20 @@ Current work assignment:
 
 | Population                       | Rows | Source rows with assertions | Without assertions |
 |----------------------------------|-----:|----------------------------:|-------------------:|
-| All preserved print rows         |  318 |                         244 |                 74 |
-| Canonical occurrences            |  271 |                         204 |                 67 |
-| Duplicate evidence rows          |   47 |                          40 |                  7 |
+| All retained print rows          |  316 |                         243 |                 73 |
+| Canonical occurrences            |  268 |                         202 |                 66 |
+| Duplicate evidence rows          |   48 |                          41 |                  7 |
 
-The canonical assignments comprise 202 exact RDF-alias matches, one
-Mia-confirmed citation inference, and one active row covered by the confirmed
-`ספרי זוטא דברים` → `דברים זוטא` label rule. The 67 active rows without an RDF
-work are no longer unresolved: 54 have the explicit disposition
+The canonical assignments comprise 196 exact RDF-alias matches, four
+Daniel-confirmed work mappings, one Mia-confirmed citation inference, and one
+active row covered by the confirmed `ספרי זוטא דברים` → `דברים זוטא` label
+rule. Of the 66 active rows without an RDF work, 53 have the explicit disposition
 `outside_scope` because they concern halakhic midrash, and 13 have the explicit
 disposition `bibliographic_container` because they are multi-work anthologies.
 
 ### 6.3 Corrections and duplicates
 
-The current correction layer contains 74 applied row corrections. It covers:
+The current correction layer contains 99 applied row corrections. It covers:
 
 - Daniel Caine's definite year, place, citation, work-label, and duplicate
   corrections;
@@ -218,7 +233,9 @@ The current correction layer contains 74 applied row corrections. It covers:
 - the added 2013 Milikowsky critical edition of *Seder Olam*, NLI MMS
   `990035651390205171`;
 - duplicate links confirmed by the source's `כפולה` label and matching work,
-  editor, year, and place.
+  editor, year, and place;
+- Daniel's later decisions on digital-resource exclusion, Buber edition type,
+  effective citations, primary place, and work classification.
 
 A duplicate remains in `prints.csv` and points to its canonical `print_id`
 through `duplicate_of`. This is the sole canonical duplicate signal; active
@@ -230,6 +247,8 @@ The duplicate audit resolved the two formerly unmatched `כפולה` labels. Row
 distinct Numbers Rabbah claim targets row 126 through
 `print_work_assertions.csv`. Row 217 is not a duplicate: it is the distinct
 2005 Mossad Bialik edition, whereas row 45 is Shapira-Lavi's 1997/1998 thesis.
+Rows 43 and 144 are now also linked as duplicate evidence for one Buber 1885
+edition, with row 144 canonical.
 
 ### 6.4 NLI search and review
 
@@ -258,7 +277,7 @@ with score ≥ 0.55 and margin ≥ 0.07. Otherwise the row remains
 
 The reproducible deep pass executes 739 unique bounded or exact queries across
 270 selected/open rows in the recorded search run. In the current normalized
-result, 102 remain unresolved; the exact-query
+result, 101 retained rows remain unresolved; the exact-query
 part guarantees that every selected family member is present even when a broad
 title search does not return it. Direct inspection produced 36 explicit Codex
 catalogue verifications. Rejected search paths remain recoverable from cached
@@ -269,13 +288,13 @@ Current NLI outcome:
 
 | Status                         |    Rows | Meaning                                                               |
 |--------------------------------|--------:|-----------------------------------------------------------------------|
-| Resolved with preferred MMS ID |     169 | A record family is selected                                           |
-| Resolved duplicate             |      47 | Preserved evidence row; canonical occurrence carries the NLI decision |
-| Needs research                 |     102 | No preferred MMS ID is asserted                                       |
-| **Total**                      | **318** |                                                                       |
+| Resolved with preferred MMS ID |     167 | A record family is selected                                           |
+| Resolved duplicate             |      48 | Preserved evidence row; canonical occurrence carries the NLI decision |
+| Needs research                 |     101 | No preferred MMS ID is asserted                                       |
+| **Total**                      | **316** |                                                                       |
 
 Reviewer provenance is one decision by Mia, one duplicate decision by Eliezer,
-and 316 reviewed rows by Codex. `Codex` is explicitly marked as
+and 314 reviewed rows by Codex. `Codex` is explicitly marked as
 `reviewer_type=ai`.
 
 ## 7. Manuscripts
@@ -457,18 +476,18 @@ as source evidence.
 
 ### 9.3 Specific bibliographic/work questions
 
-| Question                                                                                                         | Options                                                                                                                      | Working recommendation | Eliezer answer |
+| Question                                                                                                         | Options                                                                                                                      | Working recommendation | Daniel answer |
 |------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|------------------------|----------------|
-| Rebecca Ulmer, Atlanta 1997 (row 18): which work?                                                                | A `פסיקתא רבתי`; B keep `תנחומא - ילמדנו`; C other URI; D unresolved                                                         | A                      |                |
-| Do the Atzmon dissertation rows 35–36 and Atzmon–Tabory synopsis row 190 each cover both parts of Esther Rabbah? | A all cover both; B retain part-specific mapping; C dissertation part-specific/synopsis both; D provide mapping              | C                      |                |
-| Primary place when publication and printing places differ                                                        | A publication place, retain printing place separately; B reverse; C no primary, retain both                                  | A                      |                |
-| Prefix `דפוס ראשון:` in rows 113, 126, 143, 176, 191, 197, 233, 297                                              | A remove from source and normalized citation; B retain in both; C preserve source citation but omit from normalized citation | C                      |                |
+| Rebecca Ulmer, Atlanta 1997 (row 18): which work?                                                                | A `פסיקתא רבתי`; B keep `תנחומא - ילמדנו`; C other URI; D unresolved                                                         | A                      | A — row 18 and the already matching row 168 are `פסיקתא רבתי` |
+| Do the Atzmon dissertation rows 35–36 and Atzmon–Tabory synopsis row 190 each cover both parts of Esther Rabbah? | A all cover both; B retain part-specific mapping; C dissertation part-specific/synopsis both; D provide mapping              | C                      | D — row 35 `אסתר רבה ב`; row 36 `אסתר רבה`; exclude digital row 190 |
+| Primary place when publication and printing places differ                                                        | A publication/edition place, retain printing place separately; B reverse; C no primary, retain both                          | A                      | A — use the edition place (`מקום ההדרה`) |
+| Prefix `דפוס ראשון:` (all occurrences, including rows 113, 143, 172, 176, 191, 194, 197, 233, and 297)             | A remove from source and normalized citation; B retain in both; C preserve source citation but omit from normalized citation | C                      | Remove it from every effective citation; preserve the untouched source cell as evidence |
 
 For the four *Deuteronomy Zuta* rows, please answer each line:
 
 |        Row | Exact decision requested                                        | Options                                                                                              | Answer |
 |-----------:|-----------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------|
-| 43 and 144 | Are these one Buber 1885 edition?                               | A yes, keep row 144 as canonical; B yes, keep row 43; C no, explain distinction                      |        |
+| 43 and 144 | Are these one Buber 1885 edition?                               | A yes, keep row 144 as canonical; B yes, keep row 43; C no, explain distinction                      | A      |
 |        152 | Is the Vienna 1865 entry erroneous?                             | A merge into the Buber 1885 edition; B keep as a separate `תנחומא - ילמדנו` occurrence; C exclude it |        |
 |        206 | The cell contains Buber 1885 and Amos Geula's 2007 dissertation | A split and keep both; B keep only Buber; C keep only Geula; D exclude both                          |        |
 
@@ -476,11 +495,11 @@ For edition inclusion, please choose the requested code:
 
 |     Row(s) | Resource                                           | Options                                                                                                          | Working recommendation | Answer |
 |-----------:|----------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------|--------|
-|         81 | אוצר עדי הנוסח לספרות התנאית                       | A edition of Mekhilta only; B resource for all covered Tannaitic works; C exclude from print occurrences         | C                      |        |
+|         81 | אוצר עדי הנוסח לספרות התנאית                       | A edition of Mekhilta only; B resource for all covered Tannaitic works; C exclude from print occurrences         | C                      | C      |
 |         87 | חומש תורה שלמה                                     | A edition of Mekhilta de-Rabbi Shimon only; B resource for every embedded work; C exclude from print occurrences | C                      |        |
 |         92 | Malbim, התורה והמצוה                               | A edition of Sifra only; B resource for every embedded work; C exclude from print occurrences                    | C                      |        |
-|        153 | Buber's Tanhuma, Vilna 1883                        | A classify as critical edition; B retain without that classification                                             | A                      |        |
-| 41 and 205 | Kadari thesis and later article on מדרש תשובת יונה | A keep both occurrences; B keep article only; C keep thesis only                                                 | B                      |        |
+|        153 | Buber's Tanhuma, Vilna 1883                        | A classify as critical edition; B retain without that classification                                             | A                      | A; the rule applies to every Buber edition |
+| 41 and 205 | Kadari thesis and later article on מדרש תשובת יונה | A keep both occurrences; B keep article only; C keep thesis only                                                 | B                      | A; retain both as critical editions |
 
 Row 95 is not open: Daniel's explicit classification as a critical edition is
 already applied. The 1893 year correction and the Milikowsky addition are also
@@ -490,15 +509,18 @@ closed and therefore do not appear above.
 
 > These questions should be referred to Daniel Caine, who is the expert on these editions and can provide the appropriate bibliographic and work-level decisions.
 
-The self-contained handoff is
-[Questions for Daniel Caine about the print-edition list](questions-for-daniel-caine.md).
+Daniel's follow-up answers above are applied. The remaining open decisions are
+rows 152 and 206 (the unresolved Deuteronomy Zuta records) and rows 87 and 92
+(broad resources that may not belong in the occurrence list). The original
+self-contained handoff remains at [Questions for Daniel Caine about the
+print-edition list](questions-for-daniel-caine.md) as provenance.
 
 
 ## 10. Work remaining after Eliezer
 
 | Owner              | Work                                                                                                                                                                  |                                       Current population |
 |--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------:|
-| Daniel Caine       | Answer the self-contained bibliographic and work-level questionnaire                                                                                                  |                                    12 specific decisions |
+| Daniel Caine       | Answer the remaining bibliographic and work-level questions (rows 87, 92, 152, and 206)                                                                                |                                     4 specific decisions |
 | Mia/Codex          | Apply Daniel's answers and rerun affected print-to-NLI searches                                                                                                        |                         Depends on Daniel's answers |
 | Catalogue review   | Resolve remaining print NLI families                                                                                                                                  |                                                 103 rows |
 | Eliezer/Avi (?)    | Classify the nature and certainty of each manuscript–work claim (for example, full identification, probable identification, excerpt, related material, or unresolved) |        70 unmatched segments and 11 uncertain assertions |

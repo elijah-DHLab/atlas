@@ -238,6 +238,8 @@ def read_prints(
         if not any(cell.value not in (None, "") for cell in row):
             continue
         correction = corrections.get(row_number, {})
+        if correction.get("exclude_from_occurrences"):
+            continue
         updates = correction.get("updates", {})
         source_citation = text(row[0])
         source_work_label = text(row[2])
@@ -273,6 +275,7 @@ def read_prints(
             "source_citation": source_citation,
             "citation": citation,
             "source_print_type": text(row[1]),
+            "print_type": updates.get("print_type", text(row[1])),
             "source_work_label": source_work_label,
             "work_label_for_matching": work_label_for_matching,
             "work_mapping_status": (
@@ -332,6 +335,9 @@ def read_prints(
             "citation": citation,
             "source_print_type": str(
                 addition.get("source_print_type") or addition.get("print_type") or ""
+            ).strip() or None,
+            "print_type": str(
+                addition.get("print_type") or addition.get("source_print_type") or ""
             ).strip() or None,
             "source_work_label": source_work_label,
             "work_label_for_matching": source_work_label,

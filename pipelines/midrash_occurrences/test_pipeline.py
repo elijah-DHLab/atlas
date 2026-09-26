@@ -31,6 +31,7 @@ class PipelineUnitTests(unittest.TestCase):
         row = dataset["prints"][0]
         assertion = dataset["print_work_assertions"][0]
         self.assertEqual(row["source_print_type"], "כפולה")
+        self.assertEqual(row["print_type"], "כפולה")
         self.assertEqual(row["duplicate_of"], "print:126")
         self.assertNotIn("canonical_active", row)
         self.assertNotIn("work_uri", row)
@@ -52,6 +53,28 @@ class PipelineUnitTests(unittest.TestCase):
         normalize_print_model(dataset)
         self.assertEqual(dataset["prints"][0]["work_mapping_status"], "asserted")
         self.assertEqual(dataset["print_work_assertions"][0]["print_id"], "print:2")
+
+    def test_normalization_applies_effective_type_and_exclusions(self) -> None:
+        dataset = {
+            "prints": [
+                {"print_id": "print:81", "source_row": 81, "source_print_type": None},
+                {"print_id": "print:153", "source_row": 153, "source_print_type": None},
+            ],
+            "print_work_assertions": [
+                {"assertion_id": "a81", "print_id": "print:81", "source_print_id": "print:81"},
+                {"assertion_id": "a153", "print_id": "print:153", "source_print_id": "print:153"},
+            ],
+            "review_queue": [{"entity_id": "print:81"}, {"entity_id": "print:153"}],
+        }
+        corrections = {"row_corrections": [
+            {"source_row": 81, "status": "applied", "exclude_from_occurrences": True},
+            {"source_row": 153, "status": "applied", "updates": {"print_type": "מהדורה ביקורתית"}},
+        ]}
+        normalize_print_model(dataset, corrections)
+        self.assertEqual([row["print_id"] for row in dataset["prints"]], ["print:153"])
+        self.assertEqual(dataset["prints"][0]["print_type"], "מהדורה ביקורתית")
+        self.assertEqual([row["assertion_id"] for row in dataset["print_work_assertions"]], ["a153"])
+        self.assertEqual([row["entity_id"] for row in dataset["review_queue"]], ["print:153"])
 
     def test_spreadsheet_nli_identifiers_round_trip_without_numeric_coercion(self) -> None:
         digits = "990001929610205171"

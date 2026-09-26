@@ -76,18 +76,51 @@ def normalize_print_model(dataset: dict, correction_document: dict | None = None
     }
     legacy_assertions: list[dict] = []
     existing_assertions = dataset.get("print_work_assertions")
+    excluded_print_ids = {
+        f"print:{source_row}"
+        for source_row, correction in corrections.items()
+        if correction.get("exclude_from_occurrences")
+    }
+    if excluded_print_ids:
+        dataset["prints"] = [
+            row for row in dataset["prints"]
+            if str(row["print_id"]) not in excluded_print_ids
+        ]
+        if existing_assertions is not None:
+            dataset["print_work_assertions"] = [
+                assertion for assertion in existing_assertions
+                if str(assertion.get("source_print_id") or assertion["print_id"])
+                not in excluded_print_ids
+            ]
+            existing_assertions = dataset["print_work_assertions"]
+        dataset["review_queue"] = [
+            item for item in dataset.get("review_queue", [])
+            if str(item.get("entity_id")) not in excluded_print_ids
+        ]
     duplicate_targets: dict[str, str] = {}
     for row in dataset["prints"]:
         correction = corrections.get(row.get("source_row"))
         if correction:
+            updates = correction.get("updates", {})
             row["duplicate_of"] = (
                 f"print:{correction['duplicate_of']}"
                 if correction.get("duplicate_of") else None
             )
+            for field in ("citation", "place", "year", "year_end"):
+                if field in updates:
+                    row[field] = updates[field]
+            if "source_work_label" in updates:
+                row["work_label_for_matching"] = updates["source_work_label"]
             row["source_correction_id"] = correction.get("correction_id")
             row["source_correction_label"] = correction.get("source_label")
             row["source_correction_text"] = correction.get("source_text")
-        row["source_print_type"] = row.pop("print_type", row.get("source_print_type"))
+        legacy_print_type = row.get("print_type")
+        if "source_print_type" not in row:
+            row["source_print_type"] = legacy_print_type
+        corrected_print_type = (
+            correction.get("updates", {}).get("print_type") if correction else None
+        )
+        row["print_type"] = corrected_print_type or legacy_print_type or row.get("source_print_type")
         row.pop("canonical_active", None)
         duplicate_targets[str(row["print_id"])] = str(row.get("duplicate_of") or row["print_id"])
         if existing_assertions is None and row.get("work_uri"):
@@ -246,7 +279,7 @@ def main() -> int:
         json.dumps(dataset, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     write_csv(args.published_dir / "prints.csv", dataset["prints"], [
-        "print_id", "source_row", "source_citation", "citation", "source_print_type",
+        "print_id", "source_row", "source_citation", "citation", "source_print_type", "print_type",
         "source_work_label", "work_label_for_matching", "work_mapping_status",
         "source_place", "place",
         "source_year", "year", "year_end",

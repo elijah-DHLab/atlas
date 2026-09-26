@@ -29,6 +29,9 @@ Which work should this occurrence represent?
 
 **Daniel's answer:**
 
+`A` — classify row 18 as `פסיקתא רבתי`; row 168 is likewise
+`פסיקתא רבתי`.
+
 ## 2. Scope of the Esther Rabbah resources
 
 The RDF authority treats `אסתר רבה – חלק א` and `אסתר רבה – חלק ב` as
@@ -59,6 +62,9 @@ If you know the current URL for the online synopsis, please add it.
 
 **Daniel's answer:**
 
+`D` — row 35 is `אסתר רבה ב`; row 36 is `אסתר רבה`. Remove row 190
+because digital databases are outside the list for now.
+
 ## 3. Publication place versus printing place
 
 Some editions name both a publisher's place and a printer's place. For
@@ -77,6 +83,9 @@ fill the single primary `place` field.
   place empty when they differ.
 
 **Daniel's answer:**
+
+Use the edition place (`מקום ההדרה`) rather than the printing place. This is
+recorded operationally as option A, with the source wording preserved.
 
 ## 4. The label `דפוס ראשון:` (“first printing”)
 
@@ -107,6 +116,9 @@ If row 126 should in fact contain `דפוס ראשון:`, please say so explicit
 
 **Daniel's answer:**
 
+Remove `דפוס ראשון:` from every relevant effective citation. The original
+spreadsheet cell remains preserved as source evidence.
+
 ## 5. Four records connected with Deuteronomy Zuta
 
 ### 5a. Are rows 43 and 144 the same Buber edition?
@@ -125,6 +137,8 @@ If row 126 should in fact contain `דפוס ראשון:`, please say so explicit
   distinction, including the correct place(s).
 
 **Daniel's answer:**
+
+`A` — rows 43 and 144 are duplicates; keep row 144 as canonical.
 
 ### 5b. Vienna 1865 entry
 
@@ -183,6 +197,9 @@ cases below.
 
 **Daniel's answer:**
 
+`C` — exclude row 81. Digital databases are outside the print-edition list
+for now.
+
 ### 6b. *Ḥumash Torah Shelemah*
 
 - **Row 87:** M. M. Kasher, `חומש תורה שלמה`, Jerusalem, recorded as 1992.
@@ -221,6 +238,8 @@ cases below.
 
 **Daniel's answer:**
 
+`A` — classify this and every Buber edition as `מהדורה ביקורתית`.
+
 ### 6e. Tamar Kadari's thesis and later article
 
 Two records concern `מדרש תשובת יונה הנביא` / *Midrash Jonah*:
@@ -235,6 +254,8 @@ Two records concern `מדרש תשובת יונה הנביא` / *Midrash Jonah*:
 - **C:** keep only the 1997 thesis; omit the article.
 
 **Daniel's answer:**
+
+`A` — keep both, and retain both classifications as `מהדורה ביקורתית`.
 
 ## Optional notes
 

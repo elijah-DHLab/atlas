@@ -26,6 +26,54 @@
       "note": "Confirmed the work inferred from the print citation."
     },
     {
+      "decision_id": "print-work-row:18-pesikta-rabbati",
+      "target": {
+        "source_row": 18,
+        "expected_citation": "ר' אולמר, 1997, אטלנטה"
+      },
+      "work_uri": "mdr:Hibbur_PesiktaRabbati",
+      "match_method": "human_confirmed_work_mapping",
+      "decided_by": "Daniel Caine",
+      "decided_at": "2026-09-26",
+      "note": "Rebecca Ulmer's 1997 synopsis is an edition of Pesiqta Rabbati."
+    },
+    {
+      "decision_id": "print-work-row:35-esther-rabbah-part-2",
+      "target": {
+        "source_row": 35,
+        "expected_citation": "א' עצמון, תשס\"ו, רמת גן"
+      },
+      "work_uri": "mdr:Hibbur_EstherRabbahPart2",
+      "match_method": "human_confirmed_work_mapping",
+      "decided_by": "Daniel Caine",
+      "decided_at": "2026-09-26",
+      "note": "Classify Atzmon's 2006 Ramat Gan dissertation as Esther Rabbah, part 2."
+    },
+    {
+      "decision_id": "print-work-row:36-esther-rabbah",
+      "target": {
+        "source_row": 36,
+        "expected_citation": "י' תבורי וא' עצמון"
+      },
+      "work_uri": "mdr:Hibbur_EstherRabbah",
+      "match_method": "human_confirmed_work_mapping",
+      "decided_by": "Daniel Caine",
+      "decided_at": "2026-09-26",
+      "note": "Classify the Tabory–Atzmon resource as Esther Rabbah without a part-specific assignment."
+    },
+    {
+      "decision_id": "print-work-row:168-pesikta-rabbati",
+      "target": {
+        "source_row": 168,
+        "expected_citation": "פסיקתא רבתי, מ' איש שלום (מהדיר), וינה תר\"ם."
+      },
+      "work_uri": "mdr:Hibbur_PesiktaRabbati",
+      "match_method": "human_confirmed_work_mapping",
+      "decided_by": "Daniel Caine",
+      "decided_at": "2026-09-26",
+      "note": "Retain the explicit classification as Pesiqta Rabbati."
+    },
+    {
       "decision_id": "print-work-label:mekhilta-rabbi-ishmael-outside-scope",
       "target": {"source_work_label": "מכילתא דרבי ישמעאל"},
       "disposition": "outside_scope",
