@@ -7,6 +7,7 @@ import zipfile
 from pathlib import Path
 
 from .assemble_dataset import normalize_print_model, spreadsheet_nli_identifier
+from .build_definitive_csvs import choose_manuscript_rows, digital_columns
 from .build_dataset import applied_print_decision, load_print_corrections, load_print_work_decisions
 from .nli_print_search import candidate_score
 from .rdf_authority import Authority, Work, normalize_label
@@ -15,6 +16,64 @@ from tools.nli.nli_sru import normalize_mms_id
 
 
 class PipelineUnitTests(unittest.TestCase):
+    def test_definitive_manuscript_selection_prefers_major_and_project_id(self) -> None:
+        rows = [
+            {"mms_id": "1", "source_sheet": "Minor Mss", "source_row": 4, "project_manuscript_id": None},
+            {"mms_id": "1", "source_sheet": "Midrash Mss", "source_row": 8, "project_manuscript_id": "7"},
+            {"mms_id": "2", "source_sheet": "Midrash Mss", "source_row": 20, "project_manuscript_id": None},
+            {"mms_id": "2", "source_sheet": "Midrash Mss", "source_row": 10, "project_manuscript_id": "9"},
+        ]
+        selected = choose_manuscript_rows(rows)
+        self.assertEqual(selected["1"]["source_sheet"], "Midrash Mss")
+        self.assertEqual(selected["2"]["source_row"], 10)
+
+    def test_digital_service_renders_label_before_availability(self) -> None:
+        record = {"marc": {"fields": [{
+            "tag": "AVE", "subfields": [
+                {"code": "e", "value": "Available"},
+                {"code": "n", "value": "קישור לתמונה באמצעות IIIF"},
+            ],
+        }, {
+            "tag": "AVE", "subfields": [
+                {"code": "e", "value": "Available"},
+                {"code": "n", "value": "לספר באתר היברובוקס הקש כאן"},
+            ],
+        }]}}
+        self.assertEqual(
+            digital_columns(record)["nli_digital_services"],
+            "IIIF image (Available), HebrewBooks (Available)",
+        )
+
+    def test_digital_objects_keep_each_907_description_together(self) -> None:
+        record = {"marc": {"fields": [{
+            "tag": "907", "subfields": [
+                {"code": "c", "value": "IE1"},
+                {"code": "e", "value": "Midrash Rabbah"},
+                {"code": "g", "value": "GoobiBook"},
+                {"code": "i", "value": "124"},
+                {"code": "k", "value": "AR_EVERYONE"},
+                {"code": "o", "value": "PRESERVATION_MASTER-jp2|MODIFIED_MASTER_ALTO-xml"},
+                {"code": "h", "value": "20241101"},
+                {"code": "n", "value": "master_00000035.jp2"},
+            ],
+        }, {
+            "tag": "907", "subfields": [
+                {"code": "c", "value": "IE2"},
+                {"code": "g", "value": "microfilm"},
+                {"code": "i", "value": "238"},
+                {"code": "k", "value": "AR_EVERYONE"},
+                {"code": "h", "value": "20210125"},
+            ],
+        }]}}
+        value = digital_columns(record)["nli_digital_objects"]
+        self.assertEqual(
+            value,
+            "Midrash Rabbah (digitized book, 124 images, public, OCR: yes, loaded 2024-11-01); "
+            "Digital object (microfilm, 238 images, public, OCR: no, loaded 2021-01-25)",
+        )
+        self.assertNotIn("master_00000035.jp2", value)
+        self.assertNotIn("PRESERVATION_MASTER", value)
+
     def test_legacy_print_work_fields_are_normalized_into_assertions(self) -> None:
         dataset = {"prints": [{
             "print_id": "print:143", "source_row": 143, "print_type": "כפולה",

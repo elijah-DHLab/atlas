@@ -24,19 +24,23 @@ Some records contain links to external digitized material, but page images and f
 
 ## 2. Deliverables
 
-The repository publishes five CSVs and one complete MARC JSON document. These
-are the project results; candidate-search files and workbook-building files are
-reproducible working data and are not committed as parallel deliverables.
+The human-readable definitive projection is published under
+`data/derived/occurrences/` as `prints.csv`,
+`prints_associations.csv`, `mss.csv`, and `mss_associations.csv`. Its
+`nli_digital_objects` column groups every MARC 907 occurrence into one readable
+description, with comma-separated properties and semicolon-separated objects.
+It converts media type, image count, access, ALTO OCR availability, and load
+date while omitting internal derivative names and sample filenames.
 
-| Result                                                                                       | Contents                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                         Current size |
-|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------:|
-| [prints.csv](../data/derived/occurrences/prints.csv)                                         | One row per retained print source occurrence; preserves source values, amendments, canonical duplicate links, and reviewed NLI selection | 316 rows |
-| [print_work_assertions.csv](../data/derived/occurrences/print_work_assertions.csv)             | One row per evidence-bearing print-to-RDF-work claim; several rows may target one canonical print | 243 rows |
-| [manuscripts.csv](../data/derived/occurrences/manuscripts.csv)                               | One row per retained manuscript source row, with validated MMS ID and normalized NLI metadata                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                             396 rows |
-| [manuscript_work_assertions.csv](../data/derived/occurrences/manuscript_work_assertions.csv) | One row per recognized manuscript-to-RDF-work claim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                             464 rows |
-| [marc_relationships.csv](../data/derived/occurrences/marc_relationships.csv)                 | Flat index of requested, parent, sibling, and related MARC records                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                           1,920 rows |
-| [marc_records.json](../data/derived/occurrences/marc_records.json)                           | Complete normalized MARC and role mappings for manuscript and print families; missing some of the print MARCs (see below)                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 1,515 manuscript-family and 405 print-family records |
-| [summary.json](../data/derived/occurrences/summary.json)                                     | Machine-readable counts for automated checks and downstream consumers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |                             15 current build metrics |
+| Result | Contents | Rows |
+|---|---|---:|
+| [prints.csv](../data/derived/occurrences/prints.csv) | Canonical print occurrences with final values and NLI metadata | 268 |
+| [prints_associations.csv](../data/derived/occurrences/prints_associations.csv) | Print-to-RDF-work relationships | 204 |
+| [mss.csv](../data/derived/occurrences/mss.csv) | Unique manuscripts with final values and NLI metadata | 372 |
+| [mss_associations.csv](../data/derived/occurrences/mss_associations.csv) | Manuscript-to-RDF-work relationships | 457 |
+
+These four CSVs are the source of truth. The detailed build files and MARC JSON
+remain reproducibility evidence only.
 
 The generated review workbook is an interface, not an additional authority.
 It is built on demand from the same data and remains under the ignored
@@ -127,8 +131,8 @@ For a multivolume or hierarchical edition:
 - unresolved families receive no preferred MMS ID;
 - the MARC export includes the selected records, their parents, and siblings.
 
-This is why `prints.csv` contains the preferred MMS ID while
-`marc_relationships.csv` and `marc_records.json` preserve the wider family.
+This is why `prints.csv` contains the preferred MMS ID while its
+`nli_related_mms_ids` column and `marc_records.json` preserve the wider family.
 
 ## 5. Pipeline
 
@@ -170,7 +174,7 @@ project deliverables.
 | K                  | `Sefaria JSON - LINK` | `sefaria_json_link`               | Preserved text                                                         |
 
 The canonical RDF fields `work_label_he`, `work_code`, `work_uri`, and
-`work_nli_authority_ids` are exported in `print_work_assertions.csv`, not in
+`work_nli_authority_ids` are exported in `prints_associations.csv`, not in
 `prints.csv`. Thus `source_work_label` answers “what the print spreadsheet
 said,” while each assertion records one canonical RDF work selected from that
 evidence. `source_nli_mms_id` preserves column H and `nli_mms_id` holds the
@@ -244,8 +248,8 @@ preserves labels such as `כפולה` but is not interpreted downstream.
 
 The duplicate audit resolved the two formerly unmatched `כפולה` labels. Row
 143 is the same 1512 Constantinople *Midrash Rabbah* printing as row 126; its
-distinct Numbers Rabbah claim targets row 126 through
-`print_work_assertions.csv`. Row 217 is not a duplicate: it is the distinct
+distinct Numbers Rabbah claim targets row 126 through the final
+`prints_associations.csv`. Row 217 is not a duplicate: it is the distinct
 2005 Mossad Bialik edition, whereas row 45 is Shapira-Lavi's 1997/1998 thesis.
 Rows 43 and 144 are now also linked as duplicate evidence for one Buber 1885
 edition, with row 144 canonical.
@@ -320,8 +324,8 @@ unique valid MMS IDs.
 
 ### 7.2 Manuscript-to-work assertions
 
-One manuscript can contain several works, so the relationship is stored in
-`manuscript_work_assertions.csv`, not as one selected work on the manuscript.
+One manuscript can contain several works, so the final relationship is stored
+in `mss_associations.csv`, not as one selected work on the manuscript.
 
 For each source row, the pipeline:
 
@@ -468,7 +472,7 @@ earlier assignment of row 222 to `בתי מדרשות`.
 
 These rows now have `work_mapping_status=unresolved`: they intentionally lack a
 single embedded work, and individual contained-work claims can be added to
-`print_work_assertions.csv`. This applies to every row carrying the source
+`prints_associations.csv`. This applies to every row carrying the source
 label `ספרי אסופות של מדרשים`, including row 222. The two collection
 URIs are excluded from the effective RDF projection by
 `data/source/rdf_work_exclusions.json`; the imported JSON-LD remains unchanged

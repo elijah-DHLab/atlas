@@ -182,6 +182,14 @@ def fetch_records(
     return parse_sru_records(payload)
 
 
+def batch_cache_path(mms_ids: list[str], cache_dir: Path | None) -> Path | None:
+    """Return the cache path used by ``fetch_records`` for one exact-ID batch."""
+    if not cache_dir:
+        return None
+    digest = hashlib.sha256("\n".join(mms_ids).encode()).hexdigest()[:16]
+    return cache_dir / f"batch-{digest}.xml"
+
+
 def fetch_children(
     parent_mms_id: str,
     cache_dir: Path | None = None,
@@ -501,6 +509,8 @@ def main() -> int:
         batches = list(chunks(pending, args.batch_size))
         for index, batch in enumerate(batches, start=1):
             started_at = time.monotonic()
+            cache_path = batch_cache_path(batch, args.cache_dir)
+            was_cached = bool(cache_path and cache_path.exists())
             progress(
                 f"record batch {index}/{len(batches)} started "
                 f"ids={len(batch)} first={batch[0]}"
@@ -508,8 +518,11 @@ def main() -> int:
             try:
                 records = fetch_records(batch, args.cache_dir, timeout=args.timeout)
                 found = {record.mms_id for record in records}
+                retrieved_at_epoch = None if was_cached else int(time.time())
                 for record in records:
-                    normalized[record.mms_id] = normalize_record(record)
+                    normalized_record = normalize_record(record)
+                    normalized_record["retrieved_at_epoch"] = retrieved_at_epoch
+                    normalized[record.mms_id] = normalized_record
                 for missing in (mms_id for mms_id in batch if mms_id not in found):
                     errors.append({"mms_id": missing, "error": "record not found"})
                 progress(
